@@ -1,3 +1,6 @@
+# Bio Green site: read first
+Before any build, deploy, git or domain work read `docs/PROJECT-STATUS.md`. It has the live URLs, Cloudflare/DigitalPlat setup, renewal date and known pitfalls (do not work inside ~/Documents, Node 24 required).
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 # This is NOT the Next.js you know
