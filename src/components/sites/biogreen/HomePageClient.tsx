@@ -208,10 +208,11 @@ export function HomePageClient() {
                 </div>
                 <div className="visaochon-logo">
                   <img
-                    src="/sites/biogreen/assets/img/logo-visaochon.png"
-                    alt="Bio Green"
+                    src="/sites/biogreen/assets/img/logo-asanzo.webp"
+                    alt="Asanzo"
                     width={344}
-                    height={350}
+                    height={344}
+                    className="rounded-full"
                   />
                 </div>
               </div>

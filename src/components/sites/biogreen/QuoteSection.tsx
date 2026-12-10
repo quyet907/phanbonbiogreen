@@ -24,11 +24,25 @@ export function QuoteSection() {
     <section id="dkbaogia">
       <div className="center dkbaogia-wrap">
         <div className="dkbaogia-left">
+          <svg className="absolute h-0 w-0" aria-hidden="true">
+            <filter id="asanzo-white" x="0%" y="0%" width="100%" height="100%" colorInterpolationFilters="sRGB">
+              {/* Use the red channel to distinguish the blue artwork from its white background. */}
+              <feColorMatrix
+                type="matrix"
+                values="0 0 0 0 1
+                        0 0 0 0 1
+                        0 0 0 0 1
+                        -1.25 0 0 0 1.22"
+              />
+              <feComposite in2="SourceAlpha" operator="in" />
+            </filter>
+          </svg>
           <img
-            src="/sites/biogreen/assets/img/logo-dk.png"
-            alt={siteData.company.fullName}
-            width={511}
-            height={520}
+            className="dkbaogia-logo"
+            src="/sites/biogreen/assets/img/logo-asanzo.webp"
+            alt="Asanzo"
+            width={128}
+            height={128}
             loading="lazy"
           />
           <div className="title-content-dkbaogia">

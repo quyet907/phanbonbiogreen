@@ -152,12 +152,12 @@ export function SiteHeader() {
           </ul>
 
           <div className="logo">
-            <Link href="/" aria-label={siteData.company.fullName}>
+            <Link href="/">
               <img
-                src="/sites/biogreen/thumbs/114x117x1/upload/photo/logo-biogreen-photoroom-2495.png.webp"
-                alt={siteData.company.fullName}
+                src="/sites/biogreen/assets/img/logo-asanzo.webp"
+                alt="Asanzo"
                 width={88}
-                height={90}
+                height={88}
               />
             </Link>
           </div>
@@ -215,10 +215,10 @@ export function SiteHeader() {
           </button>
           <Link href="/" className="flex items-center gap-2">
             <img
-              src="/sites/biogreen/thumbs/114x117x1/upload/photo/logo-biogreen-photoroom-2495.png.webp"
-              alt="Bio Green"
+              src="/sites/biogreen/assets/img/logo-asanzo.webp"
+              alt="Asanzo"
               width={44}
-              height={45}
+              height={44}
               className="object-contain"
             />
           </Link>

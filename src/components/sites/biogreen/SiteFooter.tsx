@@ -16,10 +16,11 @@ export function SiteFooter() {
           <div className="logo-footer">
             <Link href="/">
               <img
-                src="/sites/biogreen/thumbs/631x104x1/upload/news/logo-footer-5088.png.webp"
-                alt={siteData.company.fullName}
-                width={631}
-                height={104}
+                src="/sites/biogreen/assets/img/logo-asanzo.webp"
+                alt="Asanzo"
+                width={80}
+                height={80}
+                className="rounded-full"
                 loading="lazy"
               />
             </Link>

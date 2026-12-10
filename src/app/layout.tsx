@@ -38,7 +38,6 @@ export const metadata: Metadata = {
   title: { default: siteData.company.fullName, template: `%s | ${BRAND}` },
   description: DEFAULT_DESCRIPTION,
   applicationName: BRAND,
-  icons: { icon: DEFAULT_OG_IMAGE },
   openGraph: {
     type: "website",
     siteName: BRAND,

@@ -31,7 +31,7 @@ body {
   font-family: var(--font-inter), "Inter", sans-serif;
   font-size: 14px;
   line-height: 25px;
-  overflow-x: hidden;
+  overflow-x: clip;
   text-rendering: optimizeLegibility;
 }
 
@@ -888,13 +888,16 @@ img {
   top: 50%;
   left: 50%;
   width: 344px;
-  height: 350px;
+  height: 344px;
   transform: translate(-50%, -50%);
   display: flex;
   align-items: center;
   justify-content: center;
   z-index: 10;
-  background-color: #ffffff;
+  border: clamp(5px, 0.7vw, 8px) solid transparent;
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(#009fce, #005481) border-box;
   border-radius: 100%;
   overflow: hidden;
 }
@@ -1219,9 +1222,11 @@ img {
   text-align: center;
 }
 
-.dkbaogia-left > img {
-  max-width: 128px;
+.dkbaogia-logo {
+  width: 128px;
+  max-width: 100%;
   margin: 0 auto 10px;
+  filter: url("#asanzo-white");
 }
 
 .title-content-dkbaogia h2 {
