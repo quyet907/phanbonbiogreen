@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/sites/biogreen/Breadcrumbs";
 import { ContactFormClient } from "@/components/sites/biogreen/ContactFormClient";
 import { siteData } from "@/lib/biogreen";
 
-export const metadata: Metadata = {
-  title: `Liên hệ | ${siteData.company.fullName}`,
-};
+export const metadata: Metadata = pageMeta({
+  title: "Liên hệ",
+  description: `Liên hệ {siteData.company.brand}: {siteData.company.address}. Hotline {siteData.company.hotline}, email {siteData.company.email}.`,
+  path: "/lien-he",
+});
 
 export default function LienHePage() {
   return (

@@ -5,6 +5,16 @@ import { SiteHeader } from "@/components/sites/biogreen/SiteHeader";
 import { SiteFooter } from "@/components/sites/biogreen/SiteFooter";
 import { FloatingActions } from "@/components/sites/biogreen/FloatingActions";
 import { siteData } from "@/lib/biogreen";
+import { GoogleAnalytics } from "@next/third-parties/google";
+import { JsonLd } from "@/components/sites/biogreen/JsonLd";
+import {
+  BRAND,
+  DEFAULT_DESCRIPTION,
+  DEFAULT_OG_IMAGE,
+  GA_ID,
+  SITE_URL,
+  abs,
+} from "@/lib/seo";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -24,11 +34,36 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: siteData.company.fullName,
-  description: `${siteData.company.fullName} - ${siteData.company.slogan}`,
-  icons: {
-    icon: "/sites/biogreen/upload/photo/chatgpt-image-131733-28-thg-8-2026-8108.png",
+  metadataBase: new URL(SITE_URL),
+  title: { default: siteData.company.fullName, template: `%s | ${BRAND}` },
+  description: DEFAULT_DESCRIPTION,
+  applicationName: BRAND,
+  icons: { icon: DEFAULT_OG_IMAGE },
+  openGraph: {
+    type: "website",
+    siteName: BRAND,
+    locale: "vi_VN",
+    images: [{ url: DEFAULT_OG_IMAGE }],
   },
+  twitter: { card: "summary_large_image" },
+};
+
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: siteData.company.fullName,
+  alternateName: siteData.company.brand,
+  url: SITE_URL,
+  logo: abs(DEFAULT_OG_IMAGE),
+  description: DEFAULT_DESCRIPTION,
+  email: siteData.company.email,
+  telephone: `+84${siteData.company.hotlineTel.replace(/^0/, "")}`,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: siteData.company.footerAddress,
+    addressCountry: "VN",
+  },
+  sameAs: [siteData.company.facebookUrl, siteData.company.fanpageUrl],
 };
 
 export default function RootLayout({
@@ -46,7 +81,9 @@ export default function RootLayout({
         <main>{children}</main>
         <SiteFooter />
         <FloatingActions />
+        <JsonLd data={organizationJsonLd} />
       </body>
+      {GA_ID && <GoogleAnalytics gaId={GA_ID} />}
     </html>
   );
 }

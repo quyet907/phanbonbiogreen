@@ -5,7 +5,8 @@ import { SearchClient } from "@/components/sites/biogreen/SearchClient";
 import { siteData } from "@/lib/biogreen";
 
 export const metadata: Metadata = {
-  title: `Tìm kiếm | ${siteData.company.fullName}`,
+  title: "Tìm kiếm",
+  robots: { index: false, follow: true },
 };
 
 export default function TimKiemPage() {

@@ -40,6 +40,16 @@ It is a static export (`output: "export"` in `next.config.ts`), no server code. 
   needs a new registration (free slot must be freed, or buy a slot) and repeating the Cloudflare zone + Worker custom domain steps.
 - Account verification at DigitalPlat was done through GitHub `quyet907`.
 
+## SEO and analytics (added 2026-12-10)
+- Helpers in `src/lib/seo.ts` (`pageMeta`, `SITE_URL`, `GA_ID`). Every page sets title (template `%s | Phân bón Bio Green`), description, canonical and Open Graph through `pageMeta`. Add new pages the same way.
+- `src/app/sitemap.ts` and `src/app/robots.ts` are `force-static` (required by `output: "export"`). `/tim-kiem` is `noindex` and disallowed.
+- JSON-LD: Organization (layout), Product (product pages), Article (news/service pages) via `JsonLd` component.
+- Google Analytics 4 renders only when build variable `NEXT_PUBLIC_GA_ID` is set (`G-XXXXXXXXXX`). Set it in Cloudflare: Workers & Pages > `phanbonbiogreen` > Settings > Build > Variables, then redeploy. It is inlined at build time.
+- `NEXT_PUBLIC_SITE_URL` overrides the canonical base (default `https://biogreen.dpdns.org`). Change it if the domain changes.
+- Research notes: `docs/research/seo-ga4-report.md`.
+- Search Console: not set up yet. Plan: Domain property, TXT record at the Cloudflare zone root, submit `/sitemap.xml`.
+- Caveat: content is copied from phanbonbiogreen.com, so it will not outrank the original and may be treated as duplicate.
+
 ## Pitfalls we already hit
 - **Do not work inside `~/Documents`.** Node reads files there extremely slowly or hangs (tsc and `next build` never finished).
   The project was moved to `~/Projects`.
@@ -59,6 +69,7 @@ It is a static export (`output: "export"` in `next.config.ts`), no server code. 
 - OpenCode was enabled as an agent in Orca (Settings > Agents).
 
 ## Open items
+- Create GA4 property, set `NEXT_PUBLIC_GA_ID`, verify Search Console (see SEO section).
 - Optional: redirect `www` to the apex (or the reverse) with a Cloudflare Redirect Rule. Today both serve the same content.
 - Optional: rename the domain (see Domain section).
 - Rotate the Gemini key: an earlier key was pasted in chat, delete it at aistudio.google.com and create a new one.

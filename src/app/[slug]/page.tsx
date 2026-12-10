@@ -16,6 +16,8 @@ import {
   siteData,
 } from "@/lib/biogreen";
 import type { ProductDetail } from "@/types/biogreen";
+import { JsonLd } from "@/components/sites/biogreen/JsonLd";
+import { abs, pageMeta, parseViDate, stripHtml } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -29,14 +31,43 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
+  const path = `/${slug}`;
+  const { brand, hotline } = siteData.company;
   const cat = getCategory(slug);
-  if (cat) return { title: `${cat.title} | ${siteData.company.fullName}` };
+  if (cat)
+    return pageMeta({
+      title: cat.title,
+      description: `${cat.title} chính hãng từ ${brand}. Xem sản phẩm và liên hệ hotline ${hotline}.`,
+      path,
+    });
   const prod = getProduct(slug);
-  if (prod) return { title: `${prod.name} | ${siteData.company.fullName}` };
+  if (prod)
+    return pageMeta({
+      title: prod.name,
+      description:
+        stripHtml(prod.shortDescHtml) ||
+        stripHtml(prod.descriptionHtml) ||
+        `${prod.name} thuộc nhóm ${prod.categoryName} của ${brand}. Liên hệ hotline ${hotline} để được tư vấn.`,
+      path,
+      image: prod.detailImage,
+    });
   const art = getArticle(slug);
-  if (art) return { title: `${art.title} | ${siteData.company.fullName}` };
+  if (art)
+    return pageMeta({
+      title: art.title,
+      description:
+        art.excerpt || stripHtml(art.contentHtml) || `${art.title} - ${brand}.`,
+      path,
+      image: art.thumb,
+      type: "article",
+    });
   const policy = getStaticPage(slug);
-  if (policy) return { title: `${policy.title} | ${siteData.company.fullName}` };
+  if (policy)
+    return pageMeta({
+      title: policy.title,
+      description: stripHtml(policy.contentHtml) || `${policy.title} - ${brand}.`,
+      path,
+    });
   return { title: siteData.company.fullName };
 }
 
@@ -96,6 +127,20 @@ export default async function DynamicSlugPage({
           ]}
         />
         <ProductDetailClient product={product} related={related} />
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "Product",
+            name: product.name,
+            image: abs(product.detailImage),
+            description:
+              stripHtml(product.shortDescHtml) ||
+              `${product.name} - ${product.categoryName}`,
+            category: product.categoryName,
+            brand: { "@type": "Brand", name: siteData.company.brand },
+            url: abs(`/${product.slug}`),
+          }}
+        />
       </>
     );
   }
@@ -148,6 +193,20 @@ export default async function DynamicSlugPage({
             </div>
           )}
         </div>
+        {article.section !== "tuyen-dung" && (
+          <JsonLd
+            data={{
+              "@context": "https://schema.org",
+              "@type": "Article",
+              headline: article.title,
+              image: abs(article.thumb),
+              datePublished: parseViDate(article.date),
+              mainEntityOfPage: abs(`/${article.slug}`),
+              author: { "@type": "Organization", name: siteData.company.fullName },
+              publisher: { "@type": "Organization", name: siteData.company.fullName },
+            }}
+          />
+        )}
       </>
     );
   }
