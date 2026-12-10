@@ -1,0 +1,754 @@
+{
+  "company": "CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN",
+  "companyLong": "CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT XUẤT NHẬP KHẨU NÔNG NGHIỆP BIO GREEN",
+  "slogan": "Phát triển bền vững cùng nhà nông",
+  "tagline": "Chất lượng tạo niềm tin – Uy tín tạo thương hiệu",
+  "hotline": "0934 954 145",
+  "hotlineDigits": "0934954145",
+  "email": "nhut.nguyenbiogreen@gmail.com",
+  "address": "Tầng 14, Tòa Nhà HM Town, 412 Nguyễn Thị Minh Khai, Phường Bàn Cờ, TP Hồ Chí Minh",
+  "addressShort": "412 Nguyễn Thị Minh Khai, phường Bàn Cờ, Hồ Chí Minh",
+  "office": "71 Cao Thắng, Tân An, Buôn Ma Thuột, Đắk Lắk",
+  "zalo": "https://zalo.me/0706947939",
+  "website": "www.phanbonbiogreen.com",
+  "products": [
+    {
+      "slug": "fruit-king-18-phan-bon-hon-hop-npk-12-11-18te-pantent-vang",
+      "title": "FRUIT KING 18 - Phân bón hỗn hợp NPK 12-11-18+TE PANTENT VÀNG",
+      "image": "/sites/phanbonbiogreen/products/image-28-4641.jpg.webp",
+      "price": "Liên hệ",
+      "description": ""
+    },
+    {
+      "slug": "mkp-0-52-34-apc-maito",
+      "title": "MKP 0-52-34 (APC MAITO)",
+      "image": "/sites/phanbonbiogreen/products/image-24-5307.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "10-60-10te-ra-hoa-cuc-manh-gnc-08",
+      "title": "10-60-10+TE RA HOA CỰC MẠNH",
+      "image": "/sites/phanbonbiogreen/products/image-23-6284.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "6-32-32te-chan-dot-gia-la-nhanh-npk-dtp-6-32-32te",
+      "title": "6-32-32+TE CHẶN ĐỌT - GIÀ LÁ NHANH",
+      "image": "/sites/phanbonbiogreen/products/image-22-6116.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "sieu-kali-s-tinh-khiet-vt-kalitan-5018s",
+      "title": "Siêu KALI-(S) TINH KHIẾT (VT KALITAN 50+18S)",
+      "image": "/sites/phanbonbiogreen/products/image-27-4928.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "apc-kli-hieu-kno3-13-0-46",
+      "title": "APC KLI Hiệu KNO3 13-0-46",
+      "image": "/sites/phanbonbiogreen/products/178792908198016637084001083686151663708400108368615968b9c4b9ce698926c38d5b5e0d95870-6808.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "dam-ca-amino-win-gold-20-organic-huu-co-dam-dac",
+      "title": "ĐẠM CÁ AMINO - WIN GOLD 20 (Organic Hữu Cơ Đậm Đặc)",
+      "image": "/sites/phanbonbiogreen/products/image-25-1191.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "magie-kem-bien-vang-thanh-xanh-lifemax-s13",
+      "title": "MAGIE KẼM⁺ - Biến Vàng Thành Xanh (LIFEMAX-S13)",
+      "image": "/sites/phanbonbiogreen/products/image-21-4901.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-sieu-phuc-hoi-bien-vang-thanh-xanh-win-gold-20",
+      "title": "Hiệu SIÊU PHỤC HỒI - Biến Vàng Thành Xanh (WIN GOLD 20)",
+      "image": "/sites/phanbonbiogreen/products/image-20-2271.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-20-20-20te-trai-lon-nhanh-xanh-qua-vinaf-20-20-20te",
+      "title": "Hiệu 20-20-20+TE - TRÁI LỚN NHANH - XANH QUẢ",
+      "image": "/sites/phanbonbiogreen/products/image-19-7826.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-sieu-lan-tao-mam-hoa-phosphate-p60-bizamin-dt",
+      "title": "Hiệu SIÊU LÂN TẠO MẦM HOA - Phosphate P60 (BIZAMIN-ĐT)",
+      "image": "/sites/phanbonbiogreen/products/image-5-2189.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "magie-bo-kem-bien-vang-thanh-xanh-ba-mua-12",
+      "title": "MAGIE BO KẼM – Biến Vàng Thành Xanh (BA MÙA 12)",
+      "image": "/sites/phanbonbiogreen/products/image-18-8071.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-vot-hoa-xoai-sieu-keo-bong-lay-nhuy-bizamin-dt",
+      "title": "Hiệu VỌT HOA XOÀI – SIÊU KÉO BÔNG – LẤY NHỤY (BIZAMIN-ĐT)",
+      "image": "/sites/phanbonbiogreen/products/image-4-8053.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-nano-dong-tay-nam-tay-rong-reu-phan-bon-agama-cu",
+      "title": "Hiệu NANO ĐỒNG – TẨY NẤM - TẨY RONG RÊU (PHÂN BÓN AGAMA-CU)",
+      "image": "/sites/phanbonbiogreen/products/image-3-6859.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-len-com-sau-rieng-4-7-15te-phan-bon-massive-blue",
+      "title": "Hiệu LÊN CƠM SẦU RIÊNG 4-7-15+TE (PHÂN BÓN MASSIVE-BLUE)",
+      "image": "/sites/phanbonbiogreen/products/image-17-6466.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-sieu-thuc-trai-lon-trai-4-7-15te-phan-bon-massive-blue",
+      "title": "Hiệu Siêu Thúc Trái - Lớn Trái 4-7-15+TE (PHÂN BÓN MASSIVE-BLUE)",
+      "image": "/sites/phanbonbiogreen/products/image-16-9668.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-15-30-15te-tao-mam-duong-bong-lon-trai-biovina9",
+      "title": "Hiệu 15-30-15+TE – TẠO MẦM - DƯỠNG BÔNG - LỚN TRÁI (BIOVINA9)",
+      "image": "/sites/phanbonbiogreen/products/phantaonam-5105.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "sieu-kali-s-tinh-khiet-kali-hoa-tan-100-vt-kalitan-5018s",
+      "title": "Siêu KALI-(S) TINH KHIẾT – Kali Hòa Tan 100% (VT KALITAN 50+18S)",
+      "image": "/sites/phanbonbiogreen/products/17879291037331663708400108368615166370840010836861552fb744e896ed17b1a34290211e4057b-3403.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "nang-ph-cap-toc-tang-do-ph-cho-dat-vincal-k-humate-apc",
+      "title": "NÂNG pH CẤP TỐC – Tăng Độ pH Cho Đất (VINCAL K - HUMATE APC)",
+      "image": "/sites/phanbonbiogreen/products/image-11-6331.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-kno3-13-0-46-phan-bon-la-hon-hop-nk-apc-kli",
+      "title": "Hiệu KNO_3 13-0-46 (PHÂN BÓN LÁ HỖN HỢP NK APC KLI)",
+      "image": "/sites/phanbonbiogreen/products/178792909088716637084001083686151663708400108368615e6a39a99aa6f86c61b6952b46989861f-4225.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-amino-rong-bien-seaweed-phan-bon-huu-co-win-gold-20",
+      "title": "Hiệu AMINO RONG BIỂN (Seaweed) – PHÂN BÓN HỮU CƠ WIN GOLD 20",
+      "image": "/sites/phanbonbiogreen/products/image-15-2007.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-dam-ca-amino-organic-huu-co-dam-dac-phan-bon-huu-co-win-gold-20",
+      "title": "Hiệu ĐẠM CÁ AMINO – Organic Hữu Cơ Đậm Đặc (PHÂN BÓN HỮU CƠ WIN GOLD 20)",
+      "image": "/sites/phanbonbiogreen/products/image-14-2737.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "sieu-thuc-trai-lon-trai-22te-phan-bon-huu-co-win-gold-22",
+      "title": "SIÊU THÚC TRÁI - LỚN TRÁI 22+TE (PHÂN BÓN HỮU CƠ WIN GOLD 22)",
+      "image": "/sites/phanbonbiogreen/products/image-10-8644.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "nano-duong-chat-phuc-hoi",
+      "title": "NANO DƯỠNG CHẤT PHỤC HỒI",
+      "image": "/sites/phanbonbiogreen/products/image-9-2990.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "agri-phos-610-phong-ngua-benh-so-1-phytophthora-phan-da-luong-btcvn-013",
+      "title": "AGRI PHOS 610 – Phòng Ngừa Bệnh Số 1 Phytophthora (PHÂN ĐA LƯỢNG BTCVN 013)",
+      "image": "/sites/phanbonbiogreen/products/image-8-7032.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "bio-k-humate-phan-bon-la-vo-co-nhieu-thanh-phan-vinacal-k-humate-apc",
+      "title": "Bio K-Humate (PHÂN BÓN LÁ VÔ CƠ NHIỀU THÀNH PHẦN VINACAL K-HUMATE APC)",
+      "image": "/sites/phanbonbiogreen/products/image-13-8629.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-dap-huu-co-phan-bon-huu-co-win-gold-20",
+      "title": "Hiệu D.A.P HỮU CƠ (PHÂN BÓN HỮU CƠ WIN GOLD 20)",
+      "image": "/sites/phanbonbiogreen/products/image-7-9107.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-7-5-44te-lon-trai-vo-gao-to-cu-phan-bon-la-npk-trung-vi-luong-gnc-07",
+      "title": "Hiệu 7-5-44+TE – LỚN TRÁI - VÔ GẠO - TO CỦ (PHÂN BÓN LÁ NPK-TRUNG-VI LƯỢNG GNC 07)",
+      "image": "/sites/phanbonbiogreen/products/17879291212891663708400108368615166370840010836861500b8c20b03f7b81c1dc361591816a6f2-3831.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "kali-silic-phan-bon-la-kali-trung-luong-kali-silic-ab",
+      "title": "Kali Silic (PHÂN BÓN LÁ KALI-TRUNG LƯỢNG KALI SILIC AB)",
+      "image": "/sites/phanbonbiogreen/products/image-6-9077.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-kno3-13-0-46te-phan-bon-la-hon-hop-nk-apc-kli",
+      "title": "Hiệu KNO3 13-0-46+TE (PHÂN BÓN LÁ HỖN HỢP NK APC KLI)",
+      "image": "/sites/phanbonbiogreen/products/kno3-1622.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "30-10-10te-ra-re-cuc-manh-dam-choi-cuc-nhanh-phan-bon-la-npk-trung-vi-luong-vt-30-10-10te",
+      "title": "5 +TE - RA RỄ CỰC MẠNH - ĐÂM CHỒI CỰC NHANH",
+      "image": "/sites/phanbonbiogreen/products/27df2d74e4db65853cca10-5433.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "humic-acid-xanh-nhanh-tot-ben-phan-bon-huu-co-win-gold-20",
+      "title": "HUMIC ACID – Xanh Nhanh - Tốt Bền (PHÂN BÓN HỮU CƠ WIN GOLD 20)",
+      "image": "/sites/phanbonbiogreen/products/178792912164716637084001083686151663708400108368615faf92a8a39e5c2d0d51646865c9a5643-1019.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "magie-kem-phan-bon-trung-luong-lifemax-s13",
+      "title": "MAGIE KẼM+ (PHÂN BÓN TRUNG LƯỢNG LIFEMAX-S13)",
+      "image": "/sites/phanbonbiogreen/products/1787929121723166370840010836861516637084001083686154712ff32a97ef67cf9979596e738cd19-5378.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "humic-fulvic-phan-bon-sinh-hoc-humic-diamon-soluble-99-abio-03",
+      "title": "HUMIC FULVIC (PHÂN BÓN SINH HỌC HUMIC DIAMON SOLUBLE 99 ABIO-03)",
+      "image": "/sites/phanbonbiogreen/products/humic-fulvic-7201.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-humic-acid-phan-bon-huu-co-win-gold-60",
+      "title": "Hiệu HUMIC ACID (PHÂN BÓN HỮU CƠ WIN GOLD 60)",
+      "image": "/sites/phanbonbiogreen/products/humic-acvid-3916.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "15-30-15te-tao-mam-duong-bong-lon-trai-phan-bon-la-npk-vi-luong-biovina9-km-15-30-15te",
+      "title": "15-30-15+TE – TẠO MẦM - DƯỠNG BÔNG - LỚN TRÁI (PHÂN BÓN LÁ NPK-VI LƯỢNG BIOVINA9 (KM 15-30-15+TE))",
+      "image": "/sites/phanbonbiogreen/products/1787929137058166370840010836861516637084001083686157ab92cd375a95d9490f977db4148d532-2179.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "hieu-amino-canxi-bo-zn-xanh-qua-dai-cuong-phan-bon-vi-luong-ba-mua-15",
+      "title": "Hiệu Amino Canxi Bo Zn – XANH QUẢ - DAI CUỐNG (PHÂN BÓN VI LƯỢNG BA MÙA 15)",
+      "image": "/sites/phanbonbiogreen/products/image-2-5403.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "sieu-duong-trai-lon-trai-20-te-phan-bon-huu-co-win-gold-22",
+      "title": "SIÊU DƯỠNG TRÁI - LỚN TRÁI 20 + TE (PHÂN BÓN HỮU CƠ WIN GOLD 22)",
+      "image": "/sites/phanbonbiogreen/products/geminigeneratedimaged8r717d8r717d8r7-5570.png.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "sieu-lan-tao-mam-hoa-0-60-10",
+      "title": "SIÊU LÂN TẠO MẦM HOA (0-60-10)",
+      "image": "/sites/phanbonbiogreen/products/178668044727880054672810415032668005467281041503266b33881af94e4ee758999e83fb35947fd-3403.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "chan-dung-dot",
+      "title": "CHẶN ĐỨNG ĐỌT",
+      "image": "/sites/phanbonbiogreen/products/chan-dung-dot-9909.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "sieu-lan-do",
+      "title": "SIÊU LÂN ĐỎ ",
+      "image": "/sites/phanbonbiogreen/products/2aoboqwurezs4stbivywtxbwl84mkrac4mymwf4i-8715.jpg.webp",
+      "price": "Liên hệ"
+    },
+    {
+      "slug": "combi-tinh-khiet",
+      "title": "COMBI TINH KHIẾT ",
+      "image": "/sites/phanbonbiogreen/products/z8227727956744d94cbd258ccd6e4104b904036c24cd88-2886.jpg.webp",
+      "price": "Liên hệ"
+    }
+  ],
+  "news": [],
+  "pages": {
+    "gioi-thieu": {
+      "title": "CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN",
+      "text": "CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN là doanh nghiệp hoạt động trong lĩnh vực nông nghiệp, phân bón và giải pháp dinh dưỡng cây trồng , với định hướng cung cấp các sản phẩm chất lượng và giải pháp phù hợp, đồng hành cùng nhà nông trong quá trình sản xuất và phát triển nông nghiệp bền vững. \r\n\r\n Bio Green – Đồng hành cùng sự phát triển của nông nghiệp \r\n\r\n Nông nghiệp là lĩnh vực gắn liền với đời sống và sự phát triển kinh tế. Trong đó, việc cung cấp dinh dưỡng phù hợp cho cây trồng là một trong những yếu tố quan trọng góp phần nâng cao hiệu quả sản xuất. \n\n\r\n\r\n Với định hướng lấy chất lượng và uy tín làm nền tảng, Bio Green mong muốn trở thành đơn vị đáng tin cậy đối với nhà nông, đại lý và các đối tác trong lĩnh vực nông nghiệp. \n\n\r\n\r\n Chúng tôi luôn chú trọng xây dựng hệ thống sản phẩm đa dạng, đáp ứng nhu cầu sử dụng phân bón và dinh dưỡng cây trồng trong nhiều mô hình canh tác. Bên cạnh sản phẩm, Bio Green hướng đến việc đồng hành cùng khách hàng thông qua sự tư vấn, hỗ trợ và hợp tác lâu dài. \n\n\r\n\r\n Lĩnh vực hoạt động của Bio Green \r\n\r\n CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN tập trung hoạt động trong lĩnh vực sản xuất, kinh doanh và xuất nhập khẩu các sản phẩm phục vụ ngành nông nghiệp. \n\n\r\n\r\n Các nhóm sản phẩm chính của công ty gồm: \n\n\r\n\r\n \r\n Phân NPK: Phục vụ nhu cầu bổ sung dinh dưỡng đa lượng cho cây trồng. \r\n Phân hữu cơ: Hướng đến giải pháp bổ sung dinh dưỡng hữu cơ và chăm sóc đất. \r\n Phân vi lượng: Cung cấp các sản phẩm bổ sung dưỡng chất vi lượng cho cây. \r\n Phân sinh học: Hướng đến các giải pháp nông nghiệp hiện đại và bền vững. \r\n Giải pháp dinh dưỡng cây trồng: Đa dạng sản phẩm phục vụ quá trình chăm sóc cây theo từng nhu cầu. \r\n \r\n\r\n Thông qua hệ thống sản phẩm và hoạt động kinh doanh, Bio Green hướng đến việc tạo ra những giá trị thiết thực cho khách hàng, đối tác và cộng đồng nông nghiệp. \n\n\r\n\r\n Tầm nhìn của Bio Green \r\n\r\n Bio Green hướng đến trở thành thương hiệu uy tín trong lĩnh vực phân bón và giải pháp dinh dưỡng cây trồng , từng bước mở rộng thị trường và xây dựng hệ thống phân phối chuyên nghiệp. \n\n\r\n\r\n Công ty định hướng phát triển lâu dài dựa trên nền tảng chất lượng sản phẩm, uy tín thương hiệu và sự đồng hành cùng khách hàng. Bio Green mong muốn góp phần đưa những giải pháp nông nghiệp phù hợp đến gần hơn với nhà nông, đại lý và đối tác trên thị trường. \n\n\r\n\r\n Sứ mệnh \r\n\r\n Sứ mệnh của Bio Green là cung cấp những sản phẩm và giải pháp phục vụ nông nghiệp chất lượng, phù hợp với nhu cầu thực tế , đồng thời tạo dựng mối quan hệ hợp tác lâu dài với khách hàng và đối tác. \n\n\r\n\r\n Chúng tôi luôn hướng đến việc mang lại giá trị thiết thực cho người sử dụng, góp phần hỗ trợ nâng cao hiệu quả canh tác và hướng đến một nền nông nghiệp xanh, hiện đại và bền vững. \n\n\r\n\r\n Giá trị cốt lõi \r\n\r\n Chất lượng \r\n\r\n Bio Green lấy chất lượng sản phẩm làm yếu tố quan trọng trong quá trình xây dựng và phát triển thương hiệu. Chúng tôi luôn hướng đến việc cung cấp những sản phẩm phù hợp với nhu cầu của thị trường. \n\n\r\n\r\n Uy tín \r\n\r\n Uy tín là nền tảng để Bio Green xây dựng mối quan hệ lâu dài với khách hàng và đối tác. Công ty đề cao tinh thần trách nhiệm, sự minh bạch và cam kết trong quá trình hợp tác. \n\n\r\n\r\n Đồng hành \r\n\r\n Bio Green không chỉ cung cấp sản phẩm mà còn mong muốn trở thành người bạn đồng hành của nhà nông và đối tác trong quá trình phát triển. \n\n\r\n\r\n Phát triển bền vững \r\n\r\n Công ty hướng đến các giải pháp phù hợp với xu hướng phát triển của nền nông nghiệp hiện đại, chú trọng hiệu quả, chất lượng và tính bền vững trong sản xuất. \n\n\r\n\r\n Cam kết của Bio Green \r\n\r\n Với phương châm “Chất lượng tạo niềm tin – Uy tín tạo thương hiệu – Đồng hành cùng nhà nông” , Bio Green luôn nỗ lực hoàn thiện sản phẩm và dịch vụ để đáp ứng tốt hơn nhu cầu của khách hàng. \n\n\r\n\r\n Chúng tôi cam kết: \n\n\r\n\r\n \r\n Luôn chú trọng chất lượng sản phẩm. \r\n Không ngừng cải tiến và phát triển danh mục sản phẩm. \r\n Đặt lợi ích và sự hài lòng của khách hàng làm trọng tâm. \r\n Xây dựng quan hệ hợp tác lâu dài với đối tác và hệ thống phân phối. \r\n Hướng đến những giải pháp phù hợp với nền nông nghiệp hiện đại. \r\n Không ngừng nâng cao giá trị và uy tín thương hiệu Bio Green. \r\n \r\n\r\n Bio Green – Hướng đến nền nông nghiệp xanh và bền vững \r\n\r\n Trong tương lai, CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN tiếp tục tập trung phát triển lĩnh vực phân bón và dinh dưỡng cây trồng, mở rộng thị trường và nâng cao chất lượng sản phẩm. \n\n\r\n\r\n Bio Green tin rằng sự phát triển của doanh nghiệp luôn gắn liền với sự thành công của khách hàng và đối tác. Vì vậy, chúng tôi sẽ không ngừng nỗ lực để mang đến những sản phẩm phù hợp, những giải pháp thiết thực và dịch vụ ngày càng chuyên nghiệp. \n\n\r\n\r\n Với tinh thần “Chất lượng tạo niềm tin – Uy tín tạo thương hiệu – Đồng hành cùng nhà nông” , Bio Green mong muốn trở thành thương hiệu được tin tưởng trong ngành nông nghiệp, cùng khách hàng và đối tác tạo dựng những giá trị lâu dài. \n\n\r\n\r\n THÔNG TIN CÔNG TY \r\n\r\n CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN \n\n\r\n\r\n 📞 Hotline: 0934 954 145 \n\n\r\n\r\n Trụ sở: Tầng 14, Tòa Nhà HM Town, 412 Nguyễn Thị Minh Khai, Phường Bàn Cờ, TP. Hồ Chí Minh. \n\n\r\n\r\n Văn phòng đại diện Đắk Lắk: 71 Cao Thắng, Tân An, Buôn Ma Thuột, Đắk Lắk. \n\n\r\n\r\n BIO GREEN – CHẤT LƯỢNG TẠO NIỀM TIN – UY TÍN TẠO THƯƠNG HIỆU – ĐỒNG HÀNH CÙNG NHÀ NÔNG.",
+      "images": [
+        "/sites/phanbonbiogreen/img/vitri.svg",
+        "/sites/phanbonbiogreen/img/email.svg",
+        "/sites/phanbonbiogreen/img/phone.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/menu-language.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/EN.png",
+        "/sites/phanbonbiogreen/photos/logo-biogreen-photoroom-2495.png.webp",
+        "/sites/phanbonbiogreen/img/icon-search.svg",
+        "/sites/phanbonbiogreen/news/logo-footer-5088.png.webp",
+        "/sites/phanbonbiogreen/photos/mxh-fb-2485.png",
+        "/sites/phanbonbiogreen/photos/mxh-tt-4683.png",
+        "/sites/phanbonbiogreen/photos/mxh-ytb-5582.png",
+        "/sites/phanbonbiogreen/photos/mxh-ig-8562.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/zl.png",
+        "/sites/phanbonbiogreen/img/fp-phone.png",
+        "/sites/phanbonbiogreen/img/fp-sms.png",
+        "/sites/phanbonbiogreen/img/fp-chiduong.png",
+        "/sites/phanbonbiogreen/img/fp-zalo.png",
+        "/sites/phanbonbiogreen/img/fp-mess.png"
+      ]
+    },
+    "san-pham": {
+      "title": "Sản phẩm",
+      "text": "Sản phẩm \n \n \n\n \n \n\n \n \n\n \n\n \n \n \n \n \n\n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n\n \n \n\n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \n\n \n \r\n \r\n \n \n \n \n \n CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT XUẤT NHẬP KHẨU NÔNG NGHIỆP BIO GREEN \n CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT XUẤT NHẬP KHẨU NÔNG NGHIỆP BIO GREEN \n 0934954145 \n http://phanbonbiogreen.com/ \n \n \n \n Tầng 14, Tòa Nhà HM Town, 412 Nguyễn Thị Minh Khai, Phường Bàn Cờ, TP Hồ Chí Minh \n nhut.nguyenbiogreen@gmail.com \n \n \n Hotline: 0934 954 145 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n Trang chủ \n \n \n Giới thiệu \n \n \n Sản phẩm \n \n \n Phân NPK \n \n \n Phân NPK \n \n \n Phân bón lá hỗn hợp PK \n \n \n Phân bón lá hỗn hợp NK \n \n \n Phân bón NPK vi lượng \n \n \n \n \n Phân Hữu Cơ \n \n \n Phân Trung Vi Lượng \n \n \n Phân Sinh học \n \n \n \n \n Dịch vụ \n \n \n \n \n \n \n \n \n \n Tuyển dụng \n \n \n Tin tức \n \n \n Liên hệ \n \n \n \n \n \n \n \n \n \n \n \n \n Trang chủ Sản phẩm \n \n Sản phẩm \n \n\n \n \n \n \n \n \n \n \n \n 5-5-6+TE - NANO LỚN TRÁI \n \n Liên hệ \n \n \n\n \n \n \n \n \n \n \n \n \n COMBI TINH KHIẾT \n \n Liên hệ \n \n \n\n \n \n \n \n \n \n \n \n \n AMINO HUMIC \n \n Liên hệ \n \n \n\n \n \n \n \n \n \n \n \n \n TRICHODERMA \n \n Liên hệ \n \n \n\n \n \n \n \n \n \n \n \n \n D.A.P HỮU CƠ \n \n Liên hệ \n \n \n\n \n \n \n \n \n \n \n \n \n HUMIC AMINO \n \n Liên hệ \n \n \n\n \n \n \n \n \n \n \n \n \n SIÊU LÂN ĐỎ \n \n Liên hệ \n \n \n\n \n \n \n \n \n \n \n \n \n CHẶN ĐỨNG ĐỌT \n \n Liên hệ \n \n \n\n \n \n \n \n \n \n \n \n \n KALI BO SỮA \n \n Liên hệ",
+      "images": [
+        "/sites/phanbonbiogreen/img/vitri.svg",
+        "/sites/phanbonbiogreen/img/email.svg",
+        "/sites/phanbonbiogreen/img/phone.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/menu-language.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/EN.png",
+        "/sites/phanbonbiogreen/photos/logo-biogreen-photoroom-2495.png.webp",
+        "/sites/phanbonbiogreen/img/icon-search.svg",
+        "/sites/phanbonbiogreen/products/2aoboqyvgaziyybjxnntsr8jxdvwgabnfm3v8t9e7-5485.jpg.webp",
+        "/sites/phanbonbiogreen/products/z8227727956744d94cbd258ccd6e4104b904036c24cd88-2886.jpg.webp",
+        "/sites/phanbonbiogreen/products/amino-humic-7124.jpg.webp",
+        "/sites/phanbonbiogreen/products/trichoderma-hop-8359.jpg.webp",
+        "/sites/phanbonbiogreen/products/z82277280424505c53d99597f503ec3959b04b8f564df6-6430.jpg.webp",
+        "/sites/phanbonbiogreen/products/z8227727965260a6be8d717a2b20cdf10b9153d089b6ff-4755.jpg.webp",
+        "/sites/phanbonbiogreen/products/2aoboqwurezs4stbivywtxbwl84mkrac4mymwf4i-8715.jpg.webp",
+        "/sites/phanbonbiogreen/products/chan-dung-dot-9909.jpg.webp",
+        "/sites/phanbonbiogreen/products/kali-bo-sua-2751.jpg.webp",
+        "/sites/phanbonbiogreen/products/sieu-vo-gao-6495.jpg.webp",
+        "/sites/phanbonbiogreen/products/sieu-ruoc-dong-7703.jpg.webp",
+        "/sites/phanbonbiogreen/products/bo-trac-8286.jpg.webp",
+        "/sites/phanbonbiogreen/news/logo-footer-5088.png.webp",
+        "/sites/phanbonbiogreen/photos/mxh-fb-2485.png",
+        "/sites/phanbonbiogreen/photos/mxh-tt-4683.png",
+        "/sites/phanbonbiogreen/photos/mxh-ytb-5582.png",
+        "/sites/phanbonbiogreen/photos/mxh-ig-8562.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/zl.png",
+        "/sites/phanbonbiogreen/img/fp-phone.png",
+        "/sites/phanbonbiogreen/img/fp-sms.png",
+        "/sites/phanbonbiogreen/img/fp-chiduong.png",
+        "/sites/phanbonbiogreen/img/fp-zalo.png",
+        "/sites/phanbonbiogreen/img/fp-mess.png"
+      ]
+    },
+    "dich-vu": {
+      "title": "Dịch vụ",
+      "text": "Dịch vụ \n \n \n\n \n \n\n \n \n\n \n\n \n \n \n \n \n\n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n\n \n \n\n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \n\n \n \r\n \r\n \n \n \n \n \n CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT XUẤT NHẬP KHẨU NÔNG NGHIỆP BIO GREEN \n CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT XUẤT NHẬP KHẨU NÔNG NGHIỆP BIO GREEN \n 0934954145 \n http://phanbonbiogreen.com/ \n \n \n \n Tầng 14, Tòa Nhà HM Town, 412 Nguyễn Thị Minh Khai, Phường Bàn Cờ, TP Hồ Chí Minh \n nhut.nguyenbiogreen@gmail.com \n \n \n Hotline: 0934 954 145 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n Trang chủ \n \n \n Giới thiệu \n \n \n Sản phẩm \n \n \n Phân NPK \n \n \n Phân NPK \n \n \n Phân bón lá hỗn hợp PK \n \n \n Phân bón lá hỗn hợp NK \n \n \n Phân bón NPK vi lượng \n \n \n \n \n Phân Hữu Cơ \n \n \n Phân Trung Vi Lượng \n \n \n Phân Sinh học \n \n \n \n \n Dịch vụ \n \n \n \n \n \n \n \n \n \n Tuyển dụng \n \n \n Tin tức \n \n \n Liên hệ \n \n \n \n \n \n \n \n \n \n \n \n \n Trang chủ Dịch vụ \n \n Dịch vụ \n \n \n \n \n \n \n \n \n \n \n \n Dịch vụ 28/08/2026 \n\n \n \n Giải Pháp Nông Nghiệp Bền Vững \n \n CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN định hướng cung cấp các sản phẩm và giải pháp dinh dưỡng cây trồng phù hợp, đồng hành cùng nhà nông trong quá trình xây dựng mô hình canh tác hiệu quả và hướng đến phát triển nông nghiệp bền vững.\n\n \n \n \n \n \n \n \n \n \n \n \n Dịch vụ 28/08/2026 \n\n \n \n Hợp Tác Đại Lý \n \n CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN xây dựng chính sách hợp tác đại lý phân bón với mong muốn mở rộng hệ thống phân phối, đồng thời tạo cơ hội hợp tác lâu dài cùng các đại lý, nhà phân phối và đối tác trong lĩnh vực nông nghiệp.\n\n \n \n \n \n \n \n \n \n \n \n \n Dịch vụ 28/08/2026 \n\n \n \n Phân Phối Phân Bón \n \n CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN cung cấp dịch vụ phân phối phân bón đến nhà nông, cửa hàng vật tư nông nghiệp, đại lý và đối tác trên nhiều khu vực. Với danh mục sản phẩm đa dạng, Bio Green hướng đến đáp ứng nhu cầu dinh dưỡng cho nhiều loại cây trồng và mô hình canh tác.\n\n \n \n \n \n \n \n \n \n \n \n \n Dịch vụ 28/08/2026 \n\n \n \n Tư Vấn Sử Dụng Phân Bón \n \n CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN cung cấp dịch vụ tư vấn sử dụng phân bón, hỗ trợ nhà nông, đại lý và khách hàng tìm hiểu sản phẩm và lựa chọn giải pháp dinh dưỡng phù hợp với nhu cầu thực tế.\n\n \n \n \n \n \n \n \n \n \n \n \n Dịch vụ 28/08/2026 \n\n \n \n Cung Cấp Phân Bón \n \n CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN chuyên cung cấp phân bón và các giải pháp dinh dưỡng cho cây trồng, đáp ứng nhu cầu của nhà nông, đại lý, cửa hàng vật tư nông nghiệp và đối tác trên thị trường.\n\n \n \n \n \n \n \n \n \n \n \n \n Dịch vụ 28/08/2026 \n\n \n \n Tư Vấn Dinh Dưỡng Cây Trồng \n \n <p class=\"news-desc text-split text-s",
+      "images": [
+        "/sites/phanbonbiogreen/img/vitri.svg",
+        "/sites/phanbonbiogreen/img/email.svg",
+        "/sites/phanbonbiogreen/img/phone.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/menu-language.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/EN.png",
+        "/sites/phanbonbiogreen/photos/logo-biogreen-photoroom-2495.png.webp",
+        "/sites/phanbonbiogreen/img/icon-search.svg",
+        "/sites/phanbonbiogreen/news/photo-1755590829904-17555908302442005658666-7612.png.webp",
+        "/sites/phanbonbiogreen/news/images-7218.jpeg.webp",
+        "/sites/phanbonbiogreen/news/images-1-3107.jpeg.webp",
+        "/sites/phanbonbiogreen/news/images-2-9648.jpeg.webp",
+        "/sites/phanbonbiogreen/news/phan-bon-cung-cap-nguon-duong-chat-vang-cho-cay-trong-6959.jpg.webp",
+        "/sites/phanbonbiogreen/news/cua-hang-phan-bon-3-4160.jpg.webp",
+        "/sites/phanbonbiogreen/news/logo-footer-5088.png.webp",
+        "/sites/phanbonbiogreen/photos/mxh-fb-2485.png",
+        "/sites/phanbonbiogreen/photos/mxh-tt-4683.png",
+        "/sites/phanbonbiogreen/photos/mxh-ytb-5582.png",
+        "/sites/phanbonbiogreen/photos/mxh-ig-8562.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/zl.png",
+        "/sites/phanbonbiogreen/img/fp-phone.png",
+        "/sites/phanbonbiogreen/img/fp-sms.png",
+        "/sites/phanbonbiogreen/img/fp-chiduong.png",
+        "/sites/phanbonbiogreen/img/fp-zalo.png",
+        "/sites/phanbonbiogreen/img/fp-mess.png"
+      ]
+    },
+    "tuyen-dung": {
+      "title": "Tuyển dụng",
+      "text": "Tuyển dụng \n \n \n\n \n \n\n \n \n\n \n\n \n \n \n \n \n\n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n\n \n \n\n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \n\n \n \r\n \r\n \n \n \n \n \n CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT XUẤT NHẬP KHẨU NÔNG NGHIỆP BIO GREEN \n CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT XUẤT NHẬP KHẨU NÔNG NGHIỆP BIO GREEN \n 0934954145 \n http://phanbonbiogreen.com/ \n \n \n \n Tầng 14, Tòa Nhà HM Town, 412 Nguyễn Thị Minh Khai, Phường Bàn Cờ, TP Hồ Chí Minh \n nhut.nguyenbiogreen@gmail.com \n \n \n Hotline: 0934 954 145 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n Trang chủ \n \n \n Giới thiệu \n \n \n Sản phẩm \n \n \n Phân NPK \n \n \n Phân NPK \n \n \n Phân bón lá hỗn hợp PK \n \n \n Phân bón lá hỗn hợp NK \n \n \n Phân bón NPK vi lượng \n \n \n \n \n Phân Hữu Cơ \n \n \n Phân Trung Vi Lượng \n \n \n Phân Sinh học \n \n \n \n \n Dịch vụ \n \n \n \n \n \n \n \n \n \n Tuyển dụng \n \n \n Tin tức \n \n \n Liên hệ \n \n \n \n \n \n \n \n \n \n \n \n \n Trang chủ Tuyển dụng \n \n Tuyển dụng \n \n \n \n \n \n \n \n \n \n \n \n Tuyển dụng 29/08/2026 \n\n \n \n BIO GREEN TUYỂN DỤNG NHÂN VIÊN KINH DOANH TẠI BUÔN MA THUỘT \n \n CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN thông báo tuyển dụng Nhân viên Kinh doanh tại Buôn Ma Thuột, dành cho ứng viên nữ từ 22 – 35 tuổi. Đây là cơ hội phù hợp với những bạn yêu thích công việc kinh doanh, chăm sóc khách hàng và mong muốn phát triển lâu dài trong lĩnh vực nông nghiệp.\n\n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n Thông tin liên hệ \n Địa chỉ: 412 Nguyễn Thị Minh Khai, phường Bàn Cờ, Hồ Chí Minh\n\n\r\n\r\n Địa chỉ văn phòng đại diện: 71 Cao Thắng, Tân An, Buôn Ma Thuột, Đắk Lắk\n\n\r\n\r\n Hotline: 0934 954 145\n\n\r\n\r\n Email: nhut.nguyenbiogreen@gmail.com\n\n\r\n\r\n Website: www.phanbonbiogreen.com\n\n\r\n \n \n \n Các chính sách \n \n Chính sách đổi trả sản phẩm \n Chính sách vận chuyển \n Chính sách thanh toán \n Chính sách bảo mật \n \n \n \n Fanpage \n \n \n \n \n \n \n © 2026 CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT XUẤT NHẬP KHẨU NÔNG NGHIỆP BIO GREEN . Design by Vina Software (VNS) \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \n /* Hotline1: Chỉ chỉnh sửa phần icon bên trong */\n .btn-phone span {\n display: flex;\n justify-content: center;\n align-items: center;\n width: 50px;\n height: 50px;\n border-radius: 50%;\n background: var(--color-main);\n position: relative;\n z-index: 1;\n font-size: 20px;\n color: #ffffff;\n }\n .btn-phone i {\n transform: rotate(90deg);\n width: 38px;\n height: 38px;\n border-radius: 50%;",
+      "images": [
+        "/sites/phanbonbiogreen/img/vitri.svg",
+        "/sites/phanbonbiogreen/img/email.svg",
+        "/sites/phanbonbiogreen/img/phone.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/menu-language.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/EN.png",
+        "/sites/phanbonbiogreen/photos/logo-biogreen-photoroom-2495.png.webp",
+        "/sites/phanbonbiogreen/img/icon-search.svg",
+        "/sites/phanbonbiogreen/news/23482846-3379.jpg.webp",
+        "/sites/phanbonbiogreen/news/logo-footer-5088.png.webp",
+        "/sites/phanbonbiogreen/photos/mxh-fb-2485.png",
+        "/sites/phanbonbiogreen/photos/mxh-tt-4683.png",
+        "/sites/phanbonbiogreen/photos/mxh-ytb-5582.png",
+        "/sites/phanbonbiogreen/photos/mxh-ig-8562.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/zl.png",
+        "/sites/phanbonbiogreen/img/fp-phone.png",
+        "/sites/phanbonbiogreen/img/fp-sms.png",
+        "/sites/phanbonbiogreen/img/fp-chiduong.png",
+        "/sites/phanbonbiogreen/img/fp-zalo.png",
+        "/sites/phanbonbiogreen/img/fp-mess.png"
+      ]
+    },
+    "tin-tuc": {
+      "title": "Tin tức",
+      "text": "Tin tức \n \n \n\n \n \n\n \n \n\n \n\n \n \n \n \n \n\n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n\n \n \n\n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \n\n \n \r\n \r\n \n \n \n \n \n CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT XUẤT NHẬP KHẨU NÔNG NGHIỆP BIO GREEN \n CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT XUẤT NHẬP KHẨU NÔNG NGHIỆP BIO GREEN \n 0934954145 \n http://phanbonbiogreen.com/ \n \n \n \n Tầng 14, Tòa Nhà HM Town, 412 Nguyễn Thị Minh Khai, Phường Bàn Cờ, TP Hồ Chí Minh \n nhut.nguyenbiogreen@gmail.com \n \n \n Hotline: 0934 954 145 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n Trang chủ \n \n \n Giới thiệu \n \n \n Sản phẩm \n \n \n Phân NPK \n \n \n Phân NPK \n \n \n Phân bón lá hỗn hợp PK \n \n \n Phân bón lá hỗn hợp NK \n \n \n Phân bón NPK vi lượng \n \n \n \n \n Phân Hữu Cơ \n \n \n Phân Trung Vi Lượng \n \n \n Phân Sinh học \n \n \n \n \n Dịch vụ \n \n \n \n \n \n \n \n \n \n Tuyển dụng \n \n \n Tin tức \n \n \n Liên hệ \n \n \n \n \n \n \n \n \n \n \n \n \n Trang chủ Tin tức \n \n Tin tức \n \n \n \n \n \n \n \n \n \n \n \n Tin tức 28/08/2026 \n\n \n \n CÁCH CHĂM SÓC CÂY TRỒNG TRONG MÙA MƯA HIỆU QUẢ \n \n Mùa mưa mang đến nguồn nước tự nhiên cần thiết cho cây trồng nhưng đồng thời cũng tạo ra nhiều thay đổi về độ ẩm đất, khả năng hấp thụ dinh dưỡng và điều kiện sinh trưởng của cây. Nếu không được chăm sóc đúng cách, cây có thể phát triển kém, đất bị úng nước hoặc xảy ra nhiều vấn đề ảnh hưởng đến năng suất.\n\n \n \n \n \n \n \n \n \n \n \n \n Tin tức 28/08/2026 \n\n \n \n CÁCH BÓN PHÂN CHO CÂY TRỒNG ĐÚNG CÁCH GIÚP CÂY SINH TRƯỞNG KHỎE MẠNH \n \n Bón phân là một trong những bước quan trọng trong quá trình chăm sóc cây trồng. Tuy nhiên, không phải cứ bón nhiều phân là cây sẽ phát triển tốt. Bón phân đúng loại, đúng thời điểm và đúng liều lượng mới giúp cây hấp thụ dinh dưỡng hiệu quả, hạn chế lãng phí và hỗ trợ quá trình sinh trưởng ổn định.\n\n \n \n \n \n \n \n \n \n \n \n \n Tin tức 28/08/2026 \n\n \n \n NHỮNG LOẠI PHÂN BÓN THƯỜNG DÙNG CHO CÂY CẢNH \n \n Cây cảnh không chỉ giúp không gian sống trở nên xanh mát, đẹp mắt mà còn góp phần tạo nên môi trường gần gũi với thiên nhiên. Để cây cảnh sinh trưởng khỏe mạnh, có bộ lá xanh đẹp và phát triển ổn định, việc bổ sung dinh dưỡng đúng cách là điều cần thiết. Vậy những loại phân bón thường dùng cho cây cảnh gồm những loại nào? Hãy cùng Bio Green tìm hiểu trong bài viết dưới đây.\n\n \n \n \n \n \n \n \n \n \n \n \n Tin tức 28/08/2026 \n\n \n \n TÌM KIẾM ĐƠN VỊ PHÂN BÓN UY TÍN TẠI ĐẮK LẮK – LỰA CHỌN ĐÚNG CHO NHÀ NÔNG \n \n Tìm kiếm đơn vị phân bón uy tín tại Đắk Lắk là nhu cầu được nhiều nhà vườn, đại lý và hộ sản xuất nông nghiệp quan tâm. Với đặc thù là khu vực có thế mạnh về cà phê, hồ tiêu, sầu riêng và nhiều loại cây trồng khác, nhu cầu sử dụng phân bón và các giải pháp dinh dưỡng cây trồng tại Đắk Lắk ngày càng đa dạng.",
+      "images": [
+        "/sites/phanbonbiogreen/img/vitri.svg",
+        "/sites/phanbonbiogreen/img/email.svg",
+        "/sites/phanbonbiogreen/img/phone.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/menu-language.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/EN.png",
+        "/sites/phanbonbiogreen/photos/logo-biogreen-photoroom-2495.png.webp",
+        "/sites/phanbonbiogreen/img/icon-search.svg",
+        "/sites/phanbonbiogreen/news/dat-trong-cay-canh-1-4903.jpg.webp",
+        "/sites/phanbonbiogreen/news/vi-sao-phai-bon-phan-cho-cay-trong-7364.jpg.webp",
+        "/sites/phanbonbiogreen/news/4-nguyen-tac-khong-the-quen-khi-bon-phan-cho-cay-trong-8657.png.webp",
+        "/sites/phanbonbiogreen/news/cach-bon-phan-npk-cho-cay-canh-1-1200x800-5628.jpg.webp",
+        "/sites/phanbonbiogreen/news/logo-footer-5088.png.webp",
+        "/sites/phanbonbiogreen/photos/mxh-fb-2485.png",
+        "/sites/phanbonbiogreen/photos/mxh-tt-4683.png",
+        "/sites/phanbonbiogreen/photos/mxh-ytb-5582.png",
+        "/sites/phanbonbiogreen/photos/mxh-ig-8562.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/zl.png",
+        "/sites/phanbonbiogreen/img/fp-phone.png",
+        "/sites/phanbonbiogreen/img/fp-sms.png",
+        "/sites/phanbonbiogreen/img/fp-chiduong.png",
+        "/sites/phanbonbiogreen/img/fp-zalo.png",
+        "/sites/phanbonbiogreen/img/fp-mess.png"
+      ]
+    },
+    "lien-he": {
+      "title": "Liên hệ",
+      "text": "Liên hệ \n \n \n\n \n \n\n \n \n\n \n\n \n \n \n \n \n\n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n\n \n \n\n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \n\n \n \r\n \r\n \n \n \n \n \n CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT XUẤT NHẬP KHẨU NÔNG NGHIỆP BIO GREEN \n CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT XUẤT NHẬP KHẨU NÔNG NGHIỆP BIO GREEN \n 0934954145 \n http://phanbonbiogreen.com/ \n \n \n \n Tầng 14, Tòa Nhà HM Town, 412 Nguyễn Thị Minh Khai, Phường Bàn Cờ, TP Hồ Chí Minh \n nhut.nguyenbiogreen@gmail.com \n \n \n Hotline: 0934 954 145 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n Trang chủ \n \n \n Giới thiệu \n \n \n Sản phẩm \n \n \n Phân NPK \n \n \n Phân NPK \n \n \n Phân bón lá hỗn hợp PK \n \n \n Phân bón lá hỗn hợp NK \n \n \n Phân bón NPK vi lượng \n \n \n \n \n Phân Hữu Cơ \n \n \n Phân Trung Vi Lượng \n \n \n Phân Sinh học \n \n \n \n \n Dịch vụ \n \n \n \n \n \n \n \n \n \n Tuyển dụng \n \n \n Tin tức \n \n \n Liên hệ \n \n \n \n \n \n \n \n \n \n \n \n \n Trang chủ Liên hệ \n \n \n \n Gửi thắc mắc cho chúng tôi \n \n \n \n \n Vui lòng nhập họ và tên \n \n \n \n Vui lòng nhập số điện thoại \n \n \n \n \n \n Vui lòng nhập địa chỉ email \n \n \n \n \n \n \n \n \n \n \n \n \n Thông tin về CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT XUẤT NHẬP KHẨU NÔNG NGHIỆP BIO GREEN \n \n Địa chỉ: 412 Nguyễn Thị Minh Khai, phường Bàn Cờ, Hồ Chí Minh\n\n\r\n\r\n Địa chỉ văn phòng đại diện: 71 Cao Thắng, Tân An, Buôn Ma Thuột, Đắk Lắk\n\n\r\n\r\n Hotline: 0934 954 145\n\n\r\n\r\n Email: nhut.nguyenbiogreen@gmail.com\n\n\r\n\r\n Website: www.phanbonbiogreen.com\n\n\r\n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n Thông tin liên hệ \n Địa chỉ: 412 Nguyễn Thị Minh Khai, phường Bàn Cờ, Hồ Chí Minh\n\n\r\n\r\n Địa chỉ văn phòng đại diện: 71 Cao Thắng, Tân An, Buôn Ma Thuột, Đắk Lắk\n\n\r\n\r\n Hotline: 0934 954 145\n\n\r\n\r\n Email: nhut.nguyenbiogreen@gmail.com\n\n\r\n\r\n Website: www.phanbonbiogreen.com\n\n\r\n \n \n \n Các chính sách \n \n Chính sách đổi trả sản phẩm \n Chính sách vận chuyển \n Chính sách thanh toán \n Chính sách bảo mật \n \n \n \n Fanpage \n \n \n \n \n \n \n © 2026 CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT XUẤT NHẬP KHẨU NÔNG NGHIỆP BIO GREEN . Design by Vina Software (VNS) \n\n \n \n \n \n <a",
+      "images": [
+        "/sites/phanbonbiogreen/img/vitri.svg",
+        "/sites/phanbonbiogreen/img/email.svg",
+        "/sites/phanbonbiogreen/img/phone.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/menu-language.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/EN.png",
+        "/sites/phanbonbiogreen/photos/logo-biogreen-photoroom-2495.png.webp",
+        "/sites/phanbonbiogreen/img/icon-search.svg",
+        "/sites/phanbonbiogreen/news/logo-footer-5088.png.webp",
+        "/sites/phanbonbiogreen/photos/mxh-fb-2485.png",
+        "/sites/phanbonbiogreen/photos/mxh-tt-4683.png",
+        "/sites/phanbonbiogreen/photos/mxh-ytb-5582.png",
+        "/sites/phanbonbiogreen/photos/mxh-ig-8562.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/zl.png",
+        "/sites/phanbonbiogreen/img/fp-phone.png",
+        "/sites/phanbonbiogreen/img/fp-sms.png",
+        "/sites/phanbonbiogreen/img/fp-chiduong.png",
+        "/sites/phanbonbiogreen/img/fp-zalo.png",
+        "/sites/phanbonbiogreen/img/fp-mess.png"
+      ]
+    },
+    "chinh-sach-doi-tra-san-pham": {
+      "title": "Chính sách đổi trả sản phẩm",
+      "text": "CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN luôn chú trọng quyền lợi của khách hàng và cam kết cung cấp sản phẩm đúng thông tin, đảm bảo chất lượng theo quy định. Chính sách đổi trả được xây dựng nhằm mang đến sự minh bạch và thuận tiện trong quá trình mua hàng. \n\n\r\n\r\n 1. Điều kiện đổi trả \r\n\r\n Khách hàng có thể liên hệ Bio Green để được hỗ trợ đổi sản phẩm trong các trường hợp: \n\n\r\n\r\n \r\n Sản phẩm bị hư hỏng, biến dạng trong quá trình vận chuyển. \r\n Sản phẩm giao không đúng chủng loại hoặc số lượng đã đặt. \r\n Sản phẩm có lỗi từ phía nhà sản xuất. \r\n Sản phẩm không đúng với thông tin đã được xác nhận khi đặt hàng. \r\n \r\n\r\n Sản phẩm đổi trả cần còn nguyên tình trạng ban đầu, bao bì và tem nhãn không bị ảnh hưởng nghiêm trọng. \n\n\r\n\r\n 2. Trường hợp không áp dụng đổi trả \r\n\r\n Bio Green có thể từ chối đổi trả đối với các trường hợp: \n\n\r\n\r\n \r\n Sản phẩm đã được sử dụng không đúng hướng dẫn. \r\n Sản phẩm bị hư hỏng do bảo quản không đúng cách sau khi nhận hàng. \r\n Bao bì, tem nhãn hoặc sản phẩm bị thay đổi do lỗi từ phía khách hàng. \r\n Khách hàng không cung cấp được thông tin cần thiết để xác minh đơn hàng. \r\n \r\n\r\n 3. Thời gian yêu cầu đổi trả \r\n\r\n Khách hàng vui lòng kiểm tra sản phẩm ngay khi nhận hàng. Nếu phát hiện sản phẩm có vấn đề, vui lòng liên hệ Bio Green trong thời gian sớm nhất để được tiếp nhận và xử lý. \n\n\r\n\r\n Khi liên hệ, khách hàng nên cung cấp mã đơn hàng, hình ảnh sản phẩm, tình trạng sản phẩm và thông tin liên quan để Bio Green có cơ sở kiểm tra và hỗ trợ nhanh chóng. \n\n\r\n\r\n 4. Quy trình đổi trả \r\n\r\n Quy trình đổi trả sản phẩm tại Bio Green gồm: \n\n\r\n\r\n Bước 1: Khách hàng liên hệ Bio Green và cung cấp thông tin đơn hàng. \n\n\r\n\r\n Bước 2: Bio Green tiếp nhận và kiểm tra thông tin, hình ảnh sản phẩm. \n\n\r\n\r\n Bước 3: Xác nhận nguyên nhân và phương án xử lý. \n\n\r\n\r\n Bước 4: Tiến hành đổi sản phẩm hoặc xử lý theo thỏa thuận phù hợp. \n\n\r\n\r\n 5. Chi phí đổi trả \r\n\r\n Trường hợp sản phẩm bị lỗi, giao sai hoặc phát sinh vấn đề do phía Bio Green hoặc đơn vị vận chuyển, công ty sẽ xem xét và hỗ trợ chi phí đổi trả phù hợp. \n\n\r\n\r\n Đối với các trường hợp đổi trả xuất phát từ nhu cầu cá nhân của khách hàng, chi phí phát sinh sẽ được hai bên trao đổi và thống nhất trước khi thực hiện. \n\n\r\n\r\n 6. Cam kết của Bio Green \r\n\r\n Bio Green luôn tiếp nhận các yêu cầu đổi trả với tinh thần minh bạch, thiện chí và đảm bảo quyền lợi khách hàng . Mỗi trường hợp sẽ được kiểm tra dựa trên tình trạng thực tế của sản phẩm và thông tin đơn hàng. \n\n\r\n\r\n Chúng tôi mong muốn xây dựng chính sách rõ ràng, dịch vụ chuyên nghiệp và mối quan hệ hợp tác lâu dài với khách hàng, đại lý và đối tác. \n\n\r\n\r\n THÔNG TIN LIÊN HỆ \r\n\r\n CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN \n\n\r\n\r\n 📞 Hotline: 0934 954 145 \n\n\r\n\r\n 📍 Trụ sở: Tầng 14, Tòa Nhà HM Town, 412 Nguyễn Thị Minh Khai, Phường Bàn Cờ, TP. Hồ Chí Minh. \n\n\r\n\r\n 📍 Văn phòng đại diện Đắk Lắk: 71 Cao Thắng, Tân An, Buôn Ma Thuột, Đắk Lắk. \n\n\r\n\r\n Bio Green – Chất lượng tạo niềm tin – Uy tín tạo thương hiệu – Đồng hành cùng nhà nông. \n\n\r\n \n \n Bài viết khác: \n \n \n Chính sách vận chuyển - 24/08/2026 \n \n Chính sách thanh toán - 24/08/2026 \n \n Chính sách bảo mật - 24/08/2026",
+      "images": [
+        "/sites/phanbonbiogreen/img/vitri.svg",
+        "/sites/phanbonbiogreen/img/email.svg",
+        "/sites/phanbonbiogreen/img/phone.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/menu-language.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/EN.png",
+        "/sites/phanbonbiogreen/photos/logo-biogreen-photoroom-2495.png.webp",
+        "/sites/phanbonbiogreen/img/icon-search.svg",
+        "/sites/phanbonbiogreen/news/logo-footer-5088.png.webp",
+        "/sites/phanbonbiogreen/photos/mxh-fb-2485.png",
+        "/sites/phanbonbiogreen/photos/mxh-tt-4683.png",
+        "/sites/phanbonbiogreen/photos/mxh-ytb-5582.png",
+        "/sites/phanbonbiogreen/photos/mxh-ig-8562.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/zl.png",
+        "/sites/phanbonbiogreen/img/fp-phone.png",
+        "/sites/phanbonbiogreen/img/fp-sms.png",
+        "/sites/phanbonbiogreen/img/fp-chiduong.png",
+        "/sites/phanbonbiogreen/img/fp-zalo.png",
+        "/sites/phanbonbiogreen/img/fp-mess.png"
+      ]
+    },
+    "chinh-sach-van-chuyen": {
+      "title": "Chính sách vận chuyển",
+      "text": "CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN luôn chú trọng đảm bảo sản phẩm được giao đến khách hàng đúng chủng loại, số lượng và trong thời gian phù hợp. Chính sách vận chuyển được xây dựng nhằm mang đến sự thuận tiện, minh bạch và an tâm cho khách hàng khi mua sản phẩm tại Bio Green. \n\n\r\n\r\n 1. Phạm vi giao hàng \r\n\r\n Bio Green hỗ trợ giao hàng đến khách hàng trên toàn quốc tùy theo khu vực và điều kiện vận chuyển. \n\n\r\n\r\n Đối với các đơn hàng tại TP. Hồ Chí Minh, Đắk Lắk và khu vực lân cận , công ty có thể sắp xếp phương án giao hàng phù hợp với từng đơn hàng. \n\n\r\n\r\n Đối với các tỉnh, thành khác, Bio Green phối hợp với đơn vị vận chuyển phù hợp để đưa sản phẩm đến địa chỉ khách hàng cung cấp. \n\n\r\n\r\n 2. Thời gian giao hàng \r\n\r\n Thời gian giao hàng phụ thuộc vào địa chỉ nhận hàng, số lượng sản phẩm, phương thức vận chuyển và điều kiện thực tế. \n\n\r\n\r\n Thời gian dự kiến: \n\n\r\n\r\n \r\n TP. Hồ Chí Minh: khoảng 1–3 ngày làm việc. \r\n Đắk Lắk và khu vực Tây Nguyên: khoảng 2–4 ngày làm việc. \r\n Các tỉnh, thành khác: khoảng 3–7 ngày làm việc. \r\n \r\n\r\n Thời gian trên có thể thay đổi trong các trường hợp thời tiết, lễ Tết, tình trạng giao thông hoặc các yếu tố khách quan khác. \n\n\r\n\r\n 3. Phí vận chuyển \r\n\r\n Phí vận chuyển được xác định dựa trên địa chỉ nhận hàng, trọng lượng, số lượng sản phẩm và phương thức giao hàng . \n\n\r\n\r\n Chi phí vận chuyển sẽ được Bio Green thông báo và xác nhận với khách hàng trước khi tiến hành giao hàng. \n\n\r\n\r\n Đối với một số đơn hàng đạt điều kiện về số lượng hoặc giá trị, Bio Green có thể áp dụng chính sách hỗ trợ hoặc miễn phí vận chuyển tùy từng thời điểm. \n\n\r\n\r\n 4. Kiểm tra hàng khi nhận \r\n\r\n Khách hàng vui lòng kiểm tra tình trạng kiện hàng ngay khi nhận sản phẩm. \n\n\r\n\r\n Nếu phát hiện các vấn đề như: \n\n\r\n\r\n \r\n Bao bì bị rách, móp hoặc có dấu hiệu bất thường. \r\n Sản phẩm bị hư hỏng. \r\n Giao sai sản phẩm hoặc số lượng. \r\n \r\n\r\n Khách hàng vui lòng thông báo ngay cho Bio Green và cung cấp hình ảnh, video hoặc thông tin liên quan để công ty kiểm tra và hỗ trợ xử lý. \n\n\r\n\r\n 5. Trường hợp giao hàng không thành công \r\n\r\n Trong trường hợp không thể giao hàng do khách hàng cung cấp sai hoặc thiếu thông tin, không thể liên hệ hoặc không có người nhận, Bio Green sẽ liên hệ để thống nhất phương án giao lại. \n\n\r\n\r\n Các chi phí phát sinh do việc giao lại hàng, nếu có, sẽ được thông báo và trao đổi với khách hàng trước khi thực hiện. \n\n\r\n\r\n 6. Trách nhiệm​​​​​​​ trong quá trình vận chuyển \r\n\r\n Bio Green phối hợp với các đơn vị vận chuyển để đảm bảo sản phẩm được đóng gói và giao đến khách hàng trong tình trạng phù hợp. \n\n\r\n\r\n Trong trường hợp sản phẩm bị hư hỏng hoặc thất lạc trong quá trình vận chuyển, Bio Green sẽ phối hợp với đơn vị vận chuyển để kiểm tra nguyên nhân và đưa ra phương án hỗ trợ phù hợp cho khách hàng. \n\n\r\n\r\n ​​​​​​​7. Cam kết của Bio Green \r\n\r\n Bio Green luôn nỗ lực đảm bảo quá trình giao hàng đúng sản phẩm, đúng số lượng và đúng địa chỉ theo thông tin khách hàng đã xác nhận. \n\n\r\n\r\n Chúng tôi hướng đến quy trình vận chuyển minh bạch, thuận tiện và chuyên nghiệp, góp phần mang đến trải nghiệm tốt cho khách hàng và đối tác. \n\n\r\n\r\n THÔNG TIN LIÊN HỆ \r\n\r\n CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN \n\n\r\n\r\n 📞 Hotline: 0934 954 145 \n\n\r\n\r\n 📍 Trụ sở: Tầng 14, Tòa Nhà HM Town, 412 Nguyễn Thị Minh Khai, Phường Bàn Cờ, TP. Hồ Chí Minh. \n\n\r\n\r\n 📍 Văn phòng đại diện Đắk Lắk: 71 Cao Thắng, Tân An, Buôn Ma Thuột, Đắk Lắk. \n\n\r\n\r\n Bio Green – Chất lượng tạo niềm tin – Uy tín tạo thương hiệu – Đồng hành cùng nhà nông. \n\n\r\n \n \n Bài viết khác: \n \n \n Chính sách đổi trả sản phẩm - 24/08/2026 \n \n Chính sách thanh toán - 24/08/2026 \n \n Chính sách bảo mật - 24/08/2026",
+      "images": [
+        "/sites/phanbonbiogreen/img/vitri.svg",
+        "/sites/phanbonbiogreen/img/email.svg",
+        "/sites/phanbonbiogreen/img/phone.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/menu-language.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/EN.png",
+        "/sites/phanbonbiogreen/photos/logo-biogreen-photoroom-2495.png.webp",
+        "/sites/phanbonbiogreen/img/icon-search.svg",
+        "/sites/phanbonbiogreen/news/logo-footer-5088.png.webp",
+        "/sites/phanbonbiogreen/photos/mxh-fb-2485.png",
+        "/sites/phanbonbiogreen/photos/mxh-tt-4683.png",
+        "/sites/phanbonbiogreen/photos/mxh-ytb-5582.png",
+        "/sites/phanbonbiogreen/photos/mxh-ig-8562.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/zl.png",
+        "/sites/phanbonbiogreen/img/fp-phone.png",
+        "/sites/phanbonbiogreen/img/fp-sms.png",
+        "/sites/phanbonbiogreen/img/fp-chiduong.png",
+        "/sites/phanbonbiogreen/img/fp-zalo.png",
+        "/sites/phanbonbiogreen/img/fp-mess.png"
+      ]
+    },
+    "chinh-sach-thanh-toan": {
+      "title": "Chính sách thanh toán",
+      "text": "CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN cung cấp nhiều phương thức thanh toán nhằm tạo sự thuận tiện cho khách hàng và đối tác khi mua sản phẩm. Các giao dịch được thực hiện minh bạch, rõ ràng và theo thỏa thuận giữa hai bên. \n\n\r\n\r\n 1. Các phương thức thanh toán \r\n\r\n Khách hàng có thể lựa chọn một trong các hình thức thanh toán phù hợp: \n\n\r\n\r\n Thanh toán chuyể   n khoản \r\n\r\n Khách hàng có thể thanh toán bằng hình thức chuyển khoản vào tài khoản ngân hàng được Bio Green cung cấp khi xác nhận đơn hàng. \n\n\r\n\r\n Khi chuyển khoản, khách hàng vui lòng ghi rõ họ tên hoặc mã đơn hàng để Bio Green thuận tiện kiểm tra và xác nhận thanh toán. \n\n\r\n\r\n Thanh toán khi nhận hàng \r\n\r\n Đối với những đơn hàng được Bio Green hỗ trợ thanh toán khi nhận hàng (COD) , khách hàng có thể thanh toán trực tiếp cho đơn vị giao hàng khi nhận sản phẩm. \n\n\r\n\r\n Hình thức COD có thể được áp dụng tùy theo khu vực, sản phẩm và giá trị đơn hàng. \n\n\r\n\r\n Thanh toán trực tiếp \r\n\r\n Khách hàng có thể thanh toán trực tiếp tại văn phòng của Bio Green theo thông tin được công ty xác nhận. \n\n\r\n\r\n Hình thức thanh toán này phù hợp với khách hàng, đại lý hoặc đối tác có nhu cầu giao dịch trực tiếp. \n\n\r\n\r\n 2. Xác nhận thanh toán \r\n\r\n Sau khi khách hàng hoàn tất thanh toán, Bio Green sẽ tiến hành kiểm tra và xác nhận giao dịch. \n\n\r\n\r\n Đối với hình thức chuyển khoản, thời gian xác nhận có thể phụ thuộc vào hệ thống ngân hàng. Sau khi xác nhận thanh toán thành công, đơn hàng sẽ được xử lý theo thỏa thuận. \n\n\r\n\r\n 3. Quy định đối với đơn hàng \r\n\r\n Đối với các đơn hàng có giá trị lớn hoặc đơn hàng dành cho đại lý, đối tác, Bio Green có thể áp dụng phương thức đặt cọc hoặc thanh toán theo từng giai đoạn dựa trên thỏa thuận giữa hai bên. \n\n\r\n\r\n Các điều khoản về giá trị đơn hàng, thời gian thanh toán và phương thức thanh toán sẽ được thống nhất trước khi thực hiện giao dịch. \n\n\r\n\r\n 4. Lưu ý khi thanh toán \r\n\r\n Khách hàng vui lòng kiểm tra kỹ thông tin tài khoản và nội dung thanh toán trước khi thực hiện chuyển khoản. \n\n\r\n\r\n Bio Green không chịu trách nhiệm đối với trường hợp khách hàng tự ý chuyển tiền vào tài khoản không được công ty xác nhận. \n\n\r\n\r\n Nếu có bất kỳ thắc mắc nào liên quan đến thông tin thanh toán, khách hàng vui lòng liên hệ trực tiếp với Bio Green qua Hotline 0934 954 145 để được hỗ trợ. \n\n\r\n\r\n 5.   Hoàn tiền \r\n\r\n Trong trường hợp phát sinh giao dịch cần hoàn tiền theo chính sách của Bio Green, công ty sẽ trao đổi và xác nhận phương án hoàn tiền với khách hàng. \n\n\r\n\r\n Thời gian hoàn tiền phụ thuộc vào phương thức thanh toán ban đầu và quy trình xử lý của ngân hàng hoặc đơn vị thanh toán liên quan. \n\n\r\n\r\n 6. Cam kết của Bio Green \r\n\r\n ​ ​​​​​​ Bio Green luôn đề cao tính minh bạch, an toàn và chính xác trong mọi giao dịch thanh toán. \n\n\r\n\r\n Chúng tôi cam kết cung cấp thông tin thanh toán rõ ràng, hỗ trợ khách hàng trong quá trình giao dịch và xây dựng quy trình thanh toán thuận tiện cho khách hàng, đại lý và đối tác. \n\n\r\n\r\n THÔNG TIN LIÊN HỆ \r\n\r\n CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN \n\n\r\n\r\n Hotline: 0934 954 145 \n\n\r\n\r\n Trụ sở: Tầng 14, Tòa Nhà HM Town, 412 Nguyễn Thị Minh Khai, Phường Bàn Cờ, TP. Hồ Chí Minh. \n\n\r\n\r\n Văn phòng đại diện Đắk Lắk: 71 Cao Thắng, Tân An, Buôn Ma Thuột, Đắk Lắk. \n\n\r\n\r\n Bio Green – Chất lượng tạo niềm tin – Uy tín tạo thương hiệu – Đồng hành cùng nhà nông. \n\n\r\n \n \n Bài viết khác: \n \n \n Chính sách đổi trả sản phẩm - 24/08/2026 \n \n Chính sách vận chuyển - 24/08/2026 \n \n Chính sách bảo mật - 24/08/2026",
+      "images": [
+        "/sites/phanbonbiogreen/img/vitri.svg",
+        "/sites/phanbonbiogreen/img/email.svg",
+        "/sites/phanbonbiogreen/img/phone.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/menu-language.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/EN.png",
+        "/sites/phanbonbiogreen/photos/logo-biogreen-photoroom-2495.png.webp",
+        "/sites/phanbonbiogreen/img/icon-search.svg",
+        "/sites/phanbonbiogreen/news/logo-footer-5088.png.webp",
+        "/sites/phanbonbiogreen/photos/mxh-fb-2485.png",
+        "/sites/phanbonbiogreen/photos/mxh-tt-4683.png",
+        "/sites/phanbonbiogreen/photos/mxh-ytb-5582.png",
+        "/sites/phanbonbiogreen/photos/mxh-ig-8562.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/zl.png",
+        "/sites/phanbonbiogreen/img/fp-phone.png",
+        "/sites/phanbonbiogreen/img/fp-sms.png",
+        "/sites/phanbonbiogreen/img/fp-chiduong.png",
+        "/sites/phanbonbiogreen/img/fp-zalo.png",
+        "/sites/phanbonbiogreen/img/fp-mess.png"
+      ]
+    },
+    "chinh-sach-bao-mat": {
+      "title": "Chính sách bảo mật",
+      "text": "CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN tôn trọng quyền riêng tư và cam kết bảo mật thông tin của khách hàng, đối tác khi truy cập website, liên hệ hoặc sử dụng sản phẩm và dịch vụ của Bio Green. \n\n\r\n\r\n Chính sách này quy định cách Bio Green thu thập, sử dụng, lưu trữ và bảo vệ thông tin khách hàng nhằm đảm bảo dữ liệu được xử lý phù hợp, an toàn và minh bạch. \n\n\r\n\r\n 1. Thông tin Bio Green có thể thu thập \r\n\r\n Trong quá trình khách hàng sử dụng website hoặc liên hệ với Bio Green, chúng tôi có thể tiếp nhận một số thông tin cần thiết như: \n\n\r\n\r\n \r\n Họ và tên. \r\n Số điện thoại. \r\n Địa chỉ. \r\n Địa chỉ email. \r\n Thông tin đơn hàng và sản phẩm. \r\n Nội dung yêu cầu, tư vấn hoặc phản hồi của khách hàng. \r\n Một số thông tin kỹ thuật liên quan đến quá trình truy cập website. \r\n \r\n\r\n Bio Green chỉ thu thập những thông tin cần thiết nhằm phục vụ việc tư vấn, xử lý đơn hàng và nâng cao chất lượng phục vụ. \n\n\r\n\r\n 2. Mục đích sử dụng thông tin \r\n\r\n Thông tin khách hàng được Bio Green sử dụng cho các mục đích phù hợp như: \n\n\r\n\r\n \r\n Tiếp nhận và xử lý yêu cầu của khách hàng. \r\n Tư vấn sản phẩm và giải pháp phù hợp. \r\n Xác nhận và xử lý đơn hàng. \r\n Hỗ trợ giao hàng và chăm sóc khách hàng. \r\n Tiếp nhận phản hồi, khiếu nại và yêu cầu hỗ trợ. \r\n Cải thiện chất lượng sản phẩm, dịch vụ và trải nghiệm trên website. \r\n Thực hiện các nghĩa vụ theo quy định pháp luật khi cần thiết. \r\n \r\n\r\n Bio Green không sử dụng thông tin khách hàng cho những mục đích không phù hợp với nội dung đã được thông báo. \n\n\r\n\r\n 3. Bảo mật thông tin khách hàng \r\n\r\n Bio Green có trách nhiệm áp dụng các biện pháp phù hợp để bảo vệ thông tin khách hàng khỏi việc truy cập, sử dụng, tiết lộ hoặc xử lý trái phép. \n\n\r\n\r\n Thông tin khách hàng được quản lý trong phạm vi cần thiết và chỉ những cá nhân, bộ phận có liên quan mới được tiếp cận khi cần thiết cho công việc. \n\n\r\n\r\n Tuy nhiên, khách hàng cũng cần chủ động bảo vệ các thông tin cá nhân của mình, đặc biệt là thông tin tài khoản, mật khẩu hoặc các thông tin bảo mật khác nếu có. \n\n\r\n\r\n 4. Chia sẻ thông tin với bên thứ ba \r\n\r\n Bio Green không tùy tiện bán, trao đổi hoặc cung cấp thông tin cá nhân của khách hàng cho bên thứ ba vì mục đích thương mại trái phép. \n\n\r\n\r\n Trong một số trường hợp cần thiết, thông tin có thể được cung cấp cho các đơn vị liên quan để thực hiện dịch vụ cho khách hàng, chẳng hạn như đơn vị vận chuyển, đối tác cung cấp dịch vụ hoặc đơn vị hỗ trợ kỹ thuật . \n\n\r\n\r\n Việc chia sẻ chỉ được thực hiện trong phạm vi cần thiết để phục vụ giao dịch hoặc cung cấp dịch vụ. \n\n\r\n\r\n Bio Green cũng có thể cung cấp thông tin khi có yêu cầu hợp pháp từ cơ quan nhà nước có thẩm quyền theo quy định. \n\n\r\n\r\n 5. Thời gian lưu trữ thông tin \r\n\r\n Thông tin khách hàng được lưu trữ trong khoảng thời gian cần thiết để phục vụ mục đích thu thập, xử lý đơn hàng, chăm sóc khách hàng hoặc thực hiện các nghĩa vụ liên quan. \n\n\r\n\r\n Khi thông tin không còn cần thiết hoặc theo yêu cầu hợp lệ của khách hàng, Bio Green sẽ xem xét việc xóa, hủy hoặc xử lý thông tin theo quy định áp dụng. \n\n\r\n\r\n 6. Quyền của khách hàng \r\n\r\n Khách hàng có quyền yêu cầu Bio Green: \n\n\r\n\r\n \r\n Được biết thông tin cá nhân đang được thu thập và sử dụng. \r\n Kiểm tra hoặc cập nhật thông tin cá nhân khi cần thiết. \r\n Yêu cầu điều chỉnh thông tin không chính xác. \r\n Yêu cầu giải đáp về việc sử dụng thông tin. \r\n Yêu cầu xử lý thông tin theo quy định pháp luật hiện hành. \r\n \r\n\r\n Mọi yêu cầu liên quan đến thông tin cá nhân có thể được gửi đến Bio Green thông qua thông tin liên hệ được công bố trên website. \n\n\r\n\r\n   7. Bảo mật thô   ng tin thanh toán \r\n\r\n Đối với các giao dịch thanh toán, khách hàng cần kiểm tra kỹ thông tin tài khoản và phương thức thanh toán được Bio Green cung cấp. \n\n\r\n\r\n Bio Green không yêu cầu khách hàng cung cấp các thông tin bảo mật nhạy cảm ngoài phạm vi cần thiết cho giao dịch. \n\n\r\n\r\n Khách hàng vui lòng liên hệ trực tiếp với Bio Green khi phát hiện dấu hiệu bất thường hoặc nghi ngờ có hành vi giả mạo thông tin thanh toán. \n\n\r\n\r\n 8. Cookie và dữ liệu truy cập website \r\n\r\n Website Bio Green có thể sử dụng cookie hoặc các công nghệ tương tự để ghi nhớ một số thông tin, phân tích lượt truy cập và cải thiện trải nghiệm người dùng. \n\n\r\n\r\n Cookie có thể giúp website hoạt động thuận tiện hơn và hỗ trợ Bio Green hiểu cách khách hàng sử dụng website. \n\n\r\n\r\n Khách hàng có thể điều chỉnh cài đặt cookie trên trình duyệt của mình tùy theo nhu cầu. \n\n\r\n\r\n 9. Thay đổi chính​​​​​​​ sách bảo mật \r\n\r\n Bio Green có thể cập nhật hoặc điều chỉnh Chính sách bảo mật khi cần thiết nhằm phù hợp với hoạt động của công ty, website hoặc các quy định pháp luật hiện hành. \n\n\r\n\r\n Nội dung chính sách được cập nhật sẽ được đăng tải trên website để khách hàng thuận tiện theo dõi. \n\n\r\n\r\n 10. Thông   tin liên hệ \r\n\r\n Nếu khách hàng có bất kỳ câu hỏi, yêu cầu hoặc phản hồi nào liên quan đến Chính sách bảo mật , vui lòng liên hệ Bio Green để được hỗ trợ. \n\n\r\n\r\n CÔNG TY TNHH TM SX XNK NÔNG NGHIỆP BIO GREEN \n\n\r\n\r\n Hotline: 0934 954 145 \n\n\r\n\r\n Trụ sở: Tầng 14, Tòa Nhà HM Town, 412 Nguyễn Thị Minh Khai, Phường Bàn Cờ, TP. Hồ Chí Minh. \n\n\r\n\r\n Văn phòng đại diện Đắk Lắk: 71 Cao Thắng, Tân An, Buôn Ma Thuột, Đắk Lắk. \n\n\r\n\r\n Bio Green cam kết tôn trọng quyền riêng tư, bảo vệ thông tin khách hàng và xây dựng môi trường giao dịch minh bạch, an toàn và đáng tin cậy. \n\n\r\n \n \n Bài viết khác: \n \n \n Chính sách đổi trả sản phẩm - 24/08/2026 \n \n Chính sách vận chuyển - 24/08/2026 \n \n Chính sách thanh toán - 24/08/2026",
+      "images": [
+        "/sites/phanbonbiogreen/img/vitri.svg",
+        "/sites/phanbonbiogreen/img/email.svg",
+        "/sites/phanbonbiogreen/img/phone.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/menu-language.svg",
+        "/sites/phanbonbiogreen/img/Vietnam.png",
+        "/sites/phanbonbiogreen/img/EN.png",
+        "/sites/phanbonbiogreen/photos/logo-biogreen-photoroom-2495.png.webp",
+        "/sites/phanbonbiogreen/img/icon-search.svg",
+        "/sites/phanbonbiogreen/news/logo-footer-5088.png.webp",
+        "/sites/phanbonbiogreen/photos/mxh-fb-2485.png",
+        "/sites/phanbonbiogreen/photos/mxh-tt-4683.png",
+        "/sites/phanbonbiogreen/photos/mxh-ytb-5582.png",
+        "/sites/phanbonbiogreen/photos/mxh-ig-8562.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/Rectangle.png",
+        "/sites/phanbonbiogreen/img/zl.png",
+        "/sites/phanbonbiogreen/img/fp-phone.png",
+        "/sites/phanbonbiogreen/img/fp-sms.png",
+        "/sites/phanbonbiogreen/img/fp-chiduong.png",
+        "/sites/phanbonbiogreen/img/fp-zalo.png",
+        "/sites/phanbonbiogreen/img/fp-mess.png"
+      ]
+    }
+  },
+  "categories": [
+    {
+      "slug": "phan-npk",
+      "title": "Phân NPK"
+    },
+    {
+      "slug": "phanhuu-co",
+      "title": "Phân hữu cơ"
+    },
+    {
+      "slug": "phan-vi-luong",
+      "title": "Phân vi lượng"
+    },
+    {
+      "slug": "phan-sinh-hoc",
+      "title": "Phân sinh học"
+    },
+    {
+      "slug": "loai-phan-npk",
+      "title": "Loại phân NPK"
+    },
+    {
+      "slug": "phan-bon-la-hon-hop-pk",
+      "title": "Phân bón lá hỗn hợp PK"
+    },
+    {
+      "slug": "phan-bon-la-hon-hop-nk",
+      "title": "Phân bón lá hỗn hợp NK"
+    },
+    {
+      "slug": "phan-bon-npk-vi-luong",
+      "title": "Phân bón NPK vi lượng"
+    }
+  ],
+  "assetMap": {
+    "watermark/product/397x403x1/upload/product/image-20-2271.jpg.webp": "/sites/phanbonbiogreen/products/image-20-2271.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-22-6116.jpg.webp": "/sites/phanbonbiogreen/products/image-22-6116.jpg.webp",
+    "watermark/product/397x559x1/upload/product/2aoboqwurezs4stbivywtxbwl84mkrac4mymwf4i-8715.jpg.webp": "/sites/phanbonbiogreen/products/2aoboqwurezs4stbivywtxbwl84mkrac4mymwf4i-8715.jpg.webp",
+    "watermark/product/397x559x1/upload/product/amino-humic-7124.jpg.webp": "/sites/phanbonbiogreen/products/amino-humic-7124.jpg.webp",
+    "thumbs/55x55x1/upload/photo/visaochon-5-92845.png.webp": "/sites/phanbonbiogreen/photos/visaochon-5-92845.png.webp",
+    "watermark/product/397x403x1/upload/product/image-5-2189.jpg.webp": "/sites/phanbonbiogreen/products/image-5-2189.jpg.webp",
+    "watermark/product/397x559x1/upload/product/1787929137058166370840010836861516637084001083686157ab92cd375a95d9490f977db4148d532-2179.jpg.webp": "/sites/phanbonbiogreen/products/1787929137058166370840010836861516637084001083686157ab92cd375a95d9490f977db4148d532-2179.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-23-6284.jpg.webp": "/sites/phanbonbiogreen/products/image-23-6284.jpg.webp",
+    "assets/images/fp-mess.png": "/sites/phanbonbiogreen/icons/fp-mess.png",
+    "assets/img/vitri.svg": "/sites/phanbonbiogreen/icons/vitri.svg",
+    "watermark/product/397x403x1/upload/product/geminigeneratedimaged8r717d8r717d8r7-5570.png.webp": "/sites/phanbonbiogreen/products/geminigeneratedimaged8r717d8r717d8r7-5570.png.webp",
+    "watermark/product/397x403x1/upload/product/image-11-6331.jpg.webp": "/sites/phanbonbiogreen/products/image-11-6331.jpg.webp",
+    "thumbs/46x46x1/upload/photo/mxh-fb-2485.png": "/sites/phanbonbiogreen/photos/mxh-fb-2485.png",
+    "watermark/product/397x403x1/upload/product/image-21-4901.jpg.webp": "/sites/phanbonbiogreen/products/image-21-4901.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-18-8071.jpg.webp": "/sites/phanbonbiogreen/products/image-18-8071.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-24-5307.jpg.webp": "/sites/phanbonbiogreen/products/image-24-5307.jpg.webp",
+    "watermark/product/397x559x1/upload/product/sieu-vo-gao-6495.jpg.webp": "/sites/phanbonbiogreen/products/sieu-vo-gao-6495.jpg.webp",
+    "watermark/product/397x559x1/upload/product/178792908198016637084001083686151663708400108368615968b9c4b9ce698926c38d5b5e0d95870-6808.jpg.webp": "/sites/phanbonbiogreen/products/178792908198016637084001083686151663708400108368615968b9c4b9ce698926c38d5b5e0d95870-6808.jpg.webp",
+    "thumbs/46x46x1/upload/photo/mxh-tt-4683.png": "/sites/phanbonbiogreen/photos/mxh-tt-4683.png",
+    "watermark/product/397x403x1/upload/product/17879291212891663708400108368615166370840010836861500b8c20b03f7b81c1dc361591816a6f2-3831.jpg.webp": "/sites/phanbonbiogreen/products/17879291212891663708400108368615166370840010836861500b8c20b03f7b81c1dc361591816a6f2-3831.jpg.webp",
+    "thumbs/631x104x1/upload/news/logo-footer-5088.png.webp": "/sites/phanbonbiogreen/news/logo-footer-5088.png.webp",
+    "thumbs/55x55x1/upload/photo/visaochon-4-10134.png.webp": "/sites/phanbonbiogreen/photos/visaochon-4-10134.png.webp",
+    "watermark/product/397x403x1/upload/product/image-25-1191.jpg.webp": "/sites/phanbonbiogreen/products/image-25-1191.jpg.webp",
+    "watermark/product/397x559x1/upload/product/kali-bo-sua-2751.jpg.webp": "/sites/phanbonbiogreen/products/kali-bo-sua-2751.jpg.webp",
+    "assets/img/phone.svg": "/sites/phanbonbiogreen/icons/phone.svg",
+    "thumbs/46x46x1/upload/photo/mxh-ytb-5582.png": "/sites/phanbonbiogreen/photos/mxh-ytb-5582.png",
+    "thumbs/83x83x1/upload/photo/tieuchi-1-11830.png.webp": "/sites/phanbonbiogreen/photos/tieuchi-1-11830.png.webp",
+    "watermark/product/397x559x1/upload/product/image-3-6859.jpg.webp": "/sites/phanbonbiogreen/products/image-3-6859.jpg.webp",
+    "thumbs/83x83x1/upload/photo/chup-hinh-chan-dung-dep-1-9659.jpg.webp": "/sites/phanbonbiogreen/photos/chup-hinh-chan-dung-dep-1-9659.jpg.webp",
+    "assets/img/icon-gui.svg": "/sites/phanbonbiogreen/icons/icon-gui.svg",
+    "watermark/product/397x559x1/upload/product/f642cdaa08e988b7d1f8-5763.jpg.webp": "/sites/phanbonbiogreen/products/f642cdaa08e988b7d1f8-5763.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-16-9668.jpg.webp": "/sites/phanbonbiogreen/products/image-16-9668.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-19-7826.jpg.webp": "/sites/phanbonbiogreen/products/image-19-7826.jpg.webp",
+    "thumbs/83x83x1/upload/photo/tieuchi-2-74161.png.webp": "/sites/phanbonbiogreen/photos/tieuchi-2-74161.png.webp",
+    "watermark/product/397x559x1/upload/product/image-20-2271.jpg.webp": "/sites/phanbonbiogreen/products/image-20-2271.jpg.webp",
+    "watermark/product/397x559x1/upload/product/17879291212891663708400108368615166370840010836861500b8c20b03f7b81c1dc361591816a6f2-3831.jpg.webp": "/sites/phanbonbiogreen/products/17879291212891663708400108368615166370840010836861500b8c20b03f7b81c1dc361591816a6f2-3831.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-25-1191.jpg.webp": "/sites/phanbonbiogreen/products/image-25-1191.jpg.webp",
+    "watermark/product/397x403x1/upload/product/kno3-1622.jpg.webp": "/sites/phanbonbiogreen/products/kno3-1622.jpg.webp",
+    "watermark/product/397x403x1/upload/product/1787929121723166370840010836861516637084001083686154712ff32a97ef67cf9979596e738cd19-5378.jpg.webp": "/sites/phanbonbiogreen/products/1787929121723166370840010836861516637084001083686154712ff32a97ef67cf9979596e738cd19-5378.jpg.webp",
+    "watermark/product/397x403x1/upload/product/chan-dung-dot-9909.jpg.webp": "/sites/phanbonbiogreen/products/chan-dung-dot-9909.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-4-8053.jpg.webp": "/sites/phanbonbiogreen/products/image-4-8053.jpg.webp",
+    "watermark/product/397x403x1/upload/product/z8227727956744d94cbd258ccd6e4104b904036c24cd88-2886.jpg.webp": "/sites/phanbonbiogreen/products/z8227727956744d94cbd258ccd6e4104b904036c24cd88-2886.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-9-2990.jpg.webp": "/sites/phanbonbiogreen/products/image-9-2990.jpg.webp",
+    "thumbs/1920x790x1/upload/photo/chatgpt-image-161935-24-thg-8-2026-5455.png.webp": "/sites/phanbonbiogreen/photos/chatgpt-image-161935-24-thg-8-2026-5455.png.webp",
+    "watermark/product/397x559x1/upload/product/phantaonam-5105.jpg.webp": "/sites/phanbonbiogreen/products/phantaonam-5105.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-23-6284.jpg.webp": "/sites/phanbonbiogreen/products/image-23-6284.jpg.webp",
+    "watermark/product/397x403x1/upload/product/17879291037331663708400108368615166370840010836861552fb744e896ed17b1a34290211e4057b-3403.jpg.webp": "/sites/phanbonbiogreen/products/17879291037331663708400108368615166370840010836861552fb744e896ed17b1a34290211e4057b-3403.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-10-8644.jpg.webp": "/sites/phanbonbiogreen/products/image-10-8644.jpg.webp",
+    "watermark/product/397x559x1/upload/product/178792909088716637084001083686151663708400108368615e6a39a99aa6f86c61b6952b46989861f-4225.jpg.webp": "/sites/phanbonbiogreen/products/178792909088716637084001083686151663708400108368615e6a39a99aa6f86c61b6952b46989861f-4225.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-6-9077.jpg.webp": "/sites/phanbonbiogreen/products/image-6-9077.jpg.webp",
+    "assets/img/email.svg": "/sites/phanbonbiogreen/icons/email.svg",
+    "assets/images/fp-phone.png": "/sites/phanbonbiogreen/icons/fp-phone.png",
+    "assets/img/icon-search.svg": "/sites/phanbonbiogreen/icons/icon-search.svg",
+    "assets/img/EN.png": "/sites/phanbonbiogreen/icons/EN.png",
+    "thumbs/537x325x1/upload/news/dat-trong-cay-canh-1-4903.jpg.webp": "/sites/phanbonbiogreen/news/dat-trong-cay-canh-1-4903.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-8-7032.jpg.webp": "/sites/phanbonbiogreen/products/image-8-7032.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-22-6116.jpg.webp": "/sites/phanbonbiogreen/products/image-22-6116.jpg.webp",
+    "watermark/product/397x559x1/upload/product/27df2d74e4db65853cca10-5433.jpg.webp": "/sites/phanbonbiogreen/products/27df2d74e4db65853cca10-5433.jpg.webp",
+    "assets/img/arrow-all.svg": "/sites/phanbonbiogreen/icons/arrow-all.svg",
+    "watermark/product/397x403x1/upload/product/178792912164716637084001083686151663708400108368615faf92a8a39e5c2d0d51646865c9a5643-1019.jpg.webp": "/sites/phanbonbiogreen/products/178792912164716637084001083686151663708400108368615faf92a8a39e5c2d0d51646865c9a5643-1019.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-2-5403.jpg.webp": "/sites/phanbonbiogreen/products/image-2-5403.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-9-2990.jpg.webp": "/sites/phanbonbiogreen/products/image-9-2990.jpg.webp",
+    "thumbs/537x325x1/upload/news/4-nguyen-tac-khong-the-quen-khi-bon-phan-cho-cay-trong-8657.png.webp": "/sites/phanbonbiogreen/news/4-nguyen-tac-khong-the-quen-khi-bon-phan-cho-cay-trong-8657.png.webp",
+    "watermark/product/397x403x1/upload/product/image-7-9107.jpg.webp": "/sites/phanbonbiogreen/products/image-7-9107.jpg.webp",
+    "watermark/product/397x559x1/upload/product/15-30-15-hop-1614.jpg.webp": "/sites/phanbonbiogreen/products/15-30-15-hop-1614.jpg.webp",
+    "watermark/product/397x559x1/upload/product/geminigeneratedimaged8r717d8r717d8r7-5570.png.webp": "/sites/phanbonbiogreen/products/geminigeneratedimaged8r717d8r717d8r7-5570.png.webp",
+    "watermark/product/397x403x1/upload/product/2aoboqwurezs4stbivywtxbwl84mkrac4mymwf4i-8715.jpg.webp": "/sites/phanbonbiogreen/products/2aoboqwurezs4stbivywtxbwl84mkrac4mymwf4i-8715.jpg.webp",
+    "thumbs/83x83x1/upload/photo/gia-chup-hinh-chan-dung-ca-nhan-tp-hcm-01-1595.jpg.webp": "/sites/phanbonbiogreen/photos/gia-chup-hinh-chan-dung-ca-nhan-tp-hcm-01-1595.jpg.webp",
+    "assets/img/menu-language.svg": "/sites/phanbonbiogreen/icons/menu-language.svg",
+    "watermark/product/397x403x1/upload/product/phantaonam-5105.jpg.webp": "/sites/phanbonbiogreen/products/phantaonam-5105.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-6-9077.jpg.webp": "/sites/phanbonbiogreen/products/image-6-9077.jpg.webp",
+    "thumbs/83x83x1/upload/photo/van-dung-khui-anh-con-trai-thoi-chua-noi-tieng-dien-mao-chai-long-vu-ra-sao-ma-tung-tu-ti-19n-1-1726738215-9-width780height975-7881.jpg.webp": "/sites/phanbonbiogreen/photos/van-dung-khui-anh-con-trai-thoi-chua-noi-tieng-dien-mao-chai-long-vu-ra-sao-ma-tung-tu-ti-19n-1-1726738215-9-width780height975-7881.jpg.webp",
+    "watermark/product/397x403x1/upload/product/humic-fulvic-7201.jpg.webp": "/sites/phanbonbiogreen/products/humic-fulvic-7201.jpg.webp",
+    "watermark/product/397x559x1/upload/product/z8227727965260a6be8d717a2b20cdf10b9153d089b6ff-4755.jpg.webp": "/sites/phanbonbiogreen/products/z8227727965260a6be8d717a2b20cdf10b9153d089b6ff-4755.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-7-9107.jpg.webp": "/sites/phanbonbiogreen/products/image-7-9107.jpg.webp",
+    "thumbs/793x705x1/upload/news/chatgpt-image-132632-28-thg-8-2026-6085.png.webp": "/sites/phanbonbiogreen/news/chatgpt-image-132632-28-thg-8-2026-6085.png.webp",
+    "watermark/product/397x559x1/upload/product/sieu-ruoc-dong-7703.jpg.webp": "/sites/phanbonbiogreen/products/sieu-ruoc-dong-7703.jpg.webp",
+    "thumbs/55x55x1/upload/photo/visaochon-6-65302.png.webp": "/sites/phanbonbiogreen/photos/visaochon-6-65302.png.webp",
+    "thumbs/537x325x1/upload/news/cach-bon-phan-npk-cho-cay-canh-1-1200x800-5628.jpg.webp": "/sites/phanbonbiogreen/news/cach-bon-phan-npk-cho-cay-canh-1-1200x800-5628.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-16-9668.jpg.webp": "/sites/phanbonbiogreen/products/image-16-9668.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-28-4641.jpg.webp": "/sites/phanbonbiogreen/products/image-28-4641.jpg.webp",
+    "watermark/product/397x559x1/upload/product/17879291037331663708400108368615166370840010836861552fb744e896ed17b1a34290211e4057b-3403.jpg.webp": "/sites/phanbonbiogreen/products/17879291037331663708400108368615166370840010836861552fb744e896ed17b1a34290211e4057b-3403.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-19-7826.jpg.webp": "/sites/phanbonbiogreen/products/image-19-7826.jpg.webp",
+    "assets/img/logo-visaochon.png": "/sites/phanbonbiogreen/icons/logo-visaochon.png",
+    "assets/img/sao.svg": "/sites/phanbonbiogreen/icons/sao.svg",
+    "watermark/product/397x559x1/upload/product/humic-acvid-3916.jpg.webp": "/sites/phanbonbiogreen/products/humic-acvid-3916.jpg.webp",
+    "watermark/product/397x403x1/upload/product/178792908198016637084001083686151663708400108368615968b9c4b9ce698926c38d5b5e0d95870-6808.jpg.webp": "/sites/phanbonbiogreen/products/178792908198016637084001083686151663708400108368615968b9c4b9ce698926c38d5b5e0d95870-6808.jpg.webp",
+    "watermark/product/397x559x1/upload/product/z82277280424505c53d99597f503ec3959b04b8f564df6-6430.jpg.webp": "/sites/phanbonbiogreen/products/z82277280424505c53d99597f503ec3959b04b8f564df6-6430.jpg.webp",
+    "thumbs/55x55x1/upload/photo/visaochon-2-18933.png.webp": "/sites/phanbonbiogreen/photos/visaochon-2-18933.png.webp",
+    "assets/img/design-gioithieu.png": "/sites/phanbonbiogreen/icons/design-gioithieu.png",
+    "watermark/product/397x403x1/upload/product/humic-acvid-3916.jpg.webp": "/sites/phanbonbiogreen/products/humic-acvid-3916.jpg.webp",
+    "thumbs/114x117x1/upload/photo/logo-biogreen-photoroom-2495.png.webp": "/sites/phanbonbiogreen/photos/logo-biogreen-photoroom-2495.png.webp",
+    "watermark/product/397x559x1/upload/product/image-2-5403.jpg.webp": "/sites/phanbonbiogreen/products/image-2-5403.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-5-2189.jpg.webp": "/sites/phanbonbiogreen/products/image-5-2189.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-15-2007.jpg.webp": "/sites/phanbonbiogreen/products/image-15-2007.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-17-6466.jpg.webp": "/sites/phanbonbiogreen/products/image-17-6466.jpg.webp",
+    "watermark/product/397x403x1/upload/product/178792909088716637084001083686151663708400108368615e6a39a99aa6f86c61b6952b46989861f-4225.jpg.webp": "/sites/phanbonbiogreen/products/178792909088716637084001083686151663708400108368615e6a39a99aa6f86c61b6952b46989861f-4225.jpg.webp",
+    "watermark/product/397x559x1/upload/product/1787929121723166370840010836861516637084001083686154712ff32a97ef67cf9979596e738cd19-5378.jpg.webp": "/sites/phanbonbiogreen/products/1787929121723166370840010836861516637084001083686154712ff32a97ef67cf9979596e738cd19-5378.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-21-4901.jpg.webp": "/sites/phanbonbiogreen/products/image-21-4901.jpg.webp",
+    "thumbs/55x55x1/upload/photo/visaochon-1-11180.png.webp": "/sites/phanbonbiogreen/photos/visaochon-1-11180.png.webp",
+    "watermark/product/397x559x1/upload/product/178668044727880054672810415032668005467281041503266b33881af94e4ee758999e83fb35947fd-3403.jpg.webp": "/sites/phanbonbiogreen/products/178668044727880054672810415032668005467281041503266b33881af94e4ee758999e83fb35947fd-3403.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-17-6466.jpg.webp": "/sites/phanbonbiogreen/products/image-17-6466.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-8-7032.jpg.webp": "/sites/phanbonbiogreen/products/image-8-7032.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-14-2737.jpg.webp": "/sites/phanbonbiogreen/products/image-14-2737.jpg.webp",
+    "watermark/product/397x559x1/upload/product/kno3-1622.jpg.webp": "/sites/phanbonbiogreen/products/kno3-1622.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-28-4641.jpg.webp": "/sites/phanbonbiogreen/products/image-28-4641.jpg.webp",
+    "thumbs/83x83x1/upload/photo/tieuchi-4-44043.png.webp": "/sites/phanbonbiogreen/photos/tieuchi-4-44043.png.webp",
+    "assets/img/Rectangle.png": "/sites/phanbonbiogreen/icons/Rectangle.png",
+    "assets/img/logo-dk.png": "/sites/phanbonbiogreen/icons/logo-dk.png",
+    "thumbs/46x46x1/upload/photo/mxh-ig-8562.png": "/sites/phanbonbiogreen/photos/mxh-ig-8562.png",
+    "assets/img/Vietnam.png": "/sites/phanbonbiogreen/icons/Vietnam.png",
+    "watermark/product/397x403x1/upload/product/image-3-6859.jpg.webp": "/sites/phanbonbiogreen/products/image-3-6859.jpg.webp",
+    "thumbs/83x83x1/upload/photo/profile-nghe-thuat-min-9377.jpg.webp": "/sites/phanbonbiogreen/photos/profile-nghe-thuat-min-9377.jpg.webp",
+    "assets/images/fp-sms.png": "/sites/phanbonbiogreen/icons/fp-sms.png",
+    "assets/img/icon-arrow.svg": "/sites/phanbonbiogreen/icons/icon-arrow.svg",
+    "watermark/product/397x559x1/upload/product/image-24-5307.jpg.webp": "/sites/phanbonbiogreen/products/image-24-5307.jpg.webp",
+    "watermark/product/397x559x1/upload/product/humic-fulvic-7201.jpg.webp": "/sites/phanbonbiogreen/products/humic-fulvic-7201.jpg.webp",
+    "watermark/product/397x559x1/upload/product/2aoboqhkw1tch48wfvxfht11l0jv1tqxflfzyjcq38-7724.jpg.webp": "/sites/phanbonbiogreen/products/2aoboqhkw1tch48wfvxfht11l0jv1tqxflfzyjcq38-7724.jpg.webp",
+    "assets/images/zl.png": "/sites/phanbonbiogreen/icons/zl.png",
+    "watermark/product/397x559x1/upload/product/178792912164716637084001083686151663708400108368615faf92a8a39e5c2d0d51646865c9a5643-1019.jpg.webp": "/sites/phanbonbiogreen/products/178792912164716637084001083686151663708400108368615faf92a8a39e5c2d0d51646865c9a5643-1019.jpg.webp",
+    "watermark/product/397x559x1/upload/product/z8227727956744d94cbd258ccd6e4104b904036c24cd88-2886.jpg.webp": "/sites/phanbonbiogreen/products/z8227727956744d94cbd258ccd6e4104b904036c24cd88-2886.jpg.webp",
+    "watermark/product/397x403x1/upload/product/27df2d74e4db65853cca10-5433.jpg.webp": "/sites/phanbonbiogreen/products/27df2d74e4db65853cca10-5433.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-13-8629.jpg.webp": "/sites/phanbonbiogreen/products/image-13-8629.jpg.webp",
+    "thumbs/55x55x1/upload/photo/visaochon-3-45581.png.webp": "/sites/phanbonbiogreen/photos/visaochon-3-45581.png.webp",
+    "assets/images/fp-zalo.png": "/sites/phanbonbiogreen/icons/fp-zalo.png",
+    "watermark/product/397x559x1/upload/product/trichoderma-hop-8359.jpg.webp": "/sites/phanbonbiogreen/products/trichoderma-hop-8359.jpg.webp",
+    "watermark/product/397x403x1/upload/product/1787929137058166370840010836861516637084001083686157ab92cd375a95d9490f977db4148d532-2179.jpg.webp": "/sites/phanbonbiogreen/products/1787929137058166370840010836861516637084001083686157ab92cd375a95d9490f977db4148d532-2179.jpg.webp",
+    "thumbs/83x83x1/upload/photo/tieuchi-3-15222.png.webp": "/sites/phanbonbiogreen/photos/tieuchi-3-15222.png.webp",
+    "watermark/product/397x559x1/upload/product/image-27-4928.jpg.webp": "/sites/phanbonbiogreen/products/image-27-4928.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-4-8053.jpg.webp": "/sites/phanbonbiogreen/products/image-4-8053.jpg.webp",
+    "watermark/product/397x559x1/upload/product/2aoboqyvgaziyybjxnntsr8jxdvwgabnfm3v8t9e7-5485.jpg.webp": "/sites/phanbonbiogreen/products/2aoboqyvgaziyybjxnntsr8jxdvwgabnfm3v8t9e7-5485.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-15-2007.jpg.webp": "/sites/phanbonbiogreen/products/image-15-2007.jpg.webp",
+    "watermark/product/397x403x1/upload/product/image-27-4928.jpg.webp": "/sites/phanbonbiogreen/products/image-27-4928.jpg.webp",
+    "upload/photo/chatgpt-image-131733-28-thg-8-2026-8108.png": "/sites/phanbonbiogreen/photos/chatgpt-image-131733-28-thg-8-2026-8108.png",
+    "watermark/product/397x403x1/upload/product/image-14-2737.jpg.webp": "/sites/phanbonbiogreen/products/image-14-2737.jpg.webp",
+    "thumbs/537x325x1/upload/news/vi-sao-phai-bon-phan-cho-cay-trong-7364.jpg.webp": "/sites/phanbonbiogreen/news/vi-sao-phai-bon-phan-cho-cay-trong-7364.jpg.webp",
+    "watermark/product/397x559x1/upload/product/image-10-8644.jpg.webp": "/sites/phanbonbiogreen/products/image-10-8644.jpg.webp",
+    "watermark/product/397x559x1/upload/product/bo-trac-8286.jpg.webp": "/sites/phanbonbiogreen/products/bo-trac-8286.jpg.webp",
+    "watermark/product/397x403x1/upload/product/178668044727880054672810415032668005467281041503266b33881af94e4ee758999e83fb35947fd-3403.jpg.webp": "/sites/phanbonbiogreen/products/178668044727880054672810415032668005467281041503266b33881af94e4ee758999e83fb35947fd-3403.jpg.webp",
+    "assets/images/fp-chiduong.png": "/sites/phanbonbiogreen/icons/fp-chiduong.png",
+    "watermark/product/397x559x1/upload/product/image-18-8071.jpg.webp": "/sites/phanbonbiogreen/products/image-18-8071.jpg.webp",
+    "watermark/product/397x559x1/upload/product/chan-dung-dot-9909.jpg.webp": "/sites/phanbonbiogreen/products/chan-dung-dot-9909.jpg.webp",
+    "upload/photo/logo-biogreen-photoroom-2495.png": "/sites/phanbonbiogreen/photos/logo-biogreen-photoroom-2495.png"
+  }
+}
