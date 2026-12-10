@@ -27,6 +27,9 @@ export function QuoteSection() {
           <img
             src="/sites/biogreen/assets/img/logo-dk.png"
             alt={siteData.company.fullName}
+            width={511}
+            height={520}
+            loading="lazy"
           />
           <div className="title-content-dkbaogia">
             <h2>{siteData.company.brand}</h2>

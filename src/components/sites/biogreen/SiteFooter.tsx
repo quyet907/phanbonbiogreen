@@ -18,6 +18,9 @@ export function SiteFooter() {
               <img
                 src="/sites/biogreen/thumbs/631x104x1/upload/news/logo-footer-5088.png.webp"
                 alt={siteData.company.fullName}
+                width={631}
+                height={104}
+                loading="lazy"
               />
             </Link>
           </div>
@@ -68,6 +71,9 @@ export function SiteFooter() {
           <img
             src="/sites/biogreen/assets/img/Rectangle.png"
             alt={siteData.company.fullName}
+            width={1281}
+            height={5}
+            loading="lazy"
           />
         </div>
         <div className="center footer-grid">
@@ -106,13 +112,16 @@ export function SiteFooter() {
                   <img
                     src="/sites/biogreen/thumbs/114x117x1/upload/photo/logo-biogreen-photoroom-2495.png.webp"
                     alt="Bio Green Fanpage"
+                    width={48}
+                    height={48}
+                    loading="lazy"
                     className="w-12 h-12 rounded-full bg-white p-1 object-contain"
                   />
                   <div>
-                    <div className="font-bold text-sm leading-snug">
+                    <div className="font-bold text-sm leading-snug text-white">
                       Phân Bón Bio Green
                     </div>
-                    <div className="text-xs text-white/80 mt-0.5">
+                    <div className="text-xs text-white mt-0.5">
                       Theo dõi trang trên Facebook →
                     </div>
                   </div>
@@ -125,6 +134,9 @@ export function SiteFooter() {
           <img
             src="/sites/biogreen/assets/img/Rectangle.png"
             alt={siteData.company.fullName}
+            width={1281}
+            height={5}
+            loading="lazy"
           />
         </div>
       </div>

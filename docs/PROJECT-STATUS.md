@@ -50,6 +50,13 @@ It is a static export (`output: "export"` in `next.config.ts`), no server code. 
 - Search Console: not set up yet. Plan: Domain property, TXT record at the Cloudflare zone root, submit `/sitemap.xml`.
 - Caveat: content is copied from phanbonbiogreen.com, so it will not outrank the original and may be treated as duplicate.
 
+## Performance (Lighthouse, 2026-12-10)
+- Before: mobile Performance 66 (LCP 18.4 s), desktop 98. After image work: mobile 84 (LCP ~4 s), desktop 99, Accessibility 96-100, SEO 100.
+- Large PNG backgrounds were converted to WebP (`background-sp.webp`, `background-dk.webp`, ~90 KB each) and the 1.3 MB site icon to `upload/photo/site-icon.png` (512 px). Do not re-add big PNGs; use `sharp` to resize/convert.
+- Gold text on white failed contrast, so text uses `#96650a` (`#e8ae30` stays for backgrounds and text on dark green).
+- Run: `npx lighthouse <url> --output=json --chrome-flags="--headless=new --no-sandbox"`.
+- Remaining ideas: LCP element is the CSS background of `#producthot` (request not discoverable early); GA script is ~180 KB; `zl.png` icon is slightly low-res.
+
 ## Pitfalls we already hit
 - **Do not work inside `~/Documents`.** Node reads files there extremely slowly or hangs (tsc and `next build` never finished).
   The project was moved to `~/Projects`.

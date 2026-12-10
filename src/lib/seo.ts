@@ -7,7 +7,7 @@ export const SITE_URL = (
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 export const BRAND = "Phân bón Bio Green";
 export const DEFAULT_OG_IMAGE =
-  "/sites/biogreen/upload/photo/chatgpt-image-131733-28-thg-8-2026-8108.png";
+  "/sites/biogreen/upload/photo/site-icon.png";
 export const DEFAULT_DESCRIPTION = `${siteData.company.brand}: phân bón NPK, phân bón lá, trung vi lượng. ${siteData.company.slogan}. Hotline ${siteData.company.hotline}.`;
 
 export const abs = (path: string) => new URL(path, `${SITE_URL}/`).toString();

@@ -110,7 +110,7 @@ img {
 }
 
 .title-main span {
-  color: #e8ae30;
+  color: #96650a;
 }
 
 .title-main p {
@@ -364,7 +364,7 @@ img {
 /* Product Hot */
 #producthot {
   padding: 90px 0 0;
-  background-image: url("/sites/biogreen/assets/img/background-sp.png");
+  background-image: url("/sites/biogreen/assets/img/background-sp.webp");
   background-size: cover;
   background-position: center;
 }
@@ -413,7 +413,7 @@ img {
 .product-name a {
   font-size: 18px;
   font-weight: 700;
-  color: #e8ae30;
+  color: #96650a;
   line-height: 1.5;
   text-transform: uppercase;
 }
@@ -676,7 +676,7 @@ img {
   font-weight: 700;
   font-family: var(--font-montserrat), "Montserrat", sans-serif;
   text-transform: uppercase;
-  color: #e8ae30;
+  color: #96650a;
 }
 
 .title-gioithieu h2 {
@@ -1119,7 +1119,7 @@ img {
   font-size: 14px;
   font-weight: 700;
   line-height: 1.5;
-  color: #e8ae30;
+  color: #96650a;
   display: inline-flex;
   align-items: center;
 }
@@ -1130,7 +1130,7 @@ img {
 
 .btn-tintuc:hover {
   transform: translateX(3px);
-  color: #e8ae30;
+  color: #96650a;
 }
 
 .tintuc-item:hover .tintuc-name a {
@@ -1193,7 +1193,7 @@ img {
 }
 
 #dkbaogia::after {
-  background-image: url("/sites/biogreen/assets/img/background-dk.png");
+  background-image: url("/sites/biogreen/assets/img/background-dk.webp");
   background-size: cover;
   background-position: center;
   content: "";
