@@ -44,7 +44,7 @@ It is a static export (`output: "export"` in `next.config.ts`), no server code. 
 - Helpers in `src/lib/seo.ts` (`pageMeta`, `SITE_URL`, `GA_ID`). Every page sets title (template `%s | Phân bón Bio Green`), description, canonical and Open Graph through `pageMeta`. Add new pages the same way.
 - `src/app/sitemap.ts` and `src/app/robots.ts` are `force-static` (required by `output: "export"`). `/tim-kiem` is `noindex` and disallowed.
 - JSON-LD: Organization (layout), Product (product pages), Article (news/service pages) via `JsonLd` component.
-- Google Analytics 4 renders only when build variable `NEXT_PUBLIC_GA_ID` is set (`G-XXXXXXXXXX`). Set it in Cloudflare: Workers & Pages > `phanbonbiogreen` > Settings > Build > Variables, then redeploy. It is inlined at build time.
+- Google Analytics 4 renders only when `NEXT_PUBLIC_GA_ID` is set at build time. It is set in `.env.production` (committed, public ID): `G-1HTYFRNZPF`. GA account "Bio Green", property `biogreen.dpdns.org` (property id 569052401), web stream "Bio Green Website", created 2026-12-10 under the Google login of the Aletech Chrome profile. Data can take up to 48 h to show.
 - `NEXT_PUBLIC_SITE_URL` overrides the canonical base (default `https://biogreen.dpdns.org`). Change it if the domain changes.
 - Research notes: `docs/research/seo-ga4-report.md`.
 - Search Console: not set up yet. Plan: Domain property, TXT record at the Cloudflare zone root, submit `/sitemap.xml`.
@@ -69,7 +69,7 @@ It is a static export (`output: "export"` in `next.config.ts`), no server code. 
 - OpenCode was enabled as an agent in Orca (Settings > Agents).
 
 ## Open items
-- Create GA4 property, set `NEXT_PUBLIC_GA_ID`, verify Search Console (see SEO section).
+- Verify Search Console (see SEO section). GA4 is done.
 - Optional: redirect `www` to the apex (or the reverse) with a Cloudflare Redirect Rule. Today both serve the same content.
 - Optional: rename the domain (see Domain section).
 - Rotate the Gemini key: an earlier key was pasted in chat, delete it at aistudio.google.com and create a new one.
