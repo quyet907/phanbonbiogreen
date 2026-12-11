@@ -40,8 +40,8 @@ export function ProductGridClient({
             href="/san-pham"
             className={`px-4 py-1.5 rounded-full text-sm font-semibold border transition ${
               !activeCategorySlug
-                ? "bg-[#127635] text-white border-[#127635]"
-                : "bg-white text-[#127635] border-[#127635] hover:bg-green-50"
+                ? "bg-[#075c9f] text-white border-[#075c9f]"
+                : "bg-white text-[#075c9f] border-[#075c9f] hover:bg-sky-50"
             }`}
           >
             Tất cả ({products.length})
@@ -52,8 +52,8 @@ export function ProductGridClient({
               href={`/${cat.slug}`}
               className={`px-4 py-1.5 rounded-full text-sm font-semibold border transition ${
                 activeCategorySlug === cat.slug
-                  ? "bg-[#127635] text-white border-[#127635]"
-                  : "bg-white text-[#127635] border-[#127635] hover:bg-green-50"
+                  ? "bg-[#075c9f] text-white border-[#075c9f]"
+                  : "bg-white text-[#075c9f] border-[#075c9f] hover:bg-sky-50"
               }`}
             >
               {cat.title}
@@ -80,8 +80,8 @@ export function ProductGridClient({
               }}
               className={`w-9 h-9 rounded-full text-sm font-bold border transition cursor-pointer ${
                 p === currentPage
-                  ? "bg-[#127635] text-white border-[#127635]"
-                  : "bg-white text-gray-700 border-gray-300 hover:border-[#127635]"
+                  ? "bg-[#075c9f] text-white border-[#075c9f]"
+                  : "bg-white text-gray-700 border-gray-300 hover:border-[#075c9f]"
               }`}
             >
               {p}

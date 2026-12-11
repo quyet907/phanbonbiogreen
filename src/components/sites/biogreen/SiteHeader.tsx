@@ -111,7 +111,7 @@ export function SiteHeader() {
                 <button
                   type="button"
                   onClick={() => setLangOpen(false)}
-                  className="flex items-center gap-2 text-xs font-semibold text-[#127635] w-full text-left py-1"
+                  className="flex items-center gap-2 text-xs font-semibold text-[#075c9f] w-full text-left py-1"
                 >
                   <img
                     src="/sites/biogreen/assets/img/Vietnam.png"
@@ -204,12 +204,12 @@ export function SiteHeader() {
 
       {/* Mobile Header */}
       <div id="menu-mobile">
-        <div className="flex items-center justify-between px-4 py-2.5">
+        <div className="mobile-nav-row">
           <button
             type="button"
             aria-label="Mở menu"
             onClick={() => setMobileOpen(true)}
-            className="p-2 rounded-lg text-[#127635] hover:bg-green-50"
+            className="mobile-menu-toggle"
           >
             <Menu size={24} />
           </button>
@@ -222,14 +222,18 @@ export function SiteHeader() {
               className="object-contain"
             />
           </Link>
-          <button
-            type="button"
-            aria-label="Tìm kiếm"
-            onClick={() => setMobileOpen(true)}
-            className="p-2 rounded-lg text-[#127635] hover:bg-green-50"
-          >
-            <Search size={20} />
-          </button>
+          <form role="search" className="mobile-search" onSubmit={handleSearch}>
+            <input
+              type="search"
+              aria-label="Tìm kiếm sản phẩm"
+              placeholder="Tìm sản phẩm..."
+              value={keyword}
+              onChange={(e) => setKeyword(e.target.value)}
+            />
+            <button type="submit" aria-label="Tìm kiếm">
+              <Search size={19} />
+            </button>
+          </form>
         </div>
       </div>
 
@@ -242,7 +246,7 @@ export function SiteHeader() {
           />
           <div className="relative z-10 w-[82%] max-w-[320px] bg-white h-full flex flex-col shadow-2xl">
             <div className="flex items-center justify-between px-4 py-3 border-b border-gray-100">
-              <span className="font-bold text-[#127635] text-base">
+              <span className="font-bold text-[#075c9f] text-base">
                 PHÂN BÓN BIO GREEN
               </span>
               <button
@@ -274,7 +278,7 @@ export function SiteHeader() {
                     onClick={() => setMobileOpen(false)}
                     className={`flex items-center justify-between px-3 py-2.5 rounded-lg font-semibold text-sm ${
                       isActive(item.href)
-                        ? "bg-green-50 text-[#127635]"
+                        ? "bg-sky-50 text-[#075c9f]"
                         : "text-gray-800 hover:bg-gray-50"
                     }`}
                   >
@@ -290,7 +294,7 @@ export function SiteHeader() {
                           key={sub.href}
                           href={sub.href}
                           onClick={() => setMobileOpen(false)}
-                          className="block px-3 py-1.5 text-sm text-gray-600 hover:text-[#127635]"
+                          className="block px-3 py-1.5 text-sm text-gray-600 hover:text-[#075c9f]"
                         >
                           {sub.label}
                         </Link>
@@ -303,7 +307,7 @@ export function SiteHeader() {
             <div className="p-4 border-t border-gray-100">
               <a
                 href={`tel:${siteData.company.hotlineTel}`}
-                className="block w-full text-center bg-[#127635] text-white font-bold py-2.5 rounded-xl text-sm"
+                className="block w-full text-center bg-[#075c9f] text-white font-bold py-2.5 rounded-xl text-sm"
               >
                 Hotline: {siteData.company.hotline}
               </a>

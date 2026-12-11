@@ -78,7 +78,7 @@ export function ProductDetailClient({
             <div className="pro-detail-price-box">
               <div className="flex items-baseline gap-3 mb-4">
                 <span className="text-sm text-gray-500 font-medium">Giá:</span>
-                <span className="text-2xl font-bold text-[#127635]">
+                <span className="text-2xl font-bold text-[#075c9f]">
                   {product.priceText || "Liên hệ"}
                 </span>
               </div>
@@ -86,14 +86,14 @@ export function ProductDetailClient({
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-3">
                 <Link
                   href="/lien-he"
-                  className="flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg font-semibold text-white bg-[#f4be82] hover:bg-[#e8ae30] transition"
+                  className="flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg font-semibold text-white bg-[#a5ddff] hover:bg-[#087bbb] transition"
                 >
                   <span>Liên hệ tư vấn</span>
                   <Send size={15} />
                 </Link>
                 <a
                   href={`tel:${siteData.company.hotlineTel}`}
-                  className="flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg font-semibold text-white bg-[#8cae97] hover:bg-[#127635] transition"
+                  className="flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg font-semibold text-white bg-[#8db8d6] hover:bg-[#075c9f] transition"
                 >
                   <Phone size={15} />
                   <span>Gọi {siteData.company.hotline}</span>
@@ -171,7 +171,7 @@ export function ProductDetailClient({
         {related.length > 0 && (
           <div>
             <h2 className="text-lg font-bold text-[#212529] border-b border-gray-200 mb-6 pb-2">
-              <span className="border-b-2 border-[#127635] pb-2">
+              <span className="border-b-2 border-[#075c9f] pb-2">
                 Sản phẩm cùng loại
               </span>
             </h2>

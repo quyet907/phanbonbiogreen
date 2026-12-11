@@ -26,41 +26,43 @@ export function FloatingActions() {
 
   return (
     <>
-      <a
-        className="btn-frame btn-frame-phone"
-        href={`tel:${siteData.company.hotlineTel}`}
-        aria-label={`Gọi ${siteData.company.hotline}`}
-      >
-        <div className="kenit-alo-circle" />
-        <div className="kenit-alo-circle-fill" />
-        <i>
-          <Phone size={22} />
-        </i>
-      </a>
+      <div className="contact-dock">
+        <a
+          className="btn-frame btn-frame-phone"
+          href={`tel:${siteData.company.hotlineTel}`}
+          aria-label={`Gọi ${siteData.company.hotline}`}
+        >
+          <div className="kenit-alo-circle" />
+          <div className="kenit-alo-circle-fill" />
+          <i>
+            <Phone size={22} />
+          </i>
+        </a>
 
-      <a
-        className="btn-zalo btn-frame"
-        target="_blank"
-        rel="noopener noreferrer"
-        href={siteData.company.zaloUrl}
-        aria-label="Liên hệ Zalo"
-      >
-        <div className="kenit-alo-circle" />
-        <div className="kenit-alo-circle-fill" />
-        <i>
-          <img src="/sites/biogreen/assets/images/zl.png" alt="Zalo" />
-        </i>
-      </a>
+        <a
+          className="btn-zalo btn-frame"
+          target="_blank"
+          rel="noopener noreferrer"
+          href={siteData.company.zaloUrl}
+          aria-label="Liên hệ Zalo"
+        >
+          <div className="kenit-alo-circle" />
+          <div className="kenit-alo-circle-fill" />
+          <i>
+            <img src="/sites/biogreen/assets/images/zl.png" alt="Zalo" />
+          </i>
+        </a>
 
-      <a
-        href={siteData.company.facebookUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="js-facebook-messenger-box"
-        aria-label="Facebook Messenger"
-      >
-        <MessageCircle size={24} color="#ffffff" />
-      </a>
+        <a
+          href={siteData.company.facebookUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="js-facebook-messenger-box"
+          aria-label="Facebook Messenger"
+        >
+          <MessageCircle size={24} color="#ffffff" />
+        </a>
+      </div>
 
       {visible && (
         <button
@@ -86,14 +88,14 @@ export function FloatingActions() {
               cy="25"
               r={radius}
               fill="none"
-              stroke="#127635"
+              stroke="#075c9f"
               strokeWidth="2.5"
               strokeDasharray={circumference}
               strokeDashoffset={dashOffset}
               strokeLinecap="round"
             />
           </svg>
-          <ChevronUp size={18} className="text-[#127635] relative z-10" />
+          <ChevronUp size={18} className="text-[#075c9f] relative z-10" />
         </button>
       )}
     </>

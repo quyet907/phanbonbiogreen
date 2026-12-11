@@ -175,7 +175,7 @@ export default async function DynamicSlugPage({
           />
           {otherArticles.length > 0 && (
             <div className="mt-10 pt-6 border-t border-gray-200">
-              <h2 className="text-lg font-bold text-[#127635] mb-3 uppercase">
+              <h2 className="text-lg font-bold text-[#075c9f] mb-3 uppercase">
                 Bài viết khác
               </h2>
               <ul className="space-y-2 list-disc pl-5">
@@ -183,7 +183,7 @@ export default async function DynamicSlugPage({
                   <li key={other.slug}>
                     <Link
                       href={`/${other.slug}`}
-                      className="text-gray-700 hover:text-[#127635] font-medium"
+                      className="text-gray-700 hover:text-[#075c9f] font-medium"
                     >
                       {other.title}
                     </Link>

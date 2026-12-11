@@ -6,14 +6,14 @@
   --color-red: #ec2d3f;
   --color-medium-red: #cc2c32;
   --color-dark-red: #c31829;
-  --color-green: #28a745;
-  --color-dark-green: #207d36;
+  --color-green: #087ab8;
+  --color-dark-green: #075386;
   --color-black: #212529;
   --color-gray: #6c757d;
-  --color-main: #127635;
+  --color-main: #075c9f;
   --color-sub: #2c89cc;
-  --color-gold: #e8ae30;
-  --color-amber: #efb226;
+  --color-gold: #087bbb;
+  --color-amber: #087dbb;
   --color-text-user: #fff;
   --color-text-user2: #000;
 }
@@ -110,7 +110,7 @@ img {
 }
 
 .title-main span {
-  color: #96650a;
+  color: #075e9d;
 }
 
 .title-main p {
@@ -268,7 +268,7 @@ img {
 
 #menu ul li a.active,
 #menu ul li:hover > a {
-  color: #e8ae30;
+  color: #087bbb;
 }
 
 #menu ul li ul {
@@ -364,7 +364,9 @@ img {
 /* Product Hot */
 #producthot {
   padding: 90px 0 0;
-  background-image: url("/sites/biogreen/assets/img/background-sp.webp");
+  background-image:
+    linear-gradient(180deg, #083d749c, #05649a24),
+    url("/sites/biogreen/assets/img/background-sp.webp");
   background-size: cover;
   background-position: center;
 }
@@ -413,7 +415,7 @@ img {
 .product-name a {
   font-size: 18px;
   font-weight: 700;
-  color: #96650a;
+  color: #075e9d;
   line-height: 1.5;
   text-transform: uppercase;
 }
@@ -504,7 +506,7 @@ img {
   position: absolute;
   width: 20px;
   height: 20px;
-  background: #e8ae30;
+  background: #087bbb;
   top: 50%;
   transform: translateY(-50%);
   left: 0;
@@ -530,7 +532,7 @@ img {
   content: "";
   position: absolute;
   z-index: -1;
-  background: linear-gradient(-90deg, #c0cf41 0%, #3c8a2a 50%, #086228 100%);
+  background: linear-gradient(-90deg, #139fd0 0%, #0879be 50%, #06477f 100%);
   transform-origin: left;
   transform: scaleX(1);
   inset: 0;
@@ -622,7 +624,7 @@ img {
 }
 
 .sanpham-item:hover .sanpham-desc .product-name a {
-  color: #ff0;
+  color: #99e9ff;
 }
 
 .icon-sanpham:hover {
@@ -676,7 +678,7 @@ img {
   font-weight: 700;
   font-family: var(--font-montserrat), "Montserrat", sans-serif;
   text-transform: uppercase;
-  color: #96650a;
+  color: #075e9d;
 }
 
 .title-gioithieu h2 {
@@ -723,7 +725,7 @@ img {
   font-weight: 600;
   font-family: var(--font-poppins), "Poppins", sans-serif;
   line-height: 1.5;
-  color: #e8ae30;
+  color: #087bbb;
   text-transform: uppercase;
 }
 
@@ -748,7 +750,7 @@ img {
   content: "";
   position: absolute;
   z-index: -1;
-  background: linear-gradient(-90deg, #c0cf41 0%, #3c8a2a 50%, #086228 100%);
+  background: linear-gradient(-90deg, #139fd0 0%, #0879be 50%, #06477f 100%);
   transform-origin: left;
   transform: scaleX(1);
   inset: 0;
@@ -826,7 +828,7 @@ img {
   top: 50%;
   transform: translate(-50%, -50%);
   position: absolute;
-  border: 1px solid rgba(18, 118, 53, 0.6);
+  border: 1px solid rgba(7, 92, 159, 0.6);
   border-radius: 50%;
   z-index: -1;
   width: 460px;
@@ -842,7 +844,7 @@ img {
   z-index: -2;
   width: 650px;
   height: 650px;
-  background-color: #f4ffed;
+  background-color: #effaff;
   border-radius: 100%;
   filter: blur(90px);
   pointer-events: none;
@@ -866,14 +868,14 @@ img {
   justify-content: center;
   width: 100%;
   height: 100%;
-  background: #efb226;
+  background: #087dbb;
   border-radius: 50%;
   transform: rotate(calc(var(--i) * 360deg / var(--total)));
   transition: box-shadow 0.3s ease, transform 0.3s ease;
 }
 
 .visaochon-icon:hover {
-  box-shadow: 0 10px 24px rgba(239, 178, 38, 0.45);
+  box-shadow: 0 10px 24px rgba(8, 125, 187, 0.45);
 }
 
 .visaochon-icon .visao-icon {
@@ -908,13 +910,13 @@ img {
 
 .visaochon-content-left .visaochon-content-text {
   padding-left: 12px;
-  border-left: 4px solid #efb226;
+  border-left: 4px solid #087dbb;
 }
 
 .visaochon-content-right .visaochon-content-text {
   padding-right: 15px;
   text-align: right;
-  border-right: 5px solid #efb226;
+  border-right: 5px solid #087dbb;
 }
 
 .visaochon-content-text h3 {
@@ -989,7 +991,7 @@ img {
   display: flex;
   align-items: center;
   gap: 24px;
-  background: linear-gradient(245deg, #f2f9e9 0%, #e8f1da 30%, #b7d99a 100%);
+  background: linear-gradient(245deg, #eaf7ff 0%, #e4f5fd 30%, #a5dbf4 100%);
   border-radius: 16px;
   overflow: hidden;
   padding: 24px 24px 24px 10px;
@@ -1005,7 +1007,7 @@ img {
   font-family: var(--font-montserrat), "Montserrat", sans-serif;
   line-height: 1.5;
   text-transform: uppercase;
-  background: linear-gradient(90deg, rgba(108, 169, 62, 0) 0%, #6ca93e 100%);
+  background: linear-gradient(90deg, rgba(24, 139, 187, 0) 0%, #188bbb 100%);
   background-clip: text;
   -webkit-background-clip: text;
   color: transparent;
@@ -1052,7 +1054,7 @@ img {
 }
 
 .khachhang-item:hover {
-  background: linear-gradient(245deg, #c0cf41 0%, #3c8a2a 50%, #086228 100%);
+  background: linear-gradient(245deg, #139fd0 0%, #0879be 50%, #06477f 100%);
 }
 
 .khachhang-item:hover .khachhang-namecty {
@@ -1122,7 +1124,7 @@ img {
   font-size: 14px;
   font-weight: 700;
   line-height: 1.5;
-  color: #96650a;
+  color: #075e9d;
   display: inline-flex;
   align-items: center;
 }
@@ -1133,7 +1135,7 @@ img {
 
 .btn-tintuc:hover {
   transform: translateX(3px);
-  color: #96650a;
+  color: #075e9d;
 }
 
 .tintuc-item:hover .tintuc-name a {
@@ -1162,7 +1164,7 @@ img {
   content: "";
   position: absolute;
   z-index: -1;
-  background: linear-gradient(-90deg, #c0cf41 0%, #3c8a2a 50%, #086228 100%);
+  background: linear-gradient(-90deg, #139fd0 0%, #0879be 50%, #06477f 100%);
   transform-origin: left;
   transform: scaleX(1);
   inset: 0;
@@ -1196,7 +1198,9 @@ img {
 }
 
 #dkbaogia::after {
-  background-image: url("/sites/biogreen/assets/img/background-dk.webp");
+  background-image:
+    linear-gradient(120deg, #063c71db, #086da4a8),
+    url("/sites/biogreen/assets/img/background-dk.webp");
   background-size: cover;
   background-position: center;
   content: "";
@@ -1347,8 +1351,8 @@ img {
 }
 
 .dkbaogia-right button.btn-quote-submit:hover {
-  background-color: #e8ae30;
-  border-color: #e8ae30;
+  background-color: #087bbb;
+  border-color: #087bbb;
   color: #ffffff;
 }
 
@@ -1445,7 +1449,7 @@ img {
 .footer-tit::after {
   content: "";
   position: absolute;
-  background: #e8ae30;
+  background: #087bbb;
   width: 50px;
   height: 2px;
   bottom: 0;
@@ -1490,7 +1494,7 @@ img {
 }
 
 .footer-list li a:hover {
-  color: #e8ae30;
+  color: #087bbb;
 }
 
 .footer-3 {
@@ -1515,7 +1519,7 @@ img {
 }
 
 .copyright a:hover {
-  color: #ff0;
+  color: #99e9ff;
 }
 
 /* Floating Action Buttons */
@@ -1572,7 +1576,7 @@ img {
   right: -10px;
   position: absolute;
   border-radius: 100%;
-  background: rgba(18, 118, 53, 0.25);
+  background: rgba(7, 92, 159, 0.25);
   animation: pulseRing 1.6s infinite;
 }
 
@@ -1796,7 +1800,7 @@ img {
 }
 
 .pro-detail-price-box {
-  background: #f4f9f1;
+  background: #f0f9ff;
   border-radius: 10px;
   padding: 18px;
 }
@@ -1885,7 +1889,7 @@ img {
   .visaochon-content-right .visaochon-content-text {
     text-align: left;
     border-right: none;
-    border-left: 4px solid #efb226;
+    border-left: 4px solid #087dbb;
     padding-right: 0;
     padding-left: 12px;
   }
@@ -1959,5 +1963,266 @@ img {
   .khachhang-top {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+@media (max-width: 1023px) {
+  .mobile-nav-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 740px;
+    margin-inline: auto;
+    padding: 7px 12px;
+  }
+
+  .mobile-menu-toggle,
+  .mobile-search button {
+    display: grid;
+    min-width: 44px;
+    min-height: 44px;
+    place-items: center;
+    color: var(--color-main);
+  }
+
+  .mobile-menu-toggle {
+    border-radius: 10px;
+    background: #eef7fc;
+  }
+
+  .mobile-search {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    align-items: center;
+    border: 1px solid #d6e6f0;
+    border-radius: 12px;
+    background: #f4f9fd;
+  }
+
+  .mobile-search input {
+    width: 100%;
+    min-width: 0;
+    padding-inline-start: 12px;
+    font-size: 16px;
+    background: transparent;
+  }
+
+  .mobile-search:focus-within {
+    outline: 2px solid var(--color-main);
+    outline-offset: 2px;
+  }
+}
+
+@media (max-width: 639px) {
+  html {
+    scroll-padding-top: 72px;
+  }
+
+  .slideshow {
+    width: calc(100% - 24px);
+    margin: 12px auto 0;
+    border: 1px solid #d6e6f0;
+    border-radius: 12px;
+  }
+
+  #producthot,
+  #sanpham,
+  #gioithieu,
+  #visaochon,
+  #khachhang,
+  #tintuc {
+    padding-block: 34px;
+  }
+
+  .title-main {
+    margin-bottom: 20px;
+  }
+
+  .title-main :is(h1, h2) {
+    font-size: clamp(20px, 5.3vw, 28px);
+    line-height: 1.25;
+    text-wrap: balance;
+  }
+
+  .title-sanphamcap1 {
+    gap: 8px;
+  }
+
+  .title-sanphamcap1::before {
+    content: none;
+  }
+
+  .title-sanphamcap1 span {
+    padding-left: 0;
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  .btn-sanpham-all {
+    min-height: 44px;
+    padding-inline: 11px;
+    white-space: nowrap;
+  }
+
+  .sanpham-wrap {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .product-item,
+  .sanpham-item {
+    background: #fff;
+    border: 1px solid #dce9f1;
+    border-radius: 11px;
+    box-shadow: 0 3px 12px rgb(14 58 88 / 7%);
+  }
+
+  .product-img img,
+  .sanpham-img img {
+    aspect-ratio: 1;
+    object-fit: contain;
+    background: #f5f9fc;
+  }
+
+  .product-desc,
+  .sanpham-desc {
+    position: static;
+    padding: 10px;
+  }
+
+  .sanpham-desc::after {
+    content: none;
+  }
+
+  .product-name a,
+  .sanpham-desc .product-name a,
+  .sanpham-item:hover .sanpham-desc .product-name a {
+    min-height: 2.7em;
+    font-size: 14px;
+    line-height: 1.35;
+    color: #163a51;
+    text-transform: none;
+    -webkit-line-clamp: 2;
+    overflow-wrap: anywhere;
+  }
+
+  .sanpham-desc .price-new {
+    color: var(--color-main);
+  }
+
+  .icon-sanpham {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 6px;
+    background: #eef7fc;
+    color: var(--color-main);
+  }
+
+  .xem-all {
+    min-height: 44px;
+    padding-inline: 8px;
+    justify-content: center;
+  }
+
+  .visaochon-center {
+    --mobile-orbit: min(34vw, 140px);
+    width: calc(var(--mobile-orbit) * 2 + 46px);
+    height: calc(var(--mobile-orbit) * 2 + 46px);
+  }
+
+  .visaochon-circle {
+    width: calc(var(--mobile-orbit) * 2);
+    height: calc(var(--mobile-orbit) * 2);
+  }
+
+  .visaochon-item {
+    width: 44px;
+    height: 44px;
+    margin: -22px 0 0 -22px;
+    transform: rotate(calc(var(--i) * -360deg / var(--total)))
+      translateY(calc(-1 * var(--mobile-orbit)));
+  }
+
+  .visaochon-logo {
+    width: min(46vw, 184px);
+    height: min(46vw, 184px);
+  }
+
+  .ul-tabs-pro-detail {
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  #dkbaogia {
+    margin-bottom: 0;
+    padding-block: 46px;
+  }
+
+  .dkbaogia-right .input-contact :is(input, textarea) {
+    font-size: 16px;
+  }
+
+  .dkbaogia-right button.btn-quote-submit {
+    width: 100%;
+    min-height: 44px;
+    justify-content: center;
+  }
+
+  .footer-top {
+    padding-top: 28px;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid > * {
+    width: 100%;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 639px) {
+  body {
+    padding-bottom: calc(60px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .contact-dock {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 90;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+    padding: 7px 12px calc(7px + env(safe-area-inset-bottom, 0px));
+    border-top: 1px solid #d6e6f0;
+    background: #fff;
+    box-shadow: 0 -4px 16px rgb(14 58 88 / 8%);
+  }
+
+  .contact-dock :is(.btn-frame, .js-facebook-messenger-box) {
+    position: static;
+    width: 44px;
+    height: 44px;
+  }
+
+  .contact-dock .btn-frame i {
+    width: 44px;
+    height: 44px;
+  }
+
+  .contact-dock :is(.kenit-alo-circle, .kenit-alo-circle-fill) {
+    display: none;
+  }
+
+  .progress-wrap {
+    right: 12px;
+    bottom: calc(70px + env(safe-area-inset-bottom, 0px));
+    width: 44px;
+    height: 44px;
   }
 }

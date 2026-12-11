@@ -32,7 +32,7 @@ export function HomePageClient() {
         <div className="center">
           <div className="title-main title-producthot">
             <h2>
-              Sản phẩm nổi bật của <span>Bio green</span>
+              MỘT SỐ SẢN PHẨM NỔI BẬT CỦA <span>ASANZO</span>
             </h2>
           </div>
 
@@ -43,7 +43,7 @@ export function HomePageClient() {
             loop={home.hotProducts.length > 4}
             autoplay={{ delay: 4500, disableOnInteraction: false }}
             breakpoints={{
-              0: { slidesPerView: 1.15, spaceBetween: 14 },
+              0: { slidesPerView: 2, spaceBetween: 10 },
               540: { slidesPerView: 2, spaceBetween: 16 },
               900: { slidesPerView: 3, spaceBetween: 20 },
               1180: { slidesPerView: 4, spaceBetween: 20 },
@@ -56,7 +56,7 @@ export function HomePageClient() {
             ))}
           </Swiper>
         </div>
-        <div className="name-cty">Bio Green</div>
+        <div className="name-cty">ASANZO</div>
       </section>
 
       {/* Sản phẩm chúng tôi cung cấp */}
@@ -89,7 +89,7 @@ export function HomePageClient() {
               slidesPerView={4}
               loop={cat.items.length > 4}
               breakpoints={{
-                0: { slidesPerView: 1.15, spaceBetween: 14 },
+                0: { slidesPerView: 2, spaceBetween: 10 },
                 540: { slidesPerView: 2, spaceBetween: 16 },
                 900: { slidesPerView: 3, spaceBetween: 20 },
                 1180: { slidesPerView: 4, spaceBetween: 20 },

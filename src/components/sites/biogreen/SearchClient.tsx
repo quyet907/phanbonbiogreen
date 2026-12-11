@@ -30,7 +30,7 @@ export function SearchClient() {
         <>
           {products.length > 0 && (
             <div className="mb-12">
-              <h2 className="text-xl font-bold text-[#127635] mb-5 uppercase">
+              <h2 className="text-xl font-bold text-[#075c9f] mb-5 uppercase">
                 Sản phẩm ({products.length})
               </h2>
               <div className="sanpham-wrap">
@@ -47,7 +47,7 @@ export function SearchClient() {
 
           {articles.length > 0 && (
             <div>
-              <h2 className="text-xl font-bold text-[#127635] mb-5 uppercase">
+              <h2 className="text-xl font-bold text-[#075c9f] mb-5 uppercase">
                 Bài viết ({articles.length})
               </h2>
               <div className="wrap-news-grid">
