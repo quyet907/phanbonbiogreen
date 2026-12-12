@@ -17,13 +17,17 @@ export function HomePageClient() {
       {/* Hero Banner */}
       <section className="slideshow">
         {home.slides.map((slide, idx) => (
-          <img
-            key={idx}
-            src={slide.src}
-            alt={slide.alt}
-            width={1920}
-            height={790}
-          />
+          <picture key={slide.src}>
+            {idx === 0 && (
+              <source
+                media="(max-width: 639px)"
+                srcSet="/sites/biogreen/assets/img/banner-mobile.webp"
+                width={960}
+                height={720}
+              />
+            )}
+            <img src={slide.src} alt={slide.alt} width={1920} height={790} />
+          </picture>
         ))}
       </section>
 
@@ -32,7 +36,7 @@ export function HomePageClient() {
         <div className="center">
           <div className="title-main title-producthot">
             <h2>
-              MỘT SỐ SẢN PHẨM NỔI BẬT CỦA <span>ASANZO</span>
+              SẢN PHẨM NỔI BẬT CỦA <span>ASANZO</span>
             </h2>
           </div>
 

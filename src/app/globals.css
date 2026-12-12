@@ -2045,6 +2045,11 @@ img {
     text-wrap: balance;
   }
 
+  .title-producthot h2 {
+    font-size: clamp(14px, 4.4vw, 24px);
+    white-space: nowrap;
+  }
+
   .title-sanphamcap1 {
     gap: 8px;
   }
@@ -2126,27 +2131,40 @@ img {
   }
 
   .visaochon-center {
-    --mobile-orbit: min(34vw, 140px);
-    width: calc(var(--mobile-orbit) * 2 + 46px);
-    height: calc(var(--mobile-orbit) * 2 + 46px);
+    --mobile-orbit: clamp(103px, 32vw, 132px);
+    --orbit-badge-size: clamp(44px, 12vw, 50px);
+    width: calc(var(--mobile-orbit) * 2 + var(--orbit-badge-size));
+    height: calc(var(--mobile-orbit) * 2 + var(--orbit-badge-size));
   }
 
   .visaochon-circle {
     width: calc(var(--mobile-orbit) * 2);
     height: calc(var(--mobile-orbit) * 2);
+    border-color: #d7eaf5;
   }
 
   .visaochon-item {
-    width: 44px;
-    height: 44px;
-    margin: -22px 0 0 -22px;
+    width: var(--orbit-badge-size);
+    height: var(--orbit-badge-size);
+    margin: calc(var(--orbit-badge-size) / -2) 0 0 calc(var(--orbit-badge-size) / -2);
     transform: rotate(calc(var(--i) * -360deg / var(--total)))
       translateY(calc(-1 * var(--mobile-orbit)));
   }
 
+  .visaochon-icon {
+    border: 2px solid #fff;
+    background: linear-gradient(145deg, #168ac0, #075c9f);
+    box-shadow: 0 3px 9px rgb(7 92 159 / 18%);
+  }
+
+  .visaochon-icon .visao-icon {
+    width: 56%;
+    height: 56%;
+  }
+
   .visaochon-logo {
-    width: min(46vw, 184px);
-    height: min(46vw, 184px);
+    width: min(44vw, 172px);
+    height: min(44vw, 172px);
   }
 
   .ul-tabs-pro-detail {
@@ -2224,5 +2242,245 @@ img {
     bottom: calc(70px + env(safe-area-inset-bottom, 0px));
     width: 44px;
     height: 44px;
+  }
+}
+
+/* Desktop storefront layout */
+@media (min-width: 1024px) {
+  :root {
+    --desktop-ink: #102e46;
+    --desktop-muted: #486378;
+    --desktop-surface: #f0f7fa;
+    --desktop-line: #dce8ee;
+    --desktop-accent: #086b9f;
+    --desktop-radius: 16px;
+    --desktop-shadow: 0 12px 32px rgb(16 46 70 / 8%);
+  }
+
+  html {
+    scroll-padding-top: 92px;
+  }
+
+  body {
+    color: var(--desktop-ink);
+  }
+
+  body > main {
+    min-height: 56vh;
+  }
+
+  .center {
+    padding-inline: clamp(16px, 3vw, 34px);
+  }
+
+  :where(a, button, input, select, textarea):focus-visible {
+    outline: 3px solid #1686b7;
+    outline-offset: 4px;
+  }
+
+  #header {
+    background: var(--desktop-ink);
+  }
+
+  #menu {
+    border-bottom: 1px solid var(--desktop-line);
+    box-shadow: 0 5px 20px rgb(16 46 70 / 6%);
+    filter: none;
+  }
+
+  #menu::after {
+    content: none;
+  }
+
+  .logo img {
+    margin-top: 0;
+    width: 68px;
+    height: 68px;
+  }
+
+  #menu ul li a {
+    color: var(--desktop-ink);
+  }
+
+  #menu ul li a.active,
+  #menu ul li:hover > a {
+    color: var(--desktop-accent);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+  }
+
+  #menu ul li ul,
+  .search_box_hide {
+    border: 1px solid var(--desktop-line);
+    border-radius: 12px;
+    box-shadow: var(--desktop-shadow);
+  }
+
+  .slideshow,
+  #dkbaogia {
+    width: calc(100% - clamp(24px, 5vw, 80px));
+    max-width: 1440px;
+    border-radius: var(--desktop-radius);
+  }
+
+  .slideshow {
+    margin: clamp(12px, 2.6vw, 38px) auto 0;
+    background: var(--desktop-surface);
+    box-shadow: var(--desktop-shadow);
+  }
+
+  #producthot,
+  #sanpham,
+  #gioithieu,
+  #visaochon,
+  #khachhang,
+  #tintuc {
+    padding-block: clamp(48px, 6.5vw, 96px);
+  }
+
+  #producthot {
+    background: linear-gradient(180deg, #fff, var(--desktop-surface));
+  }
+
+  #visaochon,
+  #tintuc {
+    background: var(--desktop-surface);
+  }
+
+  #khachhang {
+    background: #fff;
+  }
+
+  .title-main {
+    margin-bottom: clamp(20px, 3vw, 40px);
+    text-align: start;
+  }
+
+  .title-main :is(h1, h2) {
+    color: var(--desktop-ink);
+    font-weight: 750;
+    font-size: clamp(24px, 3.6vw, 42px);
+    line-height: 1.17;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+
+  .title-main span {
+    color: var(--desktop-accent);
+  }
+
+  .name-cty {
+    margin-top: 24px;
+    font-size: clamp(48px, 13vw, 170px);
+    letter-spacing: -0.06em;
+    line-height: 1;
+    background: linear-gradient(#174a6560, #174a651c);
+    background-clip: text;
+  }
+
+  .title-sanphamcap1 {
+    border-radius: 12px;
+  }
+
+  .product-item,
+  .sanpham-item,
+  .news-card,
+  .tintuc-item,
+  .khachhang-item,
+  .right-pro-detail,
+  .pro-detail-container,
+  .contact-panel {
+    background: #fff;
+    border: 1px solid var(--desktop-line);
+    border-radius: var(--desktop-radius);
+    box-shadow: var(--desktop-shadow);
+  }
+
+  .sanpham-desc {
+    position: static;
+    padding: 16px;
+  }
+
+  .sanpham-desc::after {
+    content: none;
+  }
+
+  .sanpham-img img {
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background: var(--desktop-surface);
+  }
+
+  .product-name a,
+  .sanpham-desc .product-name a,
+  .news-name a,
+  .tintuc-name a {
+    color: var(--desktop-ink);
+    font-size: clamp(15px, 1.6vw, 18px);
+    text-transform: none;
+  }
+
+  .sanpham-desc .price-new,
+  .sanpham-item:hover .sanpham-desc .product-name a {
+    color: var(--desktop-accent);
+  }
+
+  .icon-sanpham {
+    background: var(--desktop-surface);
+    border-color: var(--desktop-line);
+    color: var(--desktop-accent);
+  }
+
+  .btn-gioithieu,
+  .btn-all-tintuc,
+  .btn-sanpham-all,
+  .xem-all {
+    border-radius: 8px;
+  }
+
+  .gioithieu-img .scale-img,
+  .left-pro-detail {
+    border-radius: var(--desktop-radius);
+  }
+
+  .gioithieu-img .scale-img {
+    box-shadow: var(--desktop-shadow);
+  }
+
+  .gioithieu-desc,
+  .news-desc,
+  .tintuc-desc {
+    color: var(--desktop-muted);
+  }
+
+  .breadCrumbs {
+    background: var(--desktop-surface);
+    border-bottom: 1px solid var(--desktop-line);
+  }
+
+  .right-pro-detail,
+  .pro-detail-container,
+  .contact-panel {
+    padding: clamp(16px, 3vw, 32px);
+  }
+
+  #dkbaogia {
+    margin: clamp(28px, 4vw, 56px) auto;
+    padding-block: clamp(40px, 7vw, 96px);
+    isolation: isolate;
+  }
+
+  #dkbaogia::after {
+    border-radius: inherit;
+    background-image:
+      linear-gradient(115deg, #102e46f5, #0b5477d6),
+      url("/sites/biogreen/assets/img/background-dk.webp");
+  }
+
+  #footer {
+    background: var(--desktop-ink);
+    mask-image: none;
+    -webkit-mask-image: none;
   }
 }

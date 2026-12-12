@@ -16,14 +16,14 @@ export default function LienHePage() {
       <Breadcrumbs items={[{ label: "Liên hệ" }]} />
       <div className="center w-clear pb-14">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <div>
+          <div className="contact-panel">
             <h1 className="text-xl font-bold uppercase mb-6 text-[#212529]">
               Gửi thắc mắc cho chúng tôi
             </h1>
             <ContactFormClient />
           </div>
 
-          <div>
+          <div className="contact-panel">
             <h2 className="text-xl font-bold uppercase mb-6 text-[#212529]">
               Thông tin về {siteData.company.fullName}
             </h2>
