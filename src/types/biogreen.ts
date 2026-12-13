@@ -104,7 +104,7 @@ export interface BioGreenSiteData {
       orbitIcons: WhyChooseIconItem[];
     };
     testimonials: TestimonialItem[];
-    news: ArticleSummary[];
+    news: (ArticleSummary & Pick<ArticleDetail, "date">)[];
   };
   categories: Record<string, CategoryInfo>;
   allProductOrder: string[];

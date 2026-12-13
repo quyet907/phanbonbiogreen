@@ -169,10 +169,31 @@ export default async function DynamicSlugPage({
               <span>{article.date}</span>
             </div>
           )}
+          {article.section === "tin-tuc" && (
+            <img
+              src={article.thumb}
+              alt=""
+              width={624}
+              height={416}
+              className="mb-6 w-full max-w-3xl rounded-xl"
+            />
+          )}
           <div
-            className="content w-clear"
+            className={article.section === "tin-tuc" ? "content w-clear agriculture-article" : "content w-clear"}
             dangerouslySetInnerHTML={{ __html: article.contentHtml }}
           />
+          {article.section === "tin-tuc" && (
+            <section id="lien-he-asanzo" className="article-contact content mt-8 rounded-xl border border-sky-100 bg-sky-50 p-5">
+              <h2 className="!mt-0">Thông tin liên hệ ASANZO</h2>
+              <p><strong>{siteData.company.fullName}</strong></p>
+              <ul>
+                <li>Hotline: <a href={`tel:${siteData.company.hotlineTel}`}>{siteData.company.hotline}</a></li>
+                <li>Email: <a href={`mailto:${siteData.company.email}`}>{siteData.company.email}</a></li>
+                <li>Trụ sở: {siteData.company.address}</li>
+                <li>Văn phòng đại diện: {siteData.company.repOffice}</li>
+              </ul>
+            </section>
+          )}
           {otherArticles.length > 0 && (
             <div className="mt-10 pt-6 border-t border-gray-200">
               <h2 className="text-lg font-bold text-[#075c9f] mb-3 uppercase">

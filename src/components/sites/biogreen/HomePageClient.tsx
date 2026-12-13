@@ -284,8 +284,14 @@ export function HomePageClient() {
           >
             {home.testimonials.map((t) => (
               <SwiperSlide key={t.name} className="!h-auto">
-                <div className="khachhang-item">
-                  <div className="khachhang-namecty">ASANZO</div>
+                <article className="khachhang-item">
+                  <header className="khachhang-box-name">
+                    <img src={t.avatar} alt="" width={56} height={56} />
+                    <div className="khachhang-name">
+                      <h3>{t.name}</h3>
+                      <span>{t.location}</span>
+                    </div>
+                  </header>
                   <div className="khachhang-content">
                     <img
                       src="/sites/biogreen/assets/img/sao.svg"
@@ -293,21 +299,9 @@ export function HomePageClient() {
                       width={110}
                       height={20}
                     />
-                    <div className="khachhang-desc">{t.quote}</div>
-                    <div className="khachhang-box-name">
-                      <img
-                        src={t.avatar}
-                        alt={t.name}
-                        width={64}
-                        height={64}
-                      />
-                      <div className="khachhang-name">
-                        <h3>{t.name}</h3>
-                        <span>{t.location}</span>
-                      </div>
-                    </div>
+                    <blockquote className="khachhang-desc">{t.quote}</blockquote>
                   </div>
-                </div>
+                </article>
               </SwiperSlide>
             ))}
           </Swiper>
@@ -348,6 +342,7 @@ export function HomePageClient() {
                       </Link>
                     </div>
                     <div className="tintuc-content">
+                      <p className="news-time">{post.date}</p>
                       <h3 className="tintuc-name">
                         <Link
                           className="text-split text-split-2"
