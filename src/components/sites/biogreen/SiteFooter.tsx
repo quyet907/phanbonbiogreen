@@ -28,7 +28,7 @@ export function SiteFooter() {
           <ul className="footer-mxh">
             <li>
               <a
-                href={siteData.company.facebookUrl}
+                href={siteData.company.fanpageUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook"
@@ -40,7 +40,12 @@ export function SiteFooter() {
               </a>
             </li>
             <li>
-              <a href="#footer" aria-label="Tiktok">
+              <a
+                href="https://www.tiktok.com/@asz2309_"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="TikTok"
+              >
                 <img
                   src="/sites/biogreen/thumbs/46x46x1/upload/photo/mxh-tt-4683.png"
                   alt="Tiktok"
@@ -48,7 +53,7 @@ export function SiteFooter() {
               </a>
             </li>
             <li>
-              <a href="#footer" aria-label="Youtube">
+              <a href={siteData.company.fanpageUrl} target="_blank" rel="noopener noreferrer" aria-label="Mở Facebook">
                 <img
                   src="/sites/biogreen/thumbs/46x46x1/upload/photo/mxh-ytb-5582.png"
                   alt="Youtube"
@@ -56,7 +61,7 @@ export function SiteFooter() {
               </a>
             </li>
             <li>
-              <a href="#footer" aria-label="Instagram">
+              <a href={siteData.company.fanpageUrl} target="_blank" rel="noopener noreferrer" aria-label="Mở Facebook">
                 <img
                   src="/sites/biogreen/thumbs/46x46x1/upload/photo/mxh-ig-8562.png"
                   alt="Instagram"

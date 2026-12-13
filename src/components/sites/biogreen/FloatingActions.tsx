@@ -54,7 +54,7 @@ export function FloatingActions() {
         </a>
 
         <a
-          href={siteData.company.facebookUrl}
+          href="https://m.me/pham.pham.290297"
           target="_blank"
           rel="noopener noreferrer"
           className="js-facebook-messenger-box"
