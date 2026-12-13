@@ -17,14 +17,14 @@ export function ContactForm() {
     const body = encodeURIComponent(
       `Họ tên: ${name}\nĐiện thoại: ${phone}\nEmail: ${email}\n\n${message}`,
     );
-    window.location.href = `mailto:${site.email}?subject=${encodeURIComponent("Liên hệ từ website Bio Green")}&body=${body}`;
+    window.location.href = `mailto:${site.email}?subject=${encodeURIComponent("Liên hệ từ website ASANZO")}&body=${body}`;
     setSent(true);
   }
 
   if (sent) {
     return (
       <p className="mt-6 rounded-2xl bg-[#f7fbf8] p-6 text-sm text-brand">
-        Cảm ơn bạn đã liên hệ. Email soạn sẵn đã mở — hãy gửi để đội ngũ Bio Green nhận được.
+        Cảm ơn bạn đã liên hệ. Email soạn sẵn đã mở — hãy gửi để đội ngũ ASANZO nhận được.
       </p>
     );
   }

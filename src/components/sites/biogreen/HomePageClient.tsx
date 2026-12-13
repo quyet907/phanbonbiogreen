@@ -21,7 +21,7 @@ export function HomePageClient() {
             {idx === 0 && (
               <source
                 media="(max-width: 639px)"
-                srcSet="/sites/biogreen/assets/img/banner-mobile.webp"
+                srcSet="/sites/biogreen/assets/img/banner-asanzo-mobile.webp"
                 width={960}
                 height={720}
               />
@@ -116,9 +116,9 @@ export function HomePageClient() {
             <Link href="/gioi-thieu" className="scale-img">
               <img
                 src={home.about.image}
-                alt={company.shortName}
-                width={793}
-                height={705}
+                alt="Logo Asanzo và dòng chữ Đồng hành cùng nhà nông Việt"
+                width={1672}
+                height={941}
               />
             </Link>
           </div>
@@ -162,12 +162,12 @@ export function HomePageClient() {
         </div>
       </section>
 
-      {/* Vì sao chọn Bio Green */}
+      {/* Vì sao chọn ASANZO */}
       <section id="visaochon">
         <div className="center">
           <div className="title-main title-visaochon">
             <h2>
-              Vì sao chọn <span>Bio Green</span>
+              Vì sao chọn <span>ASANZO</span>
             </h2>
           </div>
 
@@ -236,17 +236,17 @@ export function HomePageClient() {
         </div>
       </section>
 
-      {/* Khách hàng nói gì về Bio Green */}
+      {/* Khách hàng nói gì về ASANZO */}
       <section id="khachhang">
         <div className="center">
           <div className="khachhang-top">
             <div className="title-main title-khachhang">
               <h2>
-                Khách hàng nói gì về <span>Bio Green</span>
+                Khách hàng nói gì về <span>ASANZO</span>
               </h2>
               <p>
                 Khám phá những trải nghiệm thực tế và đánh giá chân thành từ
-                khách hàng đã tin tưởng Bio Green
+                khách hàng đã tin tưởng ASANZO
               </p>
             </div>
             <div className="khachhang-button">
@@ -285,7 +285,7 @@ export function HomePageClient() {
             {home.testimonials.map((t) => (
               <SwiperSlide key={t.name} className="!h-auto">
                 <div className="khachhang-item">
-                  <div className="khachhang-namecty">Bio Green</div>
+                  <div className="khachhang-namecty">ASANZO</div>
                   <div className="khachhang-content">
                     <img
                       src="/sites/biogreen/assets/img/sao.svg"

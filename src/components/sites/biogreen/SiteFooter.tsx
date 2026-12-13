@@ -111,8 +111,8 @@ export function SiteFooter() {
               >
                 <div className="flex items-center gap-3">
                   <img
-                    src="/sites/biogreen/thumbs/114x117x1/upload/photo/logo-biogreen-photoroom-2495.png.webp"
-                    alt="Bio Green Fanpage"
+                    src="/sites/biogreen/assets/img/logo-asanzo.webp"
+                    alt="ASANZO Fanpage"
                     width={48}
                     height={48}
                     loading="lazy"
@@ -120,7 +120,7 @@ export function SiteFooter() {
                   />
                   <div>
                     <div className="font-bold text-sm leading-snug text-white">
-                      Phân Bón Bio Green
+                      Phân Bón ASANZO
                     </div>
                     <div className="text-xs text-white mt-0.5">
                       Theo dõi trang trên Facebook →

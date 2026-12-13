@@ -247,7 +247,7 @@ export function SiteHeader() {
           <div className="relative z-10 w-[82%] max-w-[320px] bg-white h-full flex flex-col shadow-2xl">
             <div className="flex items-center justify-between px-4 py-3 border-b border-gray-100">
               <span className="font-bold text-[#075c9f] text-base">
-                PHÂN BÓN BIO GREEN
+                PHÂN BÓN ASANZO
               </span>
               <button
                 type="button"

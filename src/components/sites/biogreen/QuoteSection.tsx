@@ -1,25 +1,6 @@
-"use client";
-
-import { useState, type FormEvent } from "react";
 import { siteData } from "@/lib/biogreen";
 
 export function QuoteSection() {
-  const [name, setName] = useState("");
-  const [phone, setPhone] = useState("");
-  const [email, setEmail] = useState("");
-  const [note, setNote] = useState("");
-  const [submitted, setSubmitted] = useState(false);
-
-  const handleSubmit = (e: FormEvent) => {
-    e.preventDefault();
-    if (!name.trim() || !phone.trim() || !email.trim()) return;
-    setSubmitted(true);
-    setName("");
-    setPhone("");
-    setEmail("");
-    setNote("");
-  };
-
   return (
     <section id="dkbaogia">
       <div className="center dkbaogia-wrap">
@@ -67,24 +48,30 @@ export function QuoteSection() {
             <h2>Đăng ký nhận báo giá</h2>
           </div>
 
-          <form className="space-y-3" onSubmit={handleSubmit}>
+          <form
+            className="space-y-3"
+            action={`https://formsubmit.co/${siteData.company.email}`}
+            method="POST"
+          >
+            <input type="hidden" name="_subject" value="Yêu cầu báo giá từ website ASANZO" />
+            <input type="hidden" name="_template" value="table" />
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div className="input-contact">
                 <input
                   type="text"
-                  value={name}
-                  onChange={(e) => setName(e.target.value)}
+                  name="name"
+                  autoComplete="name"
+                  aria-label="Họ và tên"
                   placeholder="Họ và Tên"
                   required
                 />
               </div>
               <div className="input-contact">
                 <input
-                  type="text"
-                  value={phone}
-                  onChange={(e) =>
-                    setPhone(e.target.value.replace(/[^0-9]/g, ""))
-                  }
+                  type="tel"
+                  name="phone"
+                  autoComplete="tel"
+                  aria-label="Số điện thoại"
                   placeholder="Số điện thoại"
                   required
                 />
@@ -93,16 +80,17 @@ export function QuoteSection() {
             <div className="input-contact">
               <input
                 type="email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
+                name="email"
+                autoComplete="email"
+                aria-label="Email"
                 placeholder="Email"
                 required
               />
             </div>
             <div className="input-contact">
               <textarea
-                value={note}
-                onChange={(e) => setNote(e.target.value)}
+                name="message"
+                aria-label="Ghi chú"
                 placeholder="Ghi chú"
               />
             </div>
@@ -111,16 +99,11 @@ export function QuoteSection() {
                 <span>Gửi ngay</span>
                 <img
                   src="/sites/biogreen/assets/img/icon-gui.svg"
-                  alt="Gửi ngay"
+                  alt=""
                   width={16}
                   height={16}
                 />
               </button>
-              {submitted && (
-                <span className="text-sm font-medium text-white bg-white/20 px-3 py-1.5 rounded-lg">
-                  Đã ghi nhận yêu cầu! Chúng tôi sẽ liên hệ lại sớm nhất.
-                </span>
-              )}
             </div>
           </form>
         </div>

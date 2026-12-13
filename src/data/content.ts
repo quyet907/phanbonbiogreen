@@ -132,14 +132,14 @@ export const testimonials = [
     place: "Đắk Lắk",
     image: "/sites/phanbonbiogreen/photos/profile-nghe-thuat-min-9377.jpg.webp",
     quote:
-      "Sản phẩm của Bio Green đa dạng, dễ lựa chọn và được tư vấn khá kỹ. Đội ngũ hỗ trợ nhiệt tình, giao hàng nhanh. Tôi sẽ tiếp tục sử dụng và đồng hành cùng Bio Green trong thời gian tới",
+      "Sản phẩm của ASANZO đa dạng, dễ lựa chọn và được tư vấn khá kỹ. Đội ngũ hỗ trợ nhiệt tình, giao hàng nhanh. Tôi sẽ tiếp tục sử dụng và đồng hành cùng ASANZO trong thời gian tới",
   },
   {
     name: "Chị Hương",
     place: "Tiền Giang",
     image: "/sites/phanbonbiogreen/photos/chup-hinh-chan-dung-dep-1-9659.jpg.webp",
     quote:
-      "Tôi khá hài lòng với sản phẩm và cách làm việc của Bio Green. Nhân viên tư vấn nhiệt tình, hỗ trợ nhanh chóng và giải đáp rõ ràng các vấn đề liên quan đến sản phẩm và hướng dẫn sử dụng rất chi tiết",
+      "Tôi khá hài lòng với sản phẩm và cách làm việc của ASANZO. Nhân viên tư vấn nhiệt tình, hỗ trợ nhanh chóng và giải đáp rõ ràng các vấn đề liên quan đến sản phẩm và hướng dẫn sử dụng rất chi tiết",
   },
   {
     name: "Anh Thành",
@@ -147,14 +147,14 @@ export const testimonials = [
     image:
       "/sites/phanbonbiogreen/photos/van-dung-khui-anh-con-trai-thoi-chua-noi-tieng-dien-mao-chai-long-vu-ra-sao-ma-tung-tu-ti-19n-1-1726738215-9-width780height975-7881.jpg.webp",
     quote:
-      "Bio Green làm việc chuyên nghiệp, sản phẩm đa dạng và phù hợp với nhu cầu chăm sóc cây trồng. Tôi đánh giá cao sự tận tâm của đội ngũ và sẽ giới thiệu Bio Green đến những người quen trong ngành",
+      "ASANZO làm việc chuyên nghiệp, sản phẩm đa dạng và phù hợp với nhu cầu chăm sóc cây trồng. Tôi đánh giá cao sự tận tâm của đội ngũ và sẽ giới thiệu ASANZO đến những người quen trong ngành",
   },
   {
     name: "Anh Dũng",
     place: "Bến Tre",
     image: "/sites/phanbonbiogreen/photos/gia-chup-hinh-chan-dung-ca-nhan-tp-hcm-01-1595.jpg.webp",
     quote:
-      "Đã sử dụng một số sản phẩm của Bio Green và cảm thấy khá yên tâm về chất lượng. Nhân viên tư vấn nhiệt tình, hỗ trợ chu đáo. Mong công ty tiếp tục phát triển thêm nhiều sản phẩm tốt cho nhà nông",
+      "Đã sử dụng một số sản phẩm của ASANZO và cảm thấy khá yên tâm về chất lượng. Nhân viên tư vấn nhiệt tình, hỗ trợ chu đáo. Mong công ty tiếp tục phát triển thêm nhiều sản phẩm tốt cho nhà nông",
   },
 ];
 

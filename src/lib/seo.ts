@@ -5,9 +5,9 @@ export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://biogreen.dpdns.org"
 ).replace(/\/$/, "");
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
-export const BRAND = "Phân bón Bio Green";
+export const BRAND = "Phân bón ASANZO";
 export const DEFAULT_OG_IMAGE =
-  "/sites/biogreen/upload/photo/site-icon.png";
+  "/sites/biogreen/assets/img/logo-asanzo.webp";
 export const DEFAULT_DESCRIPTION = `${siteData.company.brand}: phân bón NPK, phân bón lá, trung vi lượng. ${siteData.company.slogan}. Hotline ${siteData.company.hotline}.`;
 
 export const abs = (path: string) => new URL(path, `${SITE_URL}/`).toString();
