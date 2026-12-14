@@ -151,14 +151,7 @@ export function SiteFooter() {
         <div className="center">
           <div className="copyright">
             © 2026{" "}
-            <span>{siteData.company.fullName}</span>. Design by{" "}
-            <a
-              href="https://vinasoftware.com.vn/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Vina Software (VNS)
-            </a>
+            <span>{siteData.company.fullName}</span>
           </div>
         </div>
       </div>

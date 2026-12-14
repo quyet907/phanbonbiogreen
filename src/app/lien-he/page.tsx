@@ -6,7 +6,7 @@ import { siteData } from "@/lib/biogreen";
 
 export const metadata: Metadata = pageMeta({
   title: "Liên hệ",
-  description: `Liên hệ {siteData.company.brand}: {siteData.company.address}. Hotline {siteData.company.hotline}, email {siteData.company.email}.`,
+  description: `Liên hệ ${siteData.company.brand}: ${siteData.company.address}. Hotline ${siteData.company.hotline}, email ${siteData.company.email}.`,
   path: "/lien-he",
 });
 
@@ -27,22 +27,13 @@ export default function LienHePage() {
             <h2 className="text-xl font-bold uppercase mb-6 text-[#212529]">
               Thông tin về {siteData.company.fullName}
             </h2>
-            {siteData.contact.infoHtml ? (
-              <div
-                className="content text-sm text-gray-700"
-                dangerouslySetInnerHTML={{ __html: siteData.contact.infoHtml }}
-              />
-            ) : (
-              <div className="space-y-3 text-sm text-gray-700">
-                <p>Địa chỉ: {siteData.company.footerAddress}</p>
-                <p>
-                  Địa chỉ văn phòng đại diện: {siteData.company.repOffice}
-                </p>
-                <p>Hotline: {siteData.company.hotline}</p>
-                <p>Email: {siteData.company.email}</p>
-                <p>Website: {siteData.company.website}</p>
-              </div>
-            )}
+            <div className="content text-sm text-gray-700">
+              <p>Địa chỉ: {siteData.company.footerAddress}</p>
+              <p>Địa chỉ văn phòng đại diện: {siteData.company.repOffice}</p>
+              <p>Hotline: {siteData.company.hotline}</p>
+              <p>Email: {siteData.company.email}</p>
+              <p>Website: {siteData.company.website}</p>
+            </div>
           </div>
         </div>
       </div>

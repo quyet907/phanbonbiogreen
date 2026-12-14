@@ -169,7 +169,7 @@ export default async function DynamicSlugPage({
               <span>{article.date}</span>
             </div>
           )}
-          {article.section === "tin-tuc" && (
+          {article.thumb && (
             <img
               src={article.thumb}
               alt=""
