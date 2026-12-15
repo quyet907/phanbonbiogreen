@@ -64,7 +64,7 @@ export function ProductGridClient({
 
       <div className="sanpham-wrap">
         {visible.map((product) => (
-          <ProductCard key={product.slug} product={product} variant="overlay" />
+          <ProductCard key={product.slug} product={product} variant="showcase" />
         ))}
       </div>
 

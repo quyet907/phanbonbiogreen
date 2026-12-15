@@ -2062,6 +2062,17 @@ img {
     white-space: nowrap;
   }
 
+  #producthot {
+    background-image:
+      linear-gradient(180deg, #102e46e8 0 64px, #083d749c 110px, #05649a24 100%),
+      url("/sites/biogreen/assets/img/background-sp.webp");
+  }
+
+  #producthot .title-producthot h2,
+  #producthot .title-producthot h2 span {
+    color: #fff;
+  }
+
   .title-sanphamcap1 {
     gap: 8px;
   }
@@ -2493,5 +2504,293 @@ img {
     background: var(--desktop-ink);
     mask-image: none;
     -webkit-mask-image: none;
+  }
+}
+
+/* Mobile storefront */
+.mobile-categories,
+.mobile-featured-icon,
+.mobile-product-action-icon {
+  display: none;
+}
+
+@media (max-width: 639px) {
+  html {
+    scroll-padding-top: 72px;
+  }
+
+  .slideshow {
+    width: calc(100% - 16px);
+    margin: 8px auto;
+    border: 0;
+    border-radius: 10px;
+  }
+
+  .mobile-categories {
+    display: block;
+    padding: 18px 10px 20px;
+    background: linear-gradient(#ddf0fd, #f8fcff);
+    color: #092f59;
+  }
+
+  .mobile-categories h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 12px;
+    font: 800 clamp(15px, 4.1vw, 22px) / 1.2 var(--font-montserrat), sans-serif;
+    text-transform: uppercase;
+  }
+
+  .mobile-categories h2 svg {
+    color: #318a37;
+  }
+
+  .mobile-categories ul {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 5px;
+    margin: 0;
+  }
+
+  .mobile-categories a {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    padding: 9px 3px;
+    border-radius: 13px;
+    background: linear-gradient(145deg, #eaf7ff, #cce9fb);
+    text-align: center;
+    line-height: 1.25;
+  }
+
+  .mobile-categories li:nth-child(even) a {
+    background: linear-gradient(145deg, #effbf0, #d8f1da);
+  }
+
+  .mobile-categories a svg {
+    color: #086ab1;
+  }
+
+  .mobile-categories li:nth-child(even) svg {
+    color: #257838;
+  }
+
+  .mobile-categories strong {
+    font-size: clamp(10px, 2.7vw, 14px);
+    text-transform: uppercase;
+  }
+
+  .mobile-categories a span {
+    font-size: clamp(9px, 2.45vw, 12px);
+  }
+
+  #producthot {
+    padding-block: 18px 12px;
+    border-radius: 18px 18px 0 0;
+    background: linear-gradient(180deg, #06396d, #0b5591 15%, #cce9fa 65%, #eff8fd);
+  }
+
+  #producthot > .center {
+    padding-inline: 10px;
+  }
+
+  .title-producthot {
+    margin-bottom: 14px;
+  }
+
+  .title-producthot h2 {
+    font-size: clamp(12px, 3.7vw, 22px);
+  }
+
+  .mobile-featured-icon {
+    display: inline-block;
+    width: clamp(13px, 4vw, 19px);
+    margin-right: 4px;
+    color: #ffd257;
+    vertical-align: -.25em;
+  }
+
+  #producthot .swiper-slide {
+    height: auto;
+  }
+
+  #producthot .product-item {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    padding: 3px;
+    border-radius: 14px;
+    box-shadow: 0 6px 14px rgb(13 56 93 / 15%);
+  }
+
+  #producthot .product-img {
+    overflow: hidden;
+    border-radius: 10px;
+  }
+
+  #producthot .product-desc {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 7px 4px 4px;
+  }
+
+  #producthot .product-name a {
+    font-size: clamp(12px, 3.35vw, 16px);
+  }
+
+  #producthot .price-box {
+    margin-block: 4px 6px;
+  }
+
+  #producthot .price-new {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 20px;
+    background: #e4f6e7;
+    color: #206330;
+    font-size: 11px;
+    line-height: 1.45;
+  }
+
+  #producthot .btn-producthot {
+    gap: 5px;
+    margin-top: auto;
+  }
+
+  #producthot .btn-producthot a {
+    display: flex;
+    min-height: 34px;
+    min-width: 0;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 4px 1px;
+    border-radius: 24px;
+    background: linear-gradient(155deg, #079add, #03448c 75%);
+    box-shadow: 0 3px 6px rgb(5 89 154 / 20%);
+    color: white;
+    font-size: clamp(9px, 2.65vw, 13px);
+    white-space: nowrap;
+  }
+
+  #producthot .btn-producthot .xem-all {
+    background: #f8fcff;
+    color: #07376b !important;
+  }
+
+  .mobile-product-action-icon {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 10px;
+  }
+
+  #producthot .name-cty {
+    margin-top: 8px;
+    background-image: linear-gradient(#0b559145, #0b559115);
+  }
+}
+
+/* Product catalogue cards */
+.product-showcase {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  padding: 5px;
+  border: 2px solid #d5efff;
+  border-radius: 20px;
+  background: linear-gradient(155deg, #fff 42%, #e7f5ff);
+  box-shadow: 0 7px 18px rgb(8 62 108 / 16%);
+}
+
+.product-showcase .product-img {
+  overflow: hidden;
+  border: 2px solid #d6f3ff;
+  border-radius: 14px;
+  background: #082759;
+  box-shadow: 0 3px 8px #1d9fe255;
+}
+
+.product-showcase .product-img img {
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: #082759;
+}
+
+.product-showcase .product-desc {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 12px 8px 8px;
+}
+
+.product-showcase .product-name a {
+  min-height: 2.7em;
+  color: #103450;
+  font-size: clamp(15px, 1.35vw, 19px);
+  line-height: 1.35;
+  text-transform: none;
+  overflow-wrap: anywhere;
+  -webkit-line-clamp: 2;
+}
+
+.product-showcase .price-box {
+  margin-block: 6px 10px;
+}
+
+.product-showcase .price-new {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 20px;
+  background: #dcf5e3;
+  color: #17642a;
+  font-size: 12px;
+}
+
+.product-showcase .btn-producthot {
+  gap: 6px;
+  margin-top: auto;
+}
+
+.product-showcase .btn-producthot a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 36px;
+  min-width: 0;
+  padding: 4px 6px;
+  border: 1px solid #0875c2;
+  border-radius: 24px;
+  background: linear-gradient(155deg, #079add, #03448c 75%);
+  box-shadow: 0 3px 6px rgb(5 89 154 / 20%);
+  color: #fff;
+  font-size: clamp(11px, 1.05vw, 14px);
+  line-height: 1.2;
+}
+
+.product-showcase .btn-producthot .xem-all {
+  background: #f8fcff;
+  color: #07376b !important;
+}
+
+.product-showcase .mobile-product-action-icon {
+  display: inline-block;
+  flex: none;
+}
+
+@media (max-width: 639px) {
+  #producthot .product-item {
+    border-color: #d5efff;
+    background: linear-gradient(155deg, #fff 42%, #e7f5ff);
+  }
+
+  #producthot .product-img {
+    border: 2px solid #d6f3ff;
+    box-shadow: 0 3px 8px #1d9fe255;
   }
 }

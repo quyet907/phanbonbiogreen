@@ -158,8 +158,7 @@ export function ProductDetailClient({
                 ) : (
                   <p className="text-gray-500">
                     Thông tin thành phần và hướng dẫn bảo quản được in đầy đủ
-                    trên bao bì sản phẩm hoặc liên hệ kỹ sư nông nghiệp Bio
-                    Green để được hỗ trợ.
+                    trên bao bì sản phẩm. Liên hệ ASANZO để được hỗ trợ.
                   </p>
                 )}
               </div>

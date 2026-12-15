@@ -18,7 +18,7 @@ const LEFT_LINKS: NavLink[] = [
       { href: "/phan-npk", label: "Phân NPK" },
       { href: "/phanhuu-co", label: "Phân Hữu Cơ" },
       { href: "/phan-vi-luong", label: "Phân Trung Vi Lượng" },
-      { href: "/phan-sinh-hoc", label: "Phân Sinh học" },
+      { href: "/phan-sinh-hoc", label: "Phân Vi sinh" },
     ],
   },
   { href: "/dich-vu", label: "Dịch vụ" },
@@ -231,7 +231,7 @@ export function SiteHeader() {
               onChange={(e) => setKeyword(e.target.value)}
             />
             <button type="submit" aria-label="Tìm kiếm">
-              <Search size={19} />
+              <Search size={19} aria-hidden="true" />
             </button>
           </form>
         </div>

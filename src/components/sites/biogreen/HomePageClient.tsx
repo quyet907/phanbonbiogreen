@@ -2,12 +2,19 @@
 
 import Link from "next/link";
 import type { CSSProperties } from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, Crown, Droplet, FlaskConical, Leaf, Sprout, Wheat } from "lucide-react";
 import { Autoplay, Navigation } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { siteData } from "@/lib/biogreen";
 import { ProductCard } from "./ProductCard";
 import { QuoteSection } from "./QuoteSection";
+
+const mobileCategories = {
+  "phan-npk": { icon: Wheat, description: "Dinh dưỡng cân đối" },
+  "phanhuu-co": { icon: Sprout, description: "Cải tạo đất" },
+  "phan-vi-luong": { icon: Droplet, description: "Bổ sung vi lượng" },
+  "phan-sinh-hoc": { icon: FlaskConical, description: "Cân bằng hệ sinh thái đất" },
+};
 
 export function HomePageClient() {
   const { home, company } = siteData;
@@ -16,19 +23,40 @@ export function HomePageClient() {
     <>
       {/* Hero Banner */}
       <section className="slideshow">
-        {home.slides.map((slide, idx) => (
+        {home.slides.map((slide, index) => (
           <picture key={slide.src}>
-            {idx === 0 && (
+            {index === 0 && (
               <source
                 media="(max-width: 639px)"
-                srcSet="/sites/biogreen/assets/img/banner-asanzo-mobile.webp"
-                width={960}
-                height={720}
+                srcSet="/sites/biogreen/assets/img/banner-asanzo-mobile-square.webp"
+                width={375}
+                height={375}
               />
             )}
-            <img src={slide.src} alt={slide.alt} width={1920} height={790} />
+            <img src={slide.src} alt={slide.alt} width={1448} height={715} />
           </picture>
         ))}
+      </section>
+
+      <section className="mobile-categories" aria-labelledby="mobile-categories-title">
+        <h2 id="mobile-categories-title">
+          <Leaf size={18} aria-hidden="true" /> Danh mục sản phẩm <Leaf size={18} aria-hidden="true" />
+        </h2>
+        <ul>
+          {home.categories.map((category) => {
+            const details = mobileCategories[category.slug as keyof typeof mobileCategories];
+            const Icon = details?.icon ?? Leaf;
+            return (
+              <li key={category.slug}>
+                <Link href={`/${category.slug}`}>
+                  <Icon size={28} aria-hidden="true" />
+                  <strong>{category.title}</strong>
+                  {details && <span>{details.description}</span>}
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
       </section>
 
       {/* Sản phẩm nổi bật */}
@@ -36,6 +64,7 @@ export function HomePageClient() {
         <div className="center">
           <div className="title-main title-producthot">
             <h2>
+              <Crown className="mobile-featured-icon" size={20} aria-hidden="true" />
               SẢN PHẨM NỔI BẬT CỦA <span>ASANZO</span>
             </h2>
           </div>

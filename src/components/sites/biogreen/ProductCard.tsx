@@ -1,17 +1,17 @@
 import Link from "next/link";
-import { ChevronRight } from "lucide-react";
+import { ChevronRight, Phone } from "lucide-react";
 import type { ProductSummary } from "@/types/biogreen";
 import { siteData } from "@/lib/biogreen";
 
 interface ProductCardProps {
   product: ProductSummary;
-  variant?: "hot" | "overlay";
+  variant?: "hot" | "overlay" | "showcase";
 }
 
 export function ProductCard({ product, variant = "overlay" }: ProductCardProps) {
-  if (variant === "hot") {
+  if (variant !== "overlay") {
     return (
-      <div className="product-item">
+      <div className={variant === "showcase" ? "product-item product-showcase" : "product-item"}>
         <div className="product-img">
           <Link href={`/${product.slug}`} className="scale-img">
             <img src={product.thumb} alt={product.name} loading="lazy" />
@@ -33,12 +33,14 @@ export function ProductCard({ product, variant = "overlay" }: ProductCardProps) 
           <div className="btn-producthot">
             <Link href={`/${product.slug}`} className="xem-all">
               Xem chi tiết
+              <ChevronRight className="mobile-product-action-icon" size={14} aria-hidden="true" />
             </Link>
             <a
               href={siteData.company.zaloUrl}
               target="_blank"
               rel="noopener noreferrer"
             >
+              <Phone className="mobile-product-action-icon" size={13} aria-hidden="true" />
               Liên hệ
             </a>
           </div>
