@@ -2,7 +2,7 @@
 
 Website giới thiệu và bán sản phẩm phân bón của Công ty TNHH TM SX XNK Nông nghiệp Bio Green.
 
-Live: https://biogreen.dpdns.org
+Live: https://asanzo.dpdns.org
 
 ## Công nghệ
 

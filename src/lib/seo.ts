@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { siteData } from "@/lib/biogreen";
 
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://biogreen.dpdns.org"
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://asanzo.dpdns.org"
 ).replace(/\/$/, "");
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 export const BRAND = "Phân bón ASANZO";
