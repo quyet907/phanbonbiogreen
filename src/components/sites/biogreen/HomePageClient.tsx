@@ -28,9 +28,13 @@ export function HomePageClient() {
             {index === 0 && (
               <source
                 media="(max-width: 639px)"
-                srcSet="/sites/biogreen/assets/img/banner-asanzo-mobile-square.webp"
-                width={375}
-                height={375}
+                srcSet="/sites/biogreen/assets/img/banner-asanzo-mobile-480.webp 480w,
+                  /sites/biogreen/assets/img/banner-asanzo-mobile-960.webp 960w,
+                  /sites/biogreen/assets/img/banner-asanzo-mobile-1440.webp 1440w,
+                  /sites/biogreen/assets/img/banner-asanzo-mobile-1920.webp 1920w"
+                sizes="calc(100vw - 16px)"
+                width={480}
+                height={480}
               />
             )}
             <img src={slide.src} alt={slide.alt} width={1448} height={715} />
