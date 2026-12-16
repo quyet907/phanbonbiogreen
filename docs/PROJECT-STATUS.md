@@ -1,9 +1,9 @@
-# Project status and handover (Bio Green site)
+# Project status and handover (ASANZO site, formerly Bio Green)
 
 Last updated: 2026-12-16. Read this before changing anything about build, deploy or domain.
 
 ## What this is
-A clone of the Bio Green fertilizer company website (source: http://phanbonbiogreen.com), built on the
+A fertilizer company website, now branded ASANZO. It started as a clone of the Bio Green site (source: http://phanbonbiogreen.com), built on the
 `ai-website-cloner-template` (Next.js 16 App Router, React 19, Tailwind v4, shadcn/ui, Swiper).
 It is a static export (`output: "export"` in `next.config.ts`), no server code. It is a demo/dev site, not used to sell.
 
@@ -41,7 +41,7 @@ It is a static export (`output: "export"` in `next.config.ts`), no server code. 
 - Account verification at DigitalPlat was done through GitHub `quyet907`. The Orca browser may be signed into a different GitHub account (`quyetukpc`), so check which one before authorizing anything.
 
 ## SEO and analytics (added 2026-12-10)
-- Helpers in `src/lib/seo.ts` (`pageMeta`, `SITE_URL`, `GA_ID`). Every page sets title (template `%s | Phân bón Bio Green`), description, canonical and Open Graph through `pageMeta`. Add new pages the same way.
+- Helpers in `src/lib/seo.ts` (`pageMeta`, `SITE_URL`, `GA_ID`). Every page sets title (template `%s | Phân bón ASANZO`), description, canonical and Open Graph through `pageMeta`. Add new pages the same way.
 - `src/app/sitemap.ts` and `src/app/robots.ts` are `force-static` (required by `output: "export"`). `/tim-kiem` is `noindex` and disallowed.
 - JSON-LD: Organization (layout), Product (product pages), Article (news/service pages) via `JsonLd` component.
 - Google Analytics 4 renders only when `NEXT_PUBLIC_GA_ID` is set at build time. It is set in `.env.production` (committed, public ID): `G-1HTYFRNZPF`. GA account "Bio Green", property `biogreen.dpdns.org` (property id 569052401), web stream "Bio Green Website", created 2026-12-10 under the Google login of the Aletech Chrome profile. Data can take up to 48 h to show.

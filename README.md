@@ -1,6 +1,8 @@
-# Phân bón Bio Green
+# Phân bón ASANZO
 
-Website giới thiệu và bán sản phẩm phân bón của Công ty TNHH TM SX XNK Nông nghiệp Bio Green.
+Website giới thiệu và bán sản phẩm phân bón của Công ty TNHH Khoa học Kỹ thuật ASANZO.
+
+Dự án gốc là bản sao website Bio Green, nay đã đổi thương hiệu sang ASANZO. Tên repo và nhiều thư mục (`biogreen`, `phanbonbiogreen`) là tên cũ, giữ nguyên để khỏi phải đổi đường dẫn import.
 
 Live: https://asanzo.dpdns.org
 
@@ -24,8 +26,9 @@ npm run build    # xuất site tĩnh ra ./out
 
 - `src/app/` các trang và route (`[slug]` cho danh mục, sản phẩm, bài viết)
 - `src/components/sites/biogreen/` header, footer, các section
-- `src/data/site.json` nội dung site (sản phẩm, bài viết, liên hệ)
-- `src/lib/seo.ts` cấu hình SEO dùng chung
+- `src/data/site.json` thông tin công ty và nội dung trang (tên, hotline, địa chỉ, slogan...)
+- `src/lib/biogreen.ts` đọc dữ liệu site (`siteData`) cho các trang
+- `src/lib/seo.ts` cấu hình SEO dùng chung (thương hiệu `BRAND`, domain `SITE_URL`)
 - `public/sites/biogreen/` ảnh và asset
 
 ## Đóng góp

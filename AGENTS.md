@@ -1,4 +1,4 @@
-# Bio Green site: read first
+# ASANZO site: read first
 Before any build, deploy, git or domain work read `docs/PROJECT-STATUS.md`. It has the live URLs, Cloudflare/DigitalPlat setup, renewal date and known pitfalls (do not work inside ~/Documents, Node 24 required).
 
 <!-- BEGIN:nextjs-agent-rules -->
@@ -11,10 +11,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
-# Phân bón Bio Green
+# Phân bón ASANZO
 
 ## What This Is
-Static Next.js website for Bio Green (fertilizer company), cloned from the original site and deployed on Cloudflare. Read `docs/PROJECT-STATUS.md` for domain, deploy, SEO and analytics details.
+Static Next.js website for ASANZO (fertilizer company), originally cloned from the Bio Green site and since rebranded, deployed on Cloudflare. Many folder, type and file names still say `biogreen` / `phanbonbiogreen` (legacy names, keep them). Read `docs/PROJECT-STATUS.md` for domain, deploy, SEO and analytics details.
 
 ## Tech Stack
 - **Framework:** Next.js 16 (App Router, React 19, TypeScript strict)
