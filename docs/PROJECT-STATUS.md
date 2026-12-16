@@ -37,7 +37,7 @@ It is a static export (`output: "export"` in `next.config.ts`), no server code. 
   If missed, the domain is released and the site only works on the `workers.dev` URL. A Calendar reminder for 2027-08-18 exists on the owner's Mac.
 - Free slots: the account got +1 slot by starring github.com/DigitalPlatDev/FreeDomain and verifying GitHub `quyet907` in DigitalPlat. `asanzo` uses it, so 0 free slots are left.
   A domain cannot be renamed; a new name needs a new registration (free slot must be freed, or buy a slot) and repeating the Cloudflare zone + Worker custom domain steps.
-- `biogreen.dpdns.org` was deleted on 2026-12-16 (pending delete 7 days, then released). Its Cloudflare zone and the two `biogreen` Worker custom domains are leftovers and can be removed.
+- `biogreen.dpdns.org` was deleted on 2026-12-16 (pending delete 7 days, then released). Its Cloudflare zone and the two `biogreen` Worker custom domains were removed the same day.
 - Account verification at DigitalPlat was done through GitHub `quyet907`. The Orca browser may be signed into a different GitHub account (`quyetukpc`), so check which one before authorizing anything.
 
 ## SEO and analytics (added 2026-12-10)
@@ -78,7 +78,6 @@ It is a static export (`output: "export"` in `next.config.ts`), no server code. 
 ## Open items
 - Verify Search Console (see SEO section). GA4 is done.
 - Optional: redirect `www` to the apex (or the reverse) with a Cloudflare Redirect Rule. Today both serve the same content.
-- Clean up Cloudflare leftovers from the old domain: zone `biogreen.dpdns.org` and the two `biogreen` Worker custom domains.
 - GA4 property is still named `biogreen.dpdns.org`; rename it or add a stream for `asanzo.dpdns.org`.
 - Rotate the Gemini key: an earlier key was pasted in chat, delete it at aistudio.google.com and create a new one.
 - Delete the old copy in `~/Documents/Codex/phanbonbiogreen` once nothing is needed from it.
